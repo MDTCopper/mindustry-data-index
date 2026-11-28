@@ -1,0 +1,40 @@
+{
+  "formatVersion": 3,
+  "repo": "wu20100210/sector-production-overview",
+  "generatedAt": "2026-11-28T16:55:47.277Z",
+  "modType": "java",
+  "meta": {
+    "name": "sector-production-overview",
+    "author": "123456",
+    "description": "在单个窗口中显示每个占领区块的资源生产速率及发射，接收速率。点击区块名称可以直接跳转到对应区块。Display the resource production rate and transmission/reception rate of each occupied block in a single window. Clicking on the block name can directly redirect to the corresponding block.",
+    "version": "1",
+    "minGameVersion": "160",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": "main.SectorProductionMod",
+    "java": false,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "2026-11-28-Build",
+      "kind": "release",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/2026-11-28-Build/Sector-Production-Overview.jar",
+      "sha256": "f7378da42706cbe7ac6fbfec381ab11d8b17d90462a241ceb87904d02c160817",
+      "modVersion": "1",
+      "sizeBytes": 2646861,
+      "downloadCount": 22,
+      "releasedAt": "2026-11-28T08:54:03Z"
+    }
+  ]
+}
