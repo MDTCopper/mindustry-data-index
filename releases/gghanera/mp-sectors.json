@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "gghanera/mp-sectors",
-  "generatedAt": "2026-11-29T07:21:55.538Z",
+  "generatedAt": "2026-11-29T16:55:50.109Z",
   "modType": "java",
   "meta": {
     "name": "mp-sectors",
     "author": "GGhanera",
     "description": "Runs one campaign sector per server instance, with a shared campaign folder (sector saves, sector info, research). Server-side only. Part of the multi-sector campaign setup.",
-    "version": "0.7.9",
+    "version": "0.7.10",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v2.6.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/gghanera/mp-sectors/releases/download/v2.6.1/server-release.jar",
+      "sha256": "faeaf247a8b622de940181a96cb21cb20692d3c3da4e8ac3f79cb4af5059aa6c",
+      "modVersion": "0.7.10",
+      "sizeBytes": 38769050,
+      "downloadCount": 5,
+      "releasedAt": "2026-11-29T10:32:50Z"
+    },
     {
       "tag": "v2.6.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "faeaf247a8b622de940181a96cb21cb20692d3c3da4e8ac3f79cb4af5059aa6c",
       "modVersion": "0.7.9",
       "sizeBytes": 38767707,
-      "downloadCount": 7,
+      "downloadCount": 8,
       "releasedAt": "2026-11-28T21:52:43Z"
     },
     {

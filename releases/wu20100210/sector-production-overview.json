@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "wu20100210/sector-production-overview",
-  "generatedAt": "2026-11-29T07:21:55.538Z",
+  "generatedAt": "2026-11-29T16:55:50.109Z",
   "modType": "java",
   "meta": {
     "name": "sector-production-overview",
     "author": "123456",
-    "description": "在单个窗口中显示每个占领区块的资源生产速率及发射，接收速率。点击区块名称可以直接跳转到对应区块。Display the resource production rate and transmission/reception rate of each occupied block in a single window. Clicking on the block name can directly redirect to the corresponding block.",
-    "version": "1",
+    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并能在设置中切换每秒/每分钟单位、资源列对齐方式以及自定义资源顺序；模组还默认通过 GitHub 镜像检查更新。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and configure per-second/per-minute units, resource column alignment and a custom resource order in the mod settings. Updates are checked through a GitHub mirror by default.",
+    "version": "1.2",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "2026-11-29-Build-2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/2026-11-29-Build-2/Sector-Production-Overview.jar",
+      "sha256": "cba2ba19a365ac1f569298b0c55debd508f1895fcf1502b877d10b7661af24b5",
+      "modVersion": "1.2",
+      "sizeBytes": 2681284,
+      "downloadCount": 17,
+      "releasedAt": "2026-11-29T09:56:53Z"
+    },
+    {
+      "tag": "2026-11-29-Build",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/2026-11-29-Build/Sector-Production-Overview.jar",
+      "sha256": "f479adc6c714a9f9075caab052e08a331f895cd212f5a70155a5871fbccdfc94",
+      "modVersion": "1.1",
+      "sizeBytes": 2664737,
+      "downloadCount": 10,
+      "releasedAt": "2026-11-29T07:43:56Z"
+    },
     {
       "tag": "2026-11-28-Build",
       "kind": "release",
@@ -34,7 +70,7 @@
       "sha256": "f7378da42706cbe7ac6fbfec381ab11d8b17d90462a241ceb87904d02c160817",
       "modVersion": "1",
       "sizeBytes": 2646861,
-      "downloadCount": 50,
+      "downloadCount": 51,
       "releasedAt": "2026-11-28T08:54:03Z"
     }
   ]

@@ -1,16 +1,17 @@
 {
   "formatVersion": 3,
   "repo": "oleksiy1409liut/periodic-overhaul",
-  "generatedAt": "2026-11-29T07:21:55.538Z",
+  "generatedAt": "2026-11-29T16:55:50.109Z",
   "modType": "json",
   "meta": {
     "name": "periodic",
-    "author": "oleksiy",
-    "description": " \ninspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\n",
-    "version": "0.11",
-    "minGameVersion": "146",
+    "author": "oleksiy, credits to polish subfarm for some sprites",
+    "description": " \ninspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED\n",
+    "version": "0.14",
+    "minGameVersion": "150",
     "dependencies": [
-      "multicrafter"
+      "multicrafter",
+      "linked-logistics-v2"
     ],
     "hidden": false,
     "legacyCompatible": false,
@@ -21,6 +22,21 @@
     "hasJava": false
   },
   "versions": [
+    {
+      "tag": "0.14",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "150",
+      "gameVersionRanges": [
+        {
+          "from": "150",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/oleksiy1409liut/periodic-overhaul/archive/refs/tags/0.14.zip",
+      "modVersion": "0.14",
+      "releasedAt": "2026-11-29T09:07:59Z"
+    },
     {
       "tag": "0.13",
       "kind": "tag",
