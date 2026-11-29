@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "shenqixingqioule/dawn",
-  "generatedAt": "2026-11-28T23:39:17.584Z",
+  "generatedAt": "2026-11-29T07:21:55.538Z",
   "modType": "java",
   "meta": {
     "name": "破晓",
@@ -22,6 +22,7 @@
     {
       "tag": "alpha-0-2-2",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "160.7",
       "gameVersionRanges": [
         {
@@ -33,13 +34,13 @@
       "sha256": "5d86ac1cac3cdd1babc94a82a23ae4d544ae0df465f4c22c8b77e5748c78c0f2",
       "modVersion": "alpha-0-2-2",
       "sizeBytes": 675805,
-      "downloadCount": 556,
-      "releasedAt": "2026-10-17T04:23:09Z",
-      "modType": "java"
+      "downloadCount": 558,
+      "releasedAt": "2026-10-17T04:23:09Z"
     },
     {
       "tag": "alpha-0-2-1",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "160.5",
       "gameVersionRanges": [
         {
@@ -52,8 +53,52 @@
       "modVersion": "alpha-0-2",
       "sizeBytes": 640987,
       "downloadCount": 11,
-      "releasedAt": "2026-10-01T05:34:39Z",
-      "modType": "java"
+      "releasedAt": "2026-10-01T05:34:39Z"
+    },
+    {
+      "tag": "alpha-0-2",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "157.3",
+      "gameVersionRanges": [
+        {
+          "from": "157.3",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/shenqixingqioule/dawn/archive/refs/tags/alpha-0-2.zip",
+      "modVersion": "alpha-0-2",
+      "releasedAt": "2026-07-14T14:12:19Z"
+    },
+    {
+      "tag": "alpha-0-1-1",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "157.3",
+      "gameVersionRanges": [
+        {
+          "from": "157.3",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/shenqixingqioule/dawn/archive/refs/tags/alpha-0-1-1.zip",
+      "modVersion": "alpha-0-1",
+      "releasedAt": "2026-07-09T16:41:46Z"
+    },
+    {
+      "tag": "alpha-0-1",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "157.3",
+      "gameVersionRanges": [
+        {
+          "from": "157.3",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/shenqixingqioule/dawn/archive/refs/tags/alpha-0-1.zip",
+      "modVersion": "alpha-0-1",
+      "releasedAt": "2026-07-09T16:27:37Z"
     }
   ]
 }

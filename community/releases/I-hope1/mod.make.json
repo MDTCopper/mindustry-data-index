@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "I-hope1/mod.make",
-  "generatedAt": "2026-11-20T21:56:36.175Z",
+  "generatedAt": "2026-11-29T07:29:10.516Z",
   "modType": "java",
   "meta": {
     "name": "mod make",
@@ -22,6 +22,7 @@
     {
       "tag": "v1.4.3",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "136",
       "gameVersionRanges": [
         {
@@ -33,12 +34,12 @@
       "modVersion": "1.4.3",
       "sizeBytes": 610460,
       "downloadCount": 885,
-      "releasedAt": "2024-08-18T05:38:37Z",
-      "modType": "java"
+      "releasedAt": "2024-08-18T05:38:37Z"
     },
     {
       "tag": "v1.4.2",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "136",
       "gameVersionRanges": [
         {
@@ -50,12 +51,12 @@
       "modVersion": "1.4.2",
       "sizeBytes": 396981,
       "downloadCount": 259,
-      "releasedAt": "2024-07-24T08:03:45Z",
-      "modType": "java"
+      "releasedAt": "2024-07-24T08:03:45Z"
     },
     {
       "tag": "v1.4",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "110",
       "gameVersionRanges": [
         {
@@ -68,12 +69,12 @@
       "sizeBytes": 460739,
       "downloadCount": 216,
       "releasedAt": "2022-11-19T11:26:14Z",
-      "prerelease": true,
-      "modType": "java"
+      "prerelease": true
     },
     {
       "tag": "v1.21-alpha",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "110",
       "gameVersionRanges": [
         {
@@ -86,12 +87,12 @@
       "sizeBytes": 372985,
       "downloadCount": 33,
       "releasedAt": "2022-06-11T07:38:17Z",
-      "prerelease": true,
-      "modType": "java"
+      "prerelease": true
     },
     {
       "tag": "v1.2-alpha",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "110",
       "gameVersionRanges": [
         {
@@ -104,8 +105,37 @@
       "sizeBytes": 207074,
       "downloadCount": 45,
       "releasedAt": "2022-05-12T07:44:36Z",
-      "prerelease": true,
-      "modType": "java"
+      "prerelease": true
+    },
+    {
+      "tag": "v2.3-beta",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "110",
+      "gameVersionRanges": [
+        {
+          "from": "110",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/I-hope1/mod.make/archive/refs/tags/v2.3-beta.zip",
+      "modVersion": "beta2.3",
+      "releasedAt": "2021-10-03T13:58:30Z",
+      "prerelease": true
+    },
+    {
+      "tag": "vbeta2.2",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "105",
+      "gameVersionRanges": [
+        {
+          "from": "105",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/I-hope1/mod.make/archive/refs/tags/vbeta2.2.zip",
+      "modVersion": "beta2.2"
     }
   ]
 }

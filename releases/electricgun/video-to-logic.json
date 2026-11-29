@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "electricgun/video-to-logic",
-  "generatedAt": "2026-11-20T21:48:43.944Z",
+  "generatedAt": "2026-11-29T07:21:55.538Z",
   "modType": "java",
   "meta": {
     "name": "video-to-logic-java",
@@ -22,6 +22,7 @@
     {
       "tag": "v0.1.2-pre-java",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "145",
       "gameVersionRanges": [
         {
@@ -34,12 +35,12 @@
       "sizeBytes": 881559869,
       "downloadCount": 42,
       "releasedAt": "2025-01-26T12:23:14Z",
-      "prerelease": true,
-      "modType": "java"
+      "prerelease": true
     },
     {
       "tag": "v0.1.0-pre-java",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "145",
       "gameVersionRanges": [
         {
@@ -52,12 +53,12 @@
       "sizeBytes": 881556229,
       "downloadCount": 7,
       "releasedAt": "2025-01-26T11:12:19Z",
-      "prerelease": true,
-      "modType": "java"
+      "prerelease": true
     },
     {
       "tag": "v0.0.0-pre-java",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "145",
       "gameVersionRanges": [
         {
@@ -70,60 +71,135 @@
       "sizeBytes": 881547004,
       "downloadCount": 14,
       "releasedAt": "2025-01-24T13:33:07Z",
-      "prerelease": true,
-      "modType": "java"
+      "prerelease": true
+    },
+    {
+      "tag": "v2.1-pre",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "138",
+      "gameVersionRanges": [
+        {
+          "from": "138",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/v2.1-pre.zip",
+      "modVersion": "2.1",
+      "releasedAt": "2024-08-26T17:30:19Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v1.07",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "138",
+      "gameVersionRanges": [
+        {
+          "from": "138",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/v1.07.zip",
+      "modVersion": "1.07",
+      "releasedAt": "2023-08-07T03:51:57Z"
+    },
+    {
+      "tag": "multi-display-testing",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "138",
+      "gameVersionRanges": [
+        {
+          "from": "138",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/multi-display-testing.zip",
+      "modVersion": "1.07",
+      "releasedAt": "2023-07-23T06:28:57Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v1.02",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "138",
+      "gameVersionRanges": [
+        {
+          "from": "138",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/v1.02.zip",
+      "modVersion": "1.02",
+      "releasedAt": "2023-06-25T07:12:36Z"
     },
     {
       "tag": "v1.01",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "138",
       "gameVersionRanges": [
         {
           "from": "138",
-          "to": "146"
+          "to": "160.8"
         }
       ],
-      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/v1.01.zip",
+      "downloadUrl": "https://github.com/ElectricGun/video-to-logic/releases/download/v1.01/video-to-logic-v1.01.zip",
       "modVersion": "1.01",
       "sizeBytes": 93678,
       "downloadCount": 21,
-      "releasedAt": "2023-06-15T15:47:31Z",
-      "modType": "js"
+      "releasedAt": "2023-06-15T15:47:31Z"
     },
     {
       "tag": "v1.0",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "138",
       "gameVersionRanges": [
         {
           "from": "138",
-          "to": "146"
+          "to": "160.8"
         }
       ],
-      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/v1.0.zip",
+      "downloadUrl": "https://github.com/ElectricGun/video-to-logic/releases/download/v1.0/video-to-logic-v1.0.zip",
       "modVersion": "1.0",
       "sizeBytes": 93576,
       "downloadCount": 6,
-      "releasedAt": "2023-06-14T06:07:45Z",
-      "modType": "js"
+      "releasedAt": "2023-06-14T06:07:45Z"
     },
     {
       "tag": "b1.11",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "138",
       "gameVersionRanges": [
         {
           "from": "138",
-          "to": "146"
+          "to": "160.8"
         }
       ],
-      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/b1.11.zip",
+      "downloadUrl": "https://github.com/ElectricGun/video-to-logic/releases/download/b1.11/video-to-logic-b1.11.zip",
       "modVersion": "beta 1.11",
       "sizeBytes": 93354,
       "downloadCount": 5,
       "releasedAt": "2023-06-12T09:46:57Z",
-      "prerelease": true,
-      "modType": "js"
+      "prerelease": true
+    },
+    {
+      "tag": "v2.0-pre",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "138",
+      "gameVersionRanges": [
+        {
+          "from": "138",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/electricgun/video-to-logic/archive/refs/tags/v2.0-pre.zip",
+      "modVersion": "2.1"
     }
   ]
 }

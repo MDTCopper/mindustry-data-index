@@ -1,0 +1,40 @@
+{
+  "formatVersion": 3,
+  "repo": "pproton96/pvp-helper",
+  "generatedAt": "2026-11-29T07:21:55.538Z",
+  "modType": "java",
+  "meta": {
+    "name": "pvp-helper",
+    "author": "pproton",
+    "description": "A client-side training aid for Mindustry PvP. Helps you learn to read the match, manage your economy and army, and make better decisions under pressure. Works on vanilla servers: it adds no content and only changes what you see.",
+    "version": "0.1.0",
+    "minGameVersion": "160.3",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "io.pproton.pvphelper.PvPHelper",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "alpha",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.3",
+      "gameVersionRanges": [
+        {
+          "from": "160.3",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/PProton96/pvp-helper/releases/download/alpha/pproton-pvp-helper-v0.1.0-alpha.jar",
+      "sha256": "a06b843648d8693faedece060338b5e5c6bf38f6a1580bb80a6c7a1c21901a48",
+      "modVersion": "0.1.0",
+      "sizeBytes": 132605,
+      "releasedAt": "2026-11-29T06:54:08Z"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "ovx-modder/project-ovx-mod",
-  "generatedAt": "2026-11-22T23:35:52.003Z",
+  "generatedAt": "2026-11-29T07:21:55.538Z",
   "modType": "js",
   "meta": {
     "name": "OVX Project Mod",
@@ -22,6 +22,7 @@
     {
       "tag": "V0.9",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
@@ -33,14 +34,14 @@
       "sha256": "54a4ecedbf105de777657e5fc8ee369ff73a56ebe4311a2759dd025a281296cc",
       "modVersion": "0.9",
       "sizeBytes": 1291428,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-11-02T16:53:21Z",
-      "prerelease": true,
-      "modType": "js"
+      "prerelease": true
     },
     {
       "tag": "V0.8",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
@@ -54,12 +55,12 @@
       "sizeBytes": 952570,
       "downloadCount": 8,
       "releasedAt": "2026-10-02T19:41:36Z",
-      "prerelease": true,
-      "modType": "js"
+      "prerelease": true
     },
     {
       "tag": "V0.7",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
@@ -73,12 +74,12 @@
       "sizeBytes": 934370,
       "downloadCount": 1,
       "releasedAt": "2026-10-01T21:01:57Z",
-      "prerelease": true,
-      "modType": "js"
+      "prerelease": true
     },
     {
       "tag": "V0.6",
       "kind": "release",
+      "modType": "js",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
@@ -92,12 +93,12 @@
       "sizeBytes": 876141,
       "downloadCount": 2,
       "releasedAt": "2026-09-23T01:58:38Z",
-      "prerelease": true,
-      "modType": "js"
+      "prerelease": true
     },
     {
       "tag": "V0.5",
       "kind": "release",
+      "modType": "json",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
@@ -110,12 +111,12 @@
       "modVersion": "0.5",
       "sizeBytes": 876141,
       "releasedAt": "2026-09-21T20:41:02Z",
-      "prerelease": true,
-      "modType": "json"
+      "prerelease": true
     },
     {
       "tag": "Pre-releass",
       "kind": "release",
+      "modType": "json",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
@@ -128,12 +129,12 @@
       "modVersion": "0.4",
       "sizeBytes": 861835,
       "releasedAt": "2026-09-21T12:17:53Z",
-      "prerelease": true,
-      "modType": "json"
+      "prerelease": true
     },
     {
       "tag": "Mindustry-Mod",
       "kind": "release",
+      "modType": "json",
       "minGameVersion": "158",
       "gameVersionRanges": [
         {
@@ -147,12 +148,12 @@
       "sizeBytes": 28216,
       "downloadCount": 2,
       "releasedAt": "2026-09-20T16:49:34Z",
-      "prerelease": true,
-      "modType": "json"
+      "prerelease": true
     },
     {
       "tag": "Release",
       "kind": "tag",
+      "modType": "json",
       "minGameVersion": "158",
       "gameVersionRanges": [
         {
@@ -161,8 +162,7 @@
         }
       ],
       "downloadUrl": "https://github.com/ovx-modder/project-ovx-mod/archive/refs/tags/Release.zip",
-      "modVersion": "0.2",
-      "modType": "json"
+      "modVersion": "0.2"
     }
   ]
 }

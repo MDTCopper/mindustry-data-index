@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "johnnywu2k/void",
-  "generatedAt": "2026-11-28T23:39:17.584Z",
+  "generatedAt": "2026-11-29T07:21:55.538Z",
   "modType": "java",
   "meta": {
     "name": "void",
@@ -22,6 +22,7 @@
     {
       "tag": "v1.4.1",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "154",
       "gameVersionRanges": [
         {
@@ -33,13 +34,13 @@
       "sha256": "f3383374a857df41b8962cb5c234f3f3e41bd0f405799f44a4c3e51e46bb5dd7",
       "modVersion": "1.4.1",
       "sizeBytes": 353907,
-      "downloadCount": 276,
-      "releasedAt": "2026-11-21T10:28:23Z",
-      "modType": "java"
+      "downloadCount": 278,
+      "releasedAt": "2026-11-21T10:28:23Z"
     },
     {
       "tag": "v1.4",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "154",
       "gameVersionRanges": [
         {
@@ -52,12 +53,12 @@
       "modVersion": "1.4",
       "sizeBytes": 323245,
       "downloadCount": 1644,
-      "releasedAt": "2026-05-08T14:59:12Z",
-      "modType": "java"
+      "releasedAt": "2026-05-08T14:59:12Z"
     },
     {
       "tag": "v1.3",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "147",
       "gameVersionRanges": [
         {
@@ -70,12 +71,12 @@
       "modVersion": "1.1",
       "sizeBytes": 328416,
       "downloadCount": 1011,
-      "releasedAt": "2025-06-07T08:13:34Z",
-      "modType": "java"
+      "releasedAt": "2025-06-07T08:13:34Z"
     },
     {
       "tag": "v1.2",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "147",
       "gameVersionRanges": [
         {
@@ -87,12 +88,12 @@
       "modVersion": "1.1",
       "sizeBytes": 241588,
       "downloadCount": 620,
-      "releasedAt": "2025-04-26T12:07:53Z",
-      "modType": "java"
+      "releasedAt": "2025-04-26T12:07:53Z"
     },
     {
       "tag": "v1.1",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "147",
       "gameVersionRanges": [
         {
@@ -104,8 +105,21 @@
       "modVersion": "1.1",
       "sizeBytes": 207391,
       "downloadCount": 351,
-      "releasedAt": "2025-04-16T15:26:19Z",
-      "modType": "java"
+      "releasedAt": "2025-04-16T15:26:19Z"
+    },
+    {
+      "tag": "v1.0",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/johnnywu2k/void/archive/refs/tags/v1.0.zip",
+      "modVersion": "1.0"
     }
   ]
 }

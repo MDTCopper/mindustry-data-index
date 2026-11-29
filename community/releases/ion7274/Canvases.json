@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "ion7274/Canvases",
-  "generatedAt": "2026-11-22T18:00:07.818Z",
+  "generatedAt": "2026-11-29T07:29:10.516Z",
   "modType": "java",
   "meta": {
     "name": "canvases-2",
@@ -22,6 +22,7 @@
     {
       "tag": "2.1",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "145",
       "gameVersionRanges": [
         {
@@ -33,12 +34,12 @@
       "modVersion": "2",
       "sizeBytes": 2153227,
       "downloadCount": 2248,
-      "releasedAt": "2024-05-15T15:05:08Z",
-      "modType": "java"
+      "releasedAt": "2024-05-15T15:05:08Z"
     },
     {
       "tag": "2.0v",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "145",
       "gameVersionRanges": [
         {
@@ -50,8 +51,37 @@
       "modVersion": "2",
       "sizeBytes": 2160893,
       "downloadCount": 112,
-      "releasedAt": "2024-05-14T17:46:15Z",
-      "modType": "java"
+      "releasedAt": "2024-05-14T17:46:15Z"
+    },
+    {
+      "tag": "1.1v",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "136",
+      "gameVersionRanges": [
+        {
+          "from": "136",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/ion7274/Canvases/archive/refs/tags/1.1v.zip",
+      "modVersion": "1.1",
+      "releasedAt": "2023-04-05T17:10:27Z"
+    },
+    {
+      "tag": "1.0v",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "136",
+      "gameVersionRanges": [
+        {
+          "from": "136",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/ion7274/Canvases/archive/refs/tags/1.0v.zip",
+      "modVersion": "1.0",
+      "releasedAt": "2022-11-13T13:53:22Z"
     }
   ]
 }

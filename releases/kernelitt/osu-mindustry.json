@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
-  "repo": "Kernelitt/osu-Mindustry",
-  "generatedAt": "2026-11-28T23:46:46.941Z",
+  "repo": "kernelitt/osu-mindustry",
+  "generatedAt": "2026-11-29T07:21:55.538Z",
   "modType": "java",
   "meta": {
     "name": "kernelit-osu-mindustry",
     "author": "Kernelit",
     "description": "osu in mindustry",
-    "version": "0.1",
+    "version": "0.2",
     "minGameVersion": "160.3",
     "dependencies": {},
     "hidden": true,
@@ -20,8 +20,27 @@
   },
   "versions": [
     {
+      "tag": "0.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.3",
+      "gameVersionRanges": [
+        {
+          "from": "160.3",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Kernelitt/osu-Mindustry/releases/download/0.2/osu-Mindustry.jar",
+      "sha256": "8eb82cb738b6870aa6a6b8b9842289ee9ffad2fc3fea3e4fa5653fd6de981adb",
+      "modVersion": "0.2",
+      "sizeBytes": 159318,
+      "downloadCount": 6,
+      "releasedAt": "2026-11-29T03:24:57Z"
+    },
+    {
       "tag": "0.1",
       "kind": "release",
+      "modType": "java",
       "minGameVersion": "160.3",
       "gameVersionRanges": [
         {
@@ -33,9 +52,8 @@
       "sha256": "ec4d4a95d367cbed22b30f95a4a398620edaedd13a5168d3c5cf3b06c7b13889",
       "modVersion": "0.1",
       "sizeBytes": 134852,
-      "downloadCount": 1,
-      "releasedAt": "2026-11-28T23:31:08Z",
-      "modType": "java"
+      "downloadCount": 11,
+      "releasedAt": "2026-11-28T23:31:08Z"
     }
   ]
 }
