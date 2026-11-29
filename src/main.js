@@ -148,7 +148,7 @@ import {
   writeLatestSettingAdapter,
 } from './settings-adapter.js';
 import { writeDependencyIndex } from './dependencies.js';
-import { backfillMeta } from './meta-backfill.js';
+import { backfillMeta, backfillVersionTypes } from './meta-backfill.js';
 import {
   BE_DIR,
   BE_INDEX_REL_PATH,
@@ -184,12 +184,22 @@ import {
   splitLegacyGateFile,
 } from './mod-gate.js';
 
-const DATASETS = ['mods', 'community', 'heat', 'versions', 'gate', 'stats', 'settings', 'meta'];
+const DATASETS = [
+  'mods',
+  'community',
+  'heat',
+  'versions',
+  'gate',
+  'stats',
+  'settings',
+  'meta',
+  'version-types',
+];
 
 const USAGE = `用法：node src/main.js [选项]
 
 选项：
-  --datasets <列表>   要更新的数据集，逗号分隔：mods,community,heat,versions,gate,stats,settings,meta，默认 mods
+  --datasets <列表>   要更新的数据集，逗号分隔：mods,community,heat,versions,gate,stats,settings,meta,version-types，默认 mods
   --out <目录>        产物目录，默认 .
   --token <token>     GitHub token，默认读环境变量 GITHUB_TOKEN
   --repos a/b,c/d     只跑指定仓库（仅 mods 数据集，本地验证用）
@@ -200,6 +210,7 @@ const USAGE = `用法：node src/main.js [选项]
   --heat-max-api <n>  heat 数据集最多发 n 次 participation/created_at API（0=完全离线，本地验证用）
   --stats-limit <n>   额外统计最多处理 n 个模组（仅 stats 数据集，本地验证用）
   --meta-limit <n>    回填元数据最多处理 n 个模组（仅 meta 数据集）
+  --types-limit <n>   每版本类型回填最多处理 n 个模组（仅 version-types 数据集）
   --threads <n>       同时处理的仓库数，默认 8
   --raw-threads <n>   raw.githubusercontent 并发数，默认 16
   --versions-pages <n>  只抓 Mindustry 版本列表前 n 页（仅本地验证，正式运行不要用）
@@ -237,6 +248,7 @@ export function parseArgs(argv) {
     heatMaxApi: null,
     statsLimit: null,
     metaLimit: null,
+    typesLimit: null,
     cache: true,
     keepMissingFiles: false,
     migrate: false,
@@ -341,6 +353,9 @@ export function parseArgs(argv) {
       case '--meta-limit':
         options.metaLimit = requirePositiveInt('--meta-limit', takeValue());
         break;
+      case '--types-limit':
+        options.typesLimit = requirePositiveInt('--types-limit', takeValue());
+        break;
       case '--threads':
         options.threads = requirePositiveInt('--threads', takeValue());
         break;
@@ -406,6 +421,9 @@ export function parseArgs(argv) {
   }
   if (options.metaLimit !== null && !options.datasets.includes('meta')) {
     throw new UsageError('--meta-limit 只用于 meta 数据集');
+  }
+  if (options.typesLimit !== null && !options.datasets.includes('version-types')) {
+    throw new UsageError('--types-limit 只用于 version-types 数据集');
   }
   return options;
 }
@@ -988,9 +1006,10 @@ async function processMod(context) {
                 hasJava,
               }),
             );
-            if (metadata.metadataStatus === 'ok' && metadata.minGameVersion) {
-              entry.minGameVersion = metadata.minGameVersion;
+            if (metadata.metadataStatus === 'ok') {
+              if (metadata.minGameVersion) entry.minGameVersion = metadata.minGameVersion;
               entry.modVersion = metadata.modVersion ?? entry.modVersion;
+              entry.modType = metadata.modType ?? entry.modType ?? null;
               entry.metadataPath = metadata.metadataPath;
               entry.metadataStatus = 'ok';
               metadataRecrawled += 1;
@@ -1045,6 +1064,10 @@ async function processMod(context) {
       modType,
       gameVersions: modelGameVersions,
       gateFile,
+      gateFiles: {
+        java: compatData?.javaGate ?? null,
+        mod: compatData?.modGate ?? null,
+      },
       generatedAt: now,
     });
     const previousSources = Array.isArray(previous?.versions)
@@ -3346,6 +3369,7 @@ export async function run(argv) {
   let statsResult = null;
   let settingsResult = null;
   let metaResult = null;
+  let versionTypesResult = null;
 
   if (options.datasets.includes('mods')) {
     modsResult = await runMods(options, context);
@@ -3406,6 +3430,16 @@ export async function run(argv) {
       limit: options.metaLimit,
     });
     exitCode = Math.max(exitCode, metaResult.code);
+  }
+  if (options.datasets.includes('version-types')) {
+    versionTypesResult = await backfillVersionTypes({
+      rawClient: context.rawClient,
+      outDir: context.outDir,
+      log,
+      limit: options.typesLimit,
+      concurrency: options.rawThreads,
+    });
+    exitCode = Math.max(exitCode, versionTypesResult.code);
   }
 
   // B5：滚动变更流（新变更在前，最多 500 条）；首次建立时只有初始快照 mod-added

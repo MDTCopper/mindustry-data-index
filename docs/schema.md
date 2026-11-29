@@ -19,11 +19,13 @@
 
 ### 数据模型 v3（当前）
 
-- **per-mod v3**：`{formatVersion:3, repo, generatedAt, modType, versions[], meta?}`；`modType` 为
-  `java`/`js`/`json`。`versions[]` 每条 `{tag, kind:"release"|"tag"|"source", modVersion?, minGameVersion,
-  gameVersionRanges, releasedAt?, committedAt?, downloadUrl, sizeBytes?, downloadCount?, prerelease?, removed?, removedAt?}`
-  （null 字段不写）。没有 `minGameVersion` 的条目丢弃；一条版本都不剩的模组从 index 移除并删除文件。
-  版本列表 = 有资产的 Release + 非 Java 的 tag-only（无资产 Release 也按源码归档）；
+- **per-mod v3**：`{formatVersion:3, repo, generatedAt, modType, versions[], meta?}`；顶层 `modType` 为
+  最新版的 `java`/`js`/`json`。`versions[]` 每条 `{tag, kind:"release"|"tag"|"source", modType?,
+  modVersion?, minGameVersion, gameVersionRanges, releasedAt?, committedAt?, downloadUrl, sizeBytes?,
+  downloadCount?, prerelease?, removed?, removedAt?}`（null 字段不写；`modType` 缺失表示历史版本未判定）。
+  没有 `minGameVersion` 的条目丢弃；一条版本都不剩的模组从 index 移除并删除文件。
+  版本类型按该 tag 自己的元数据判定，因此一个模组可以从 `js` 变 `java`，历史版本仍保留原类型；
+  版本列表 = 有资产的 Release + 非 Java 类型的 tag-only（无资产 Release 也按源码归档）；
   非 Java 一个可用版本都没有时，从默认分支 root 元数据生成一条 `kind:"source"`（tag=分支名，
   下载默认分支源码归档），Java 无资源则忽略；详见下方 `releases[]` 条目。
 - **index v3**：每条包含 `repo`、`name*`、`author*`、`descriptionPlain`、`modType`、`version`、
@@ -40,7 +42,8 @@
   按 Arc Jval/Hparser 语义（Hjson 超集：注释、根括号可省、无引号、逗号可选、引号内裸换行、重复 key
   后值生效），BOM 不剥（会导致 name 缺失 → 跳过，与游戏一致）；解析失败/缺 name 跳过。
   `minGameVersion` 缺失/非法/数组 → 该版本丢弃；比较按 major.minor，门禁取 min 的 major。
-  `modType`：`meta.java`/`main` → java；root `scripts/main.js` → js；否则 json。
+  `modType`：每个 tag 独立判定，`meta.java`/`main`/Copper → java；root `scripts/main.js` → js；否则 json。
+  顶层 `modType` 只表示最新版；历史版本看 `versions[].modType`。
 - **迁移**：运行时读到 v1/v2 文件用缓存本地重算 v3 并写回（不额外发 API）；`--migrate` 可一次性迁移。
   v3 不再有 `compat`/`latestCompatible`/`compatRanges`/`hasJava`/`hasScripts`/`removedCount`/
   `latest*`/`sizeBytes` 等字段。

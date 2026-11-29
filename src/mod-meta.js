@@ -240,6 +240,29 @@ export function metaFromDocument(metadata) {
   };
 }
 
+// 由单个 tag 的元数据判定该版本的模组类型；无法判定返回 null，由调用方回退到 jar 资产/顶层类型。
+export function modTypeFromMetadata(metadata) {
+  if (!metadata || typeof metadata !== 'object') {
+    return null;
+  }
+  if (
+    metadata.copper === true ||
+    metadata.java === true ||
+    metadata.hasJava === true ||
+    (typeof metadata.main === 'string' && metadata.main.trim().length > 0)
+  ) {
+    return 'java';
+  }
+  if (metadata.hasScripts === true || metadata.scriptsRoot === true) {
+    return 'js';
+  }
+  // 读到的是合法元数据（至少有 name / hasJava 字段）且没有 Java、没有 scripts → JSON mod
+  if (metadata.hasJava === false || typeof metadata.name === 'string') {
+    return 'json';
+  }
+  return null;
+}
+
 async function detectRootScripts(client, repo, ref) {
   for (const filePath of ['scripts/main.js']) {
     for (const url of rawFileUrlVariants(repo, ref, filePath)) {
@@ -291,6 +314,10 @@ function metadataResult(path, status, parsed = null) {
     metadataStatus: status,
     modVersion: parsed?.modVersion ?? null,
     minGameVersion: parsed?.minGameVersion ?? null,
+    hasJava: parsed?.hasJava === true,
+    hasScripts: parsed?.hasScripts === true,
+    copper: parsed?.copper === true,
+    modType: parsed?.modType ?? null,
   };
 }
 
@@ -319,9 +346,19 @@ export async function fetchModMetadata(client, { repo, tag, hasJava }) {
       try {
         const document = parseModMetadataDocument(response.text);
         if (!document) throw new Error('元数据缺少 name');
+        const copper = path.startsWith('copper.');
+        const hasJava = copper || document.hasJava === true;
+        // 非 Java 再探测 root scripts/，用来区分 js 与 json；失败按无脚本处理
+        const hasScripts =
+          !hasJava && (document.hasScripts === true ||
+            (await detectRootScripts(client, repo, tag)));
         return metadataResult(path, 'ok', {
           modVersion: document.modVersion,
           minGameVersion: document.minGameVersion,
+          hasJava,
+          hasScripts,
+          copper,
+          modType: hasJava ? 'java' : hasScripts ? 'js' : 'json',
         });
       } catch {
         // 命中的文件解析失败：记下路径继续试其它候选

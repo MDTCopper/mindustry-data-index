@@ -71,13 +71,14 @@ per-mod 文件：`releases/<owner>/<repo>.json`（≤200 个版本）或
 
 ### per-mod release 文件
 
-`formatVersion:3`，字段 `repo`、`generatedAt`、`modType`、`versions[]`（可选 `meta`）。
-每条 version：`tag`、`kind`（`release`/`tag`/`source`）、`modVersion`、`minGameVersion`、
-`gameVersionRanges`、`releasedAt`、`committedAt`、`downloadUrl`、`sha256`（Release 首选资产）、
-`sizeBytes`/`downloadCount`、`prerelease`（仅 true）、`removed`/`removedAt`。
+`formatVersion:3`，字段 `repo`、`generatedAt`、`modType`（最新版类型）、`versions[]`（可选 `meta`）。
+每条 version：`tag`、`kind`（`release`/`tag`/`source`）、`modType`（**该 tag 自己的类型**）、
+`modVersion`、`minGameVersion`、`gameVersionRanges`、`releasedAt`、`committedAt`、`downloadUrl`、
+`sha256`（Release 首选资产）、`sizeBytes`/`downloadCount`、`prerelease`（仅 true）、`removed`/`removedAt`。
 null 字段不写；没有 `minGameVersion` 的条目丢弃。
 
-版本列表 = 有资产的 Release + 非 Java 的 tag-only；Java 的 tag-only 不进列表。
+版本列表按每条版本自己的类型判断：有资产的 Release 保留；非 Java 类型的 tag-only/源码保留；
+Java 类型的 tag-only 不进列表。因此脚本 → Java 的模组，旧脚本版本仍会显示为 `js`。
 非 Java 可以不打 tag：一个可用版本都没有时，从默认分支读 root 元数据并生成一条
 `kind:"source"` 版本（`tag` 是分支名，下载地址是该分支的源码归档），这样源码可用的脚本/json mod
 不会消失；Java mod 没有资源则忽略。

@@ -8,8 +8,14 @@ import {
   dependencyInfo,
   fetchModMetadataDocument,
   metaFromDocument,
+  modTypeFromMetadata,
 } from './mod-meta.js';
-import { readJsonIfExists, writeJsonAtomic } from './writer.js';
+import {
+  readJsonIfExists,
+  readReleasePages,
+  writeJsonAtomic,
+  writeReleasePages,
+} from './writer.js';
 
 const INDEX_FILES = [
   { full: 'index-full.json', defaults: ['index.json'] },
@@ -124,4 +130,119 @@ export async function backfillMeta({
   await writeDependencyIndex(outDir, { now, log });
   log(`[meta] 更新 ${updated} 个模组元数据，${withDeps} 个有依赖，失败 ${failed} 个`);
   return { code: 0, stats: { updated, withDeps, failed } };
+}
+
+const VERSION_MOD_TYPES = new Set(['java', 'js', 'json']);
+
+function isJarDownload(url) {
+  return /\.jar(?:$|\?)/i.test(typeof url === 'string' ? url : '');
+}
+
+// 一次性/按需回填：给每个历史版本补 modType。
+// - jar 版本直接判 java（不需要请求）
+// - 其余版本按该 tag 的 root 元数据判 java/js/json；tag 已不可读则保持缺失，不瞎猜
+export async function backfillVersionTypes({
+  rawClient,
+  outDir,
+  log = () => {},
+  limit = null,
+  concurrency = 12,
+}) {
+  const releasePaths = new Map();
+  for (const spec of INDEX_FILES) {
+    const full = await readJsonIfExists(path.join(outDir, spec.full)).catch(() => null);
+    for (const mod of Array.isArray(full?.mods) ? full.mods : []) {
+      if (
+        typeof mod?.repo === 'string' &&
+        typeof mod.releasesPath === 'string' &&
+        !releasePaths.has(mod.repo)
+      ) {
+        releasePaths.set(mod.repo, mod.releasesPath);
+      }
+    }
+  }
+  const selected = limit === null ? [...releasePaths] : [...releasePaths].slice(0, limit);
+
+  let filesUpdated = 0;
+  let versionsUpdated = 0;
+  let inferredByJar = 0;
+  let unresolved = 0;
+  let failed = 0;
+  let cursor = 0;
+  const worker = async () => {
+    while (cursor < selected.length) {
+      const [repo, relPath] = selected[cursor];
+      cursor += 1;
+      try {
+        // 社区文件在 community/releases 下，必须切到对应工作目录；
+        // 分页文件要读全量，不能只读 page-1（>200 个版本的模组大量历史在 page-2..N）
+        const workDir = String(relPath).startsWith('community/')
+          ? path.join(outDir, 'community')
+          : outDir;
+        const file = await readReleasePages(workDir, repo);
+        if (!file) {
+          unresolved += 1;
+          continue;
+        }
+        const versions = Array.isArray(file.versions) ? file.versions : [];
+        let changed = false;
+        for (const version of versions) {
+          if (VERSION_MOD_TYPES.has(version?.modType)) continue;
+          if (isJarDownload(version?.downloadUrl)) {
+            version.modType = 'java';
+            inferredByJar += 1;
+            changed = true;
+            continue;
+          }
+          if (!version?.tag) {
+            unresolved += 1;
+            continue;
+          }
+          let type = null;
+          try {
+            const result = await fetchModMetadataDocument(rawClient, {
+              repo,
+              tag: version.tag,
+              hasJava: file?.modType === 'java',
+            });
+            type = result.found ? modTypeFromMetadata(result.meta) : null;
+          } catch (error) {
+            failed += 1;
+            log(`[version-types] ${repo}@${version.tag} 抓取失败：${error.message}`);
+          }
+          if (type) {
+            version.modType = type;
+            versionsUpdated += 1;
+            changed = true;
+          } else {
+            unresolved += 1;
+          }
+        }
+        if (changed) {
+          // 统一走分页写入：<=200 自动写单文件，>200 自动写 page-N 并维护 pages 元数据
+          await writeReleasePages(workDir, repo, file);
+          filesUpdated += 1;
+        }
+      } catch (error) {
+        failed += 1;
+        log(`[version-types] ${repo} 回填失败：${error.message}`);
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: concurrency }, worker));
+
+  log(
+    `[version-types] 更新 ${filesUpdated} 个文件、${versionsUpdated + inferredByJar} 个版本` +
+      `（jar 直判 ${inferredByJar}，元数据 ${versionsUpdated}），无法判定 ${unresolved}，失败 ${failed}`,
+  );
+  return {
+    code: 0,
+    stats: {
+      filesUpdated,
+      versionsUpdated: versionsUpdated + inferredByJar,
+      inferredByJar,
+      unresolved,
+      failed,
+    },
+  };
 }

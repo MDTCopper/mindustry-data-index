@@ -359,6 +359,12 @@ export async function fetchReleasePages(client, repo, { pages = [], etags = {} }
   return results;
 }
 
+function hasJarAsset(entry) {
+  return (Array.isArray(entry?.assets) ? entry.assets : []).some((asset) =>
+    String(asset?.name ?? asset?.downloadUrl ?? '').toLowerCase().split('?')[0].endsWith('.jar'),
+  );
+}
+
 // 只有新 tag 或旧元数据没抓成功的 tag 才请求 mod.hjson；旧条目元数据原样复用
 export async function mergeReleaseMetadata({
   previousReleases = [],
@@ -380,6 +386,7 @@ export async function mergeReleaseMetadata({
     if (old && old.metadataStatus === 'ok') {
       release.modVersion = old.modVersion ?? null;
       release.minGameVersion = old.minGameVersion ?? null;
+      release.modType = old.modType ?? (hasJarAsset(release) ? 'java' : null);
       release.metadataPath = old.metadataPath ?? null;
       release.metadataStatus = 'ok';
       metaReused += 1;
@@ -401,6 +408,9 @@ export async function mergeReleaseMetadata({
     }
     release.modVersion = metadata.modVersion ?? null;
     release.minGameVersion = metadata.minGameVersion ?? null;
+    release.modType = metadata.modType ?? (hasJarAsset(release) ? 'java' : null);
+    if (metadata.hasJava === true) release.hasJava = true;
+    if (metadata.hasScripts === true) release.hasScripts = true;
     release.metadataPath = metadata.metadataPath ?? null;
     release.metadataStatus = metadata.metadataStatus;
     metaFetched += 1;
@@ -433,6 +443,7 @@ export function buildReleasesFile({
   modType = 'json',
   gameVersions = [],
   gateFile = null,
+  gateFiles = null,
 }) {
   const versions = buildV3Versions({
     repo,
@@ -441,6 +452,7 @@ export function buildReleasesFile({
     modType,
     gameVersions,
     gateFile,
+    gateFiles,
   });
   const file = {
     formatVersion: RELEASES_FORMAT_VERSION,

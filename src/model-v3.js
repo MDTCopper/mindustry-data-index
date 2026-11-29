@@ -124,6 +124,32 @@ export function modTypeOf({ meta, releases = [] }) {
   return 'json';
 }
 
+export function normalizeModType(value) {
+  return value === 'java' || value === 'js' || value === 'json' ? value : null;
+}
+
+// 单个版本自己的类型：优先条目上的 modType（按 tag 抓到的元数据），
+// 其次回退到 jar 资产，最后才用顶层（最新版）类型。
+// 从脚本 -> Java 的模组，旧 tag 必须靠自己的元数据判定，不能用最新版类型覆盖。
+export function inferVersionModType(entry, fallback = null) {
+  const direct = normalizeModType(entry?.modType);
+  if (direct) return direct;
+  if (
+    entry?.copper === true ||
+    entry?.java === true ||
+    entry?.hasJava === true ||
+    (typeof entry?.main === 'string' && entry.main.trim().length > 0)
+  ) {
+    return 'java';
+  }
+  if (entry?.hasScripts === true || entry?.scriptsRoot === true) return 'js';
+  const hasJar = (Array.isArray(entry?.assets) ? entry.assets : []).some((asset) =>
+    String(asset?.name ?? asset?.downloadUrl ?? '').toLowerCase().split('?')[0].endsWith('.jar'),
+  );
+  if (hasJar) return 'java';
+  return normalizeModType(fallback);
+}
+
 function latestMetadataMin(releases) {
   for (const entry of releases) {
     const min = toText(entry?.minGameVersion);
@@ -140,8 +166,10 @@ export function buildV3Versions({
   modType,
   gameVersions,
   gateFile = null,
+  gateFiles = null,
 }) {
   const versions = [];
+  const fallbackType = normalizeModType(modType) ?? 'json';
   for (const entry of Array.isArray(releases) ? releases : []) {
     const tag = toText(entry?.tag);
     if (!tag) continue;
@@ -151,12 +179,14 @@ export function buildV3Versions({
     const assets = Array.isArray(entry?.assets) ? entry.assets : [];
     const isRelease = isReleaseEntry(entry);
     const hasAssets = assets.length > 0;
+    const versionType = inferVersionModType(entry, fallbackType) ?? fallbackType;
+    const isJavaVersion = versionType === 'java';
     let kind;
     if (isRelease && hasAssets) {
       kind = 'release';
-    } else if (entry.source === true && modType !== 'java') {
+    } else if (entry.source === true && !isJavaVersion) {
       kind = 'source';
-    } else if (modType !== 'java') {
+    } else if (!isJavaVersion) {
       // 非 Java：无资产的 Release 也按源码归档下载（等价 tag 条目）
       kind = 'tag';
     } else {
@@ -165,18 +195,23 @@ export function buildV3Versions({
     const archiveUrl = sourceArchiveUrl(repo, tag);
     const downloadUrl =
       kind === 'release'
-        ? pickDownloadUrl(assets, { hasJava: modType === 'java', archiveUrl })
+        ? pickDownloadUrl(assets, { hasJava: isJavaVersion, archiveUrl })
         : kind === 'source'
           ? entry.downloadUrl || archiveUrl
           : archiveUrl;
+    // 混合类型模组：旧的脚本/JSON 版本按普通门禁算，Java 版本按 Java 门禁算
+    const versionGate = isJavaVersion
+      ? (gateFiles?.java ?? gateFile)
+      : (gateFiles?.mod ?? gateFile);
     const ranges = computeGameVersionRanges({
       minGameVersion,
       gameVersions,
-      gateFile,
+      gateFile: versionGate,
     });
     const version = {
       tag,
       kind,
+      modType: versionType,
       minGameVersion,
       gameVersionRanges: ranges,
       downloadUrl: downloadUrl || archiveUrl,
@@ -239,6 +274,7 @@ export function releasesFromVersions(file) {
       committedAt: version.committedAt ?? null,
       htmlUrl: `https://github.com/${file.repo}/tree/${encodeURIComponent(version.tag)}`,
       modVersion: version.modVersion ?? null,
+      modType: normalizeModType(version.modType),
       minGameVersion: version.minGameVersion ?? null,
       metadataPath: null,
       metadataStatus: version.minGameVersion ? 'ok' : null,

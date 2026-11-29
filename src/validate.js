@@ -162,6 +162,9 @@ function validateV3VersionEntry(entry, { where, errors }) {
   if (!['release', 'tag', 'source'].includes(entry.kind)) {
     errors.push(`${where}.kind 应为 release / tag / source`);
   }
+  if ('modType' in entry && !['java', 'js', 'json'].includes(entry.modType)) {
+    errors.push(`${where}.modType 应为 java / js / json`);
+  }
   if (!Array.isArray(entry.gameVersionRanges)) {
     errors.push(`${where}.gameVersionRanges 不是数组`);
   } else {
@@ -196,7 +199,7 @@ function validateV3VersionEntry(entry, { where, errors }) {
     }
   }
   const allowed = new Set([
-    'tag', 'kind', 'modVersion', 'minGameVersion', 'gameVersionRanges',
+    'tag', 'kind', 'modType', 'modVersion', 'minGameVersion', 'gameVersionRanges',
     'releasedAt', 'committedAt', 'downloadUrl', 'sha256', 'sizeBytes', 'downloadCount',
     'prerelease', 'removed', 'removedAt',
   ]);
