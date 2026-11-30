@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "twcash/aquarion",
-  "generatedAt": "2026-11-30T08:15:26.081Z",
+  "generatedAt": "2026-11-30T21:27:19.281Z",
   "modType": "java",
   "meta": {
     "name": "aquarion",
     "author": "twcash",
     "description": "A complete rewrite of the campaign. Currently in heavy development.",
-    "version": "4.4.5",
+    "version": "4.5.1",
     "minGameVersion": "160.7",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "4.5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/4.5.1/Aquarion.jar",
+      "sha256": "31a2d5aae8c74792e1fe6ee240662ccf5190958de7958c300c362af367784f07",
+      "modVersion": "4.5.1",
+      "sizeBytes": 65869324,
+      "downloadCount": 115,
+      "releasedAt": "2026-11-30T11:05:34Z"
+    },
     {
       "tag": "4.5.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "0ce16cb373964a04b755a37e9e7d823db34495454137e5a3dba5e491d29e45e7",
       "modVersion": "4.4.5",
       "sizeBytes": 65864789,
-      "downloadCount": 28,
+      "downloadCount": 79,
       "releasedAt": "2026-11-30T05:39:28Z"
     },
     {
@@ -825,7 +843,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/3.3.1/Aquarion.jar",
       "modVersion": "3.0",
       "sizeBytes": 69348201,
-      "downloadCount": 2786,
+      "downloadCount": 2787,
       "releasedAt": "2025-05-23T15:24:11Z"
     },
     {
@@ -842,7 +860,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/3.3.0/Aquarion.jar",
       "modVersion": "3.0",
       "sizeBytes": 69165771,
-      "downloadCount": 455,
+      "downloadCount": 456,
       "releasedAt": "2025-05-21T15:26:33Z"
     },
     {
@@ -859,7 +877,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/3.2/Aquarion.jar",
       "modVersion": "3.0",
       "sizeBytes": 65941220,
-      "downloadCount": 1632,
+      "downloadCount": 1633,
       "releasedAt": "2025-03-20T19:58:25Z"
     },
     {
@@ -876,7 +894,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/3.1/Aquarion.jar",
       "modVersion": "3.0",
       "sizeBytes": 4318487,
-      "downloadCount": 6721,
+      "downloadCount": 6722,
       "releasedAt": "2025-01-26T05:25:54Z"
     },
     {
@@ -893,7 +911,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/3.0.3.92/Aquarion.jar",
       "modVersion": "2.0.3",
       "sizeBytes": 3254947,
-      "downloadCount": 7331,
+      "downloadCount": 7332,
       "releasedAt": "2024-10-24T05:12:28Z"
     },
     {
@@ -910,7 +928,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/3.0.1.1/AquarionDesktop.jar",
       "modVersion": "2.0.3",
       "sizeBytes": 3134719,
-      "downloadCount": 281,
+      "downloadCount": 282,
       "releasedAt": "2024-10-22T00:53:09Z",
       "prerelease": true
     },
@@ -928,7 +946,7 @@
       "downloadUrl": "https://github.com/Twcash/Aquarion/releases/download/Release/AquarionDesktop.jar",
       "modVersion": "2.0.3",
       "sizeBytes": 2984612,
-      "downloadCount": 358,
+      "downloadCount": 359,
       "releasedAt": "2024-10-20T06:42:28Z",
       "prerelease": true
     }

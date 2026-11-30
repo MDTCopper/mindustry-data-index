@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/logicsugar",
-  "generatedAt": "2026-11-30T08:15:26.081Z",
+  "generatedAt": "2026-11-30T21:27:19.281Z",
   "modType": "java",
   "meta": {
     "name": "LogicSugar",
     "author": "DeterMination-Wind",
     "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog.",
-    "version": "6.0.0",
+    "version": "6.1.2",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,60 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v6.1.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/LogicSugar/releases/download/v6.1.2/LogicSugar-v6.1.2.jar",
+      "sha256": "31a8753544e110b3fd79793eecaee8770c8ae3830394823b63e7a006b427aab0",
+      "modVersion": "6.1.2",
+      "sizeBytes": 3673093,
+      "downloadCount": 16,
+      "releasedAt": "2026-11-30T15:39:42Z"
+    },
+    {
+      "tag": "v6.1.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/LogicSugar/releases/download/v6.1.1/LogicSugar-v6.1.1.jar",
+      "sha256": "a7063fc9941e032a5ea0f53a232e8e649bb4211cd6a9f0450ce71bcf10351d45",
+      "modVersion": "6.1.1",
+      "sizeBytes": 3669255,
+      "downloadCount": 2,
+      "releasedAt": "2026-11-30T15:21:11Z"
+    },
+    {
+      "tag": "v6.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/LogicSugar/releases/download/v6.1.0/LogicSugar-v6.1.0.jar",
+      "sha256": "b2deb9a6ebe502009dd1657228ba97ca972432a826727cb7833c0100fd6a6000",
+      "modVersion": "6.1.0",
+      "sizeBytes": 3636835,
+      "downloadCount": 4,
+      "releasedAt": "2026-11-30T14:32:47Z"
+    },
     {
       "tag": "v6.0.0",
       "kind": "release",
@@ -34,7 +88,7 @@
       "sha256": "771abfdd20396902df925b6e2dd0e624d9fd20c67da35bcd4f45d6708ebcdbf6",
       "modVersion": "6.0.0",
       "sizeBytes": 3533298,
-      "downloadCount": 22,
+      "downloadCount": 44,
       "releasedAt": "2026-11-29T22:29:12Z"
     },
     {
@@ -88,7 +142,7 @@
       "sha256": "9fa3ae3ca58c216939dced023682afbba00cb6e2f0f5fdbad5c0a2d65eab511b",
       "modVersion": "5.12.1",
       "sizeBytes": 3169240,
-      "downloadCount": 157,
+      "downloadCount": 158,
       "releasedAt": "2026-11-15T21:05:59Z"
     },
     {
