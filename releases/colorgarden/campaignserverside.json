@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "colorgarden/campaignserverside",
-  "generatedAt": "2026-11-29T07:21:55.538Z",
+  "generatedAt": "2026-12-02T10:48:34.885Z",
   "modType": "java",
   "meta": {
     "name": "Campaign Server Side",
     "author": "CampaignServerSide",
     "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands.",
-    "version": "0.0.5.2-beta",
+    "version": "1.0.0",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.0.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/colorgarden/CampaignServerSide/releases/download/v1.0.0/CampaignServerSide.jar",
+      "sha256": "39ff9b06e3ddb5a98cc053ccd9a213d9844cb621b22d0ee6f51a77c4a7f014bb",
+      "modVersion": "1.0.0",
+      "sizeBytes": 470316,
+      "downloadCount": 10,
+      "releasedAt": "2026-12-02T06:56:16Z"
+    },
     {
       "tag": "v0.0.5.2-beta",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "1d94c050078d79fdb4c398780baed7e738308ad9a7e5ef38cd8e6446a2be06f0",
       "modVersion": "0.0.5.2-beta",
       "sizeBytes": 470121,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "releasedAt": "2026-11-13T05:20:12Z",
       "prerelease": true
     },
@@ -53,7 +71,7 @@
       "sha256": "073d99e7506fdbc84f1ae2209fe1505ec974d0f4d1d887159a30fa0cf50d4624",
       "modVersion": "0.0.5.1-beta",
       "sizeBytes": 467554,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-11-12T23:09:58Z",
       "prerelease": true
     },
@@ -72,7 +90,7 @@
       "sha256": "fa1e409d484c646d2453e3353ae6ca578fe32904bd01a2ea323e8b953cf13991",
       "modVersion": "0.0.5-beta",
       "sizeBytes": 466874,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "releasedAt": "2026-11-12T13:45:13Z",
       "prerelease": true
     },
@@ -91,7 +109,7 @@
       "sha256": "f8fe8ff637368fe869f6397f1eb9a9690eab8600a0b6e1f92204cd45773d5850",
       "modVersion": "0.0.4-beta",
       "sizeBytes": 456949,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-11-07T18:13:00Z",
       "prerelease": true
     },
@@ -167,7 +185,7 @@
       "sha256": "2de7013ca90f6b23ed9618a2307cca4b3ee87cd871ba77e8766e5eef899b262a",
       "modVersion": "0.0.1-alpha",
       "sizeBytes": 179826,
-      "downloadCount": 7,
+      "downloadCount": 9,
       "releasedAt": "2026-11-04T13:08:06Z",
       "prerelease": true
     }

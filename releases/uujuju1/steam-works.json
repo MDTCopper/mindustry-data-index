@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "uujuju1/steam-works",
-  "generatedAt": "2026-12-01T10:53:29.198Z",
+  "generatedAt": "2026-12-02T10:48:34.885Z",
   "modType": "java",
   "meta": {
     "name": "sw",
     "author": "Liz Aurora",
     "description": "No nowhere has nothing anywhere.",
-    "version": "6.1",
+    "version": "7",
     "minGameVersion": "160.7",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "7.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/7.0/SteamWorks.jar",
+      "sha256": "d3db228b88a7270fbd13ecad546bc92d5d2468f6ca6ca5fff9988621bdc23a7f",
+      "modVersion": "7",
+      "sizeBytes": 35181172,
+      "downloadCount": 54,
+      "releasedAt": "2026-12-01T23:31:30Z"
+    },
     {
       "tag": "6.1",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "ab1943850d36f24e9feafb057c0f9017fc337fe1e5368660a07c6c845667e8b8",
       "modVersion": "6.1",
       "sizeBytes": 31905883,
-      "downloadCount": 1253,
+      "downloadCount": 1285,
       "releasedAt": "2026-11-07T03:26:18Z"
     },
     {
@@ -304,7 +322,7 @@
       "sha256": "0817bf44770fefbc47a0cf8a915c25ef9c4aaa0cfeb442123cd8ba05af31fa0a",
       "modVersion": "1",
       "sizeBytes": 4361314,
-      "downloadCount": 4931,
+      "downloadCount": 4932,
       "releasedAt": "2026-01-01T02:34:47Z"
     },
     {
@@ -411,7 +429,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha6-fix1/SteamWorks.jar",
       "modVersion": "1.0.Alpha7",
       "sizeBytes": 17429710,
-      "downloadCount": 6248,
+      "downloadCount": 6249,
       "releasedAt": "2025-03-19T15:45:20Z"
     },
     {
@@ -428,7 +446,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha6/SteamWorks.jar",
       "modVersion": "1.0.Alpha6",
       "sizeBytes": 17429495,
-      "downloadCount": 248,
+      "downloadCount": 249,
       "releasedAt": "2025-03-18T00:41:06Z"
     },
     {
@@ -445,7 +463,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha5/SteamWorks.jar",
       "modVersion": "1.0.Alpha5",
       "sizeBytes": 17144786,
-      "downloadCount": 2921,
+      "downloadCount": 2922,
       "releasedAt": "2025-02-03T16:34:34Z"
     },
     {
@@ -462,7 +480,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha4/SteamWorks.jar",
       "modVersion": "1.0.Alpha4",
       "sizeBytes": 17441479,
-      "downloadCount": 4587,
+      "downloadCount": 4588,
       "releasedAt": "2024-11-29T23:02:08Z"
     },
     {
@@ -479,7 +497,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha3/SteamWorks.jar",
       "modVersion": "1.0.Alpha3",
       "sizeBytes": 17744715,
-      "downloadCount": 1181,
+      "downloadCount": 1182,
       "releasedAt": "2024-10-21T20:28:19Z"
     },
     {
@@ -496,7 +514,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha2/SteamWorks.jar",
       "modVersion": "1.0.Alpha2",
       "sizeBytes": 17734000,
-      "downloadCount": 1004,
+      "downloadCount": 1005,
       "releasedAt": "2024-09-02T02:04:31Z"
     },
     {
@@ -513,7 +531,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.Alpha1/SteamWorks.jar",
       "modVersion": "1.0.Alpha1",
       "sizeBytes": 17851015,
-      "downloadCount": 2756,
+      "downloadCount": 2757,
       "releasedAt": "2024-07-11T01:32:48Z"
     },
     {
@@ -530,7 +548,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.8-alpha/SteamWorks.jar",
       "modVersion": "1.0.Alpha",
       "sizeBytes": 15063634,
-      "downloadCount": 4007,
+      "downloadCount": 4008,
       "releasedAt": "2024-05-05T20:10:58Z"
     },
     {
@@ -547,7 +565,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha1/Steam-Works.jar",
       "modVersion": "1.0.Alpha",
       "sizeBytes": 12072737,
-      "downloadCount": 6786,
+      "downloadCount": 6788,
       "releasedAt": "2023-12-29T18:19:26Z"
     },
     {
@@ -564,7 +582,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha/Steam-Works.jar",
       "modVersion": "1.0.Alpha",
       "sizeBytes": 8043456,
-      "downloadCount": 3426,
+      "downloadCount": 3427,
       "releasedAt": "2023-11-20T00:45:58Z"
     },
     {
@@ -581,7 +599,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.7/Steam-Works.jar",
       "modVersion": "1.0.7",
       "sizeBytes": 3447612,
-      "downloadCount": 11542,
+      "downloadCount": 11543,
       "releasedAt": "2023-06-26T15:50:21Z"
     },
     {
@@ -598,7 +616,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.6/Steam-Works.jar",
       "modVersion": "1.0.6",
       "sizeBytes": 512451,
-      "downloadCount": 3649,
+      "downloadCount": 3650,
       "releasedAt": "2023-05-21T21:55:40Z"
     },
     {
@@ -615,7 +633,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.6A1/Steam-Works.jar",
       "modVersion": "1.0.6",
       "sizeBytes": 462847,
-      "downloadCount": 546,
+      "downloadCount": 547,
       "releasedAt": "2023-05-12T02:22:02Z"
     },
     {
@@ -632,7 +650,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.5/Steam-Works.jar",
       "modVersion": "1.0.5",
       "sizeBytes": 378652,
-      "downloadCount": 1146,
+      "downloadCount": 1147,
       "releasedAt": "2023-04-15T12:40:24Z"
     },
     {
@@ -649,7 +667,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.4/Steam-Works.jar",
       "modVersion": "1.0.4",
       "sizeBytes": 334258,
-      "downloadCount": 807,
+      "downloadCount": 808,
       "releasedAt": "2023-03-19T22:53:24Z"
     },
     {
@@ -666,7 +684,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.3/Steam-Works.jar",
       "modVersion": "1.0.3",
       "sizeBytes": 325808,
-      "downloadCount": 925,
+      "downloadCount": 926,
       "releasedAt": "2023-02-24T23:09:30Z"
     },
     {
@@ -683,7 +701,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.1/Steam-Works.jar",
       "modVersion": "1.0.1",
       "sizeBytes": 260358,
-      "downloadCount": 1069,
+      "downloadCount": 1070,
       "releasedAt": "2023-01-28T02:18:16Z"
     },
     {
@@ -700,7 +718,7 @@
       "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0/Steam-Works.jar",
       "modVersion": "1",
       "sizeBytes": 238811,
-      "downloadCount": 955,
+      "downloadCount": 956,
       "releasedAt": "2022-12-31T00:28:23Z"
     }
   ]

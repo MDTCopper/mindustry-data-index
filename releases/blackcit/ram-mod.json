@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "blackcit/ram-mod",
+  "generatedAt": "2026-12-02T10:48:34.885Z",
+  "modType": "java",
+  "meta": {
+    "name": "ram",
+    "author": "BlackCit",
+    "description": "Добавляет плавные анимации, физику частиц, отдачу, дым и динамические эффекты для одиночной и сетевой игры.",
+    "version": "1.0",
+    "minGameVersion": "160",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "ram.RamMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "Bro",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/BlackCit/Ram-Mod/releases/download/Bro/RAM-Universal.jar",
+      "sha256": "4913a95bd4434815b0616581ed8af62805d4d3adf6d5b4e323cace256c441512",
+      "modVersion": "1.0",
+      "sizeBytes": 76604,
+      "downloadCount": 18,
+      "releasedAt": "2026-11-26T19:15:00Z"
+    }
+  ]
+}
