@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "palle00/eclipse-build",
-  "generatedAt": "2026-12-02T10:48:34.885Z",
+  "generatedAt": "2026-12-03T15:02:54.477Z",
   "modType": "java",
   "meta": {
     "name": "eclipse",
     "author": "palle00",
     "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare.",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/palle00/ECLIPSE-build/releases/download/v1.1.0/Eclipse.jar",
+      "sha256": "1c7e4250ac204b1eda765b528670576999e03c0c6ec763a6b488b0e0a4d70316",
+      "modVersion": "1.1.0",
+      "sizeBytes": 3701437,
+      "downloadCount": 143,
+      "releasedAt": "2026-12-02T14:08:16Z"
+    },
     {
       "tag": "v1.0.1",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "b053f777bca9504cbc75dee66fe684e23a4e74f466024de81112e158514fc5cd",
       "modVersion": "1.0.1",
       "sizeBytes": 3099878,
-      "downloadCount": 580,
+      "downloadCount": 591,
       "releasedAt": "2026-11-25T20:10:57Z"
     },
     {
@@ -196,7 +214,7 @@
       "sha256": "ac91749c93f0fdbdc37fcfaf5c55220fd62b4e7ffb9461fd6e2846f61b259639",
       "modVersion": "0.2.0",
       "sizeBytes": 1996927,
-      "downloadCount": 5,
+      "downloadCount": 6,
       "releasedAt": "2026-11-13T11:52:44Z"
     },
     {
@@ -214,7 +232,7 @@
       "sha256": "023bd2451c2b6eee47e61d0b6426e4a127903b27db6311632bb5c253e5dc944e",
       "modVersion": "0.1.0",
       "sizeBytes": 1995622,
-      "downloadCount": 10,
+      "downloadCount": 11,
       "releasedAt": "2026-11-13T11:45:16Z"
     }
   ]

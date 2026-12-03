@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/logicsugar",
-  "generatedAt": "2026-12-02T10:48:34.885Z",
+  "generatedAt": "2026-12-03T15:02:54.477Z",
   "modType": "java",
   "meta": {
     "name": "LogicSugar",
     "author": "DeterMination-Wind",
     "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog.",
-    "version": "6.2.1",
+    "version": "6.3.0",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v6.3.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/LogicSugar/releases/download/v6.3.0/LogicSugar-v6.3.0.jar",
+      "sha256": "35e9bce9fe58a0054118caaa034805c2ca02fc793558bd24e52cfaccf2cdbcd7",
+      "modVersion": "6.3.0",
+      "sizeBytes": 3824782,
+      "downloadCount": 12,
+      "releasedAt": "2026-12-03T08:19:42Z"
+    },
     {
       "tag": "v6.2.1",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "d377569a0fcd822d513ff1fc65900a6b40c1dda0b45ad97bb754b1252b707ab7",
       "modVersion": "6.2.1",
       "sizeBytes": 3732028,
-      "downloadCount": 18,
+      "downloadCount": 72,
       "releasedAt": "2026-12-02T04:59:06Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "1469e41324e6f9ddcda6aa2f98f31ebe0d23663bf8105148662656f230f565d5",
       "modVersion": "6.2.0",
       "sizeBytes": 3710560,
-      "downloadCount": 49,
+      "downloadCount": 50,
       "releasedAt": "2026-12-01T09:29:35Z"
     },
     {
@@ -70,7 +88,7 @@
       "sha256": "f455bab0176e36ca12a569af43c588e863d926d165ea4535136198ddd67c96ce",
       "modVersion": "6.1.4",
       "sizeBytes": 3706852,
-      "downloadCount": 6,
+      "downloadCount": 7,
       "releasedAt": "2026-12-01T07:12:50Z"
     },
     {
@@ -88,7 +106,7 @@
       "sha256": "95fc1383bb2b034b54f15ef7e0be40fffd27f53de85c0db00b3cdffc2af79ef4",
       "modVersion": "6.1.3",
       "sizeBytes": 3678474,
-      "downloadCount": 14,
+      "downloadCount": 15,
       "releasedAt": "2026-12-01T01:21:58Z"
     },
     {
@@ -106,7 +124,7 @@
       "sha256": "31a8753544e110b3fd79793eecaee8770c8ae3830394823b63e7a006b427aab0",
       "modVersion": "6.1.2",
       "sizeBytes": 3673093,
-      "downloadCount": 24,
+      "downloadCount": 25,
       "releasedAt": "2026-11-30T15:39:42Z"
     },
     {
@@ -124,7 +142,7 @@
       "sha256": "a7063fc9941e032a5ea0f53a232e8e649bb4211cd6a9f0450ce71bcf10351d45",
       "modVersion": "6.1.1",
       "sizeBytes": 3669255,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-11-30T15:21:11Z"
     },
     {
@@ -142,7 +160,7 @@
       "sha256": "b2deb9a6ebe502009dd1657228ba97ca972432a826727cb7833c0100fd6a6000",
       "modVersion": "6.1.0",
       "sizeBytes": 3636835,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "releasedAt": "2026-11-30T14:32:47Z"
     },
     {
@@ -160,7 +178,7 @@
       "sha256": "771abfdd20396902df925b6e2dd0e624d9fd20c67da35bcd4f45d6708ebcdbf6",
       "modVersion": "6.0.0",
       "sizeBytes": 3533298,
-      "downloadCount": 44,
+      "downloadCount": 45,
       "releasedAt": "2026-11-29T22:29:12Z"
     },
     {
@@ -178,7 +196,7 @@
       "sha256": "677575bfe8f5b5cfbcb1e82d809271f46f50b512bdb3cfa3c9329caab06cca90",
       "modVersion": "5.13.1",
       "sizeBytes": 2891337,
-      "downloadCount": 149,
+      "downloadCount": 150,
       "releasedAt": "2026-11-26T09:41:41Z"
     },
     {
@@ -196,7 +214,7 @@
       "sha256": "9dc5a7b2b8adf0f4d487758d2aa95e61e4f988525a95008348d0f053f375d8f0",
       "modVersion": "5.13.0",
       "sizeBytes": 2890396,
-      "downloadCount": 117,
+      "downloadCount": 118,
       "releasedAt": "2026-11-21T15:18:01Z"
     },
     {
@@ -214,7 +232,7 @@
       "sha256": "9fa3ae3ca58c216939dced023682afbba00cb6e2f0f5fdbad5c0a2d65eab511b",
       "modVersion": "5.12.1",
       "sizeBytes": 3169240,
-      "downloadCount": 158,
+      "downloadCount": 159,
       "releasedAt": "2026-11-15T21:05:59Z"
     },
     {
@@ -232,7 +250,7 @@
       "sha256": "b41a4991fe66c75b214f7255947c4505a722727bda4362cef857cb95eb2e9f6c",
       "modVersion": "5.12.0",
       "sizeBytes": 3169229,
-      "downloadCount": 15,
+      "downloadCount": 16,
       "releasedAt": "2026-11-15T15:39:44Z"
     },
     {
@@ -250,7 +268,7 @@
       "sha256": "aa69c80ae71b881f265782fd65595172456fa373793fba6b88d9d101a1618397",
       "modVersion": "5.11.0",
       "sizeBytes": 3143843,
-      "downloadCount": 240,
+      "downloadCount": 241,
       "releasedAt": "2026-11-05T10:17:38Z"
     },
     {
@@ -268,7 +286,7 @@
       "sha256": "b96c481d73b433a72519809a51918670dd556b746a02bd132b5b6066b4d40371",
       "modVersion": "5.10.0",
       "sizeBytes": 3134265,
-      "downloadCount": 69,
+      "downloadCount": 70,
       "releasedAt": "2026-11-02T16:20:01Z"
     },
     {
@@ -286,7 +304,7 @@
       "sha256": "9633175065eba85d706cf60ea1d70a756b31745bdfe43eb7552d02ff6c5e3d43",
       "modVersion": "5.9.2",
       "sizeBytes": 3115492,
-      "downloadCount": 289,
+      "downloadCount": 290,
       "releasedAt": "2026-10-18T09:25:12Z"
     },
     {
@@ -304,7 +322,7 @@
       "sha256": "fae4b0c1f9cea66bd590a4e3da036d1cc22929b7cf6837398c481f370b614bf3",
       "modVersion": "5.9.1",
       "sizeBytes": 3115420,
-      "downloadCount": 125,
+      "downloadCount": 126,
       "releasedAt": "2026-10-15T04:49:10Z"
     },
     {
@@ -322,7 +340,7 @@
       "sha256": "402f1baa136ca580de00b57bb3358001e777dc3085e973caf0cd5d3159bc9041",
       "modVersion": "5.9.0",
       "sizeBytes": 3115394,
-      "downloadCount": 120,
+      "downloadCount": 121,
       "releasedAt": "2026-10-11T02:53:35Z"
     },
     {
@@ -340,7 +358,7 @@
       "sha256": "50da7e56726c2b4f35bdc7c3662800be7bfbb3c810de24bbe9bdd70b267d15fd",
       "modVersion": "5.8.0",
       "sizeBytes": 3108112,
-      "downloadCount": 19,
+      "downloadCount": 20,
       "releasedAt": "2026-10-04T23:59:52Z",
       "prerelease": true
     },
@@ -359,7 +377,7 @@
       "sha256": "99a3d28daf97d7c23c72985f31a5bdb0242376a9d9853be5c6aa9c861cd09474",
       "modVersion": "5.7.2",
       "sizeBytes": 3033578,
-      "downloadCount": 312,
+      "downloadCount": 313,
       "releasedAt": "2026-10-04T15:56:32Z"
     },
     {
@@ -377,7 +395,7 @@
       "sha256": "f7474b15c96c04cb46b297c641a9ebda8054cb61a8f1e9ec9a185f6cf89e0528",
       "modVersion": "5.7.1",
       "sizeBytes": 3032608,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "releasedAt": "2026-10-04T14:10:17Z"
     },
     {
@@ -395,7 +413,7 @@
       "sha256": "0e91ea0d6c9e2dd6154d02595eff3d63ecf67bd04c0b01319d0698f8d0cd8754",
       "modVersion": "5.7.0",
       "sizeBytes": 3071019,
-      "downloadCount": 60,
+      "downloadCount": 61,
       "releasedAt": "2026-10-03T16:21:44Z"
     },
     {
@@ -413,7 +431,7 @@
       "sha256": "3dac8b41d964d2ac06020ee235bcf8664390beabb85e3e64bda2dd1248a1095a",
       "modVersion": "5.6.1",
       "sizeBytes": 3043240,
-      "downloadCount": 43,
+      "downloadCount": 44,
       "releasedAt": "2026-10-03T04:58:54Z"
     },
     {
@@ -431,7 +449,7 @@
       "sha256": "e667f9c314a667e28b3defa51164e0b7b245751bc956ccf0bf773636954446b1",
       "modVersion": "5.6.0",
       "sizeBytes": 3041747,
-      "downloadCount": 90,
+      "downloadCount": 91,
       "releasedAt": "2026-10-01T13:09:42Z"
     },
     {
@@ -449,7 +467,7 @@
       "sha256": "da23598acd20d8ce5e6090c6c0613e3a47a57800ddd548011a619d6a98808ca1",
       "modVersion": "5.5.0",
       "sizeBytes": 2899018,
-      "downloadCount": 62,
+      "downloadCount": 63,
       "releasedAt": "2026-09-30T17:25:11Z"
     },
     {
@@ -467,7 +485,7 @@
       "sha256": "46b0e4370916d199525ccaad15a1fdf0c6a3dd77be4108a20d28619676abae6a",
       "modVersion": "5.4.1",
       "sizeBytes": 2851964,
-      "downloadCount": 160,
+      "downloadCount": 161,
       "releasedAt": "2026-09-25T16:59:58Z"
     },
     {
@@ -485,7 +503,7 @@
       "sha256": "338036d8407c69459ea48938f5e5dcc129fe5ecf1497274e176800ad62f3d7b6",
       "modVersion": "5.4.0",
       "sizeBytes": 2834452,
-      "downloadCount": 12,
+      "downloadCount": 13,
       "releasedAt": "2026-09-25T14:12:26Z"
     },
     {
@@ -503,7 +521,7 @@
       "sha256": "287691c056698a9b1f88dda0bc101d1496bf10d69d85635dc84acaaba6e5ac58",
       "modVersion": "5.3.1",
       "sizeBytes": 2769620,
-      "downloadCount": 28,
+      "downloadCount": 29,
       "releasedAt": "2026-09-25T02:16:16Z"
     },
     {
@@ -521,7 +539,7 @@
       "sha256": "f8bee546bd02a309829a86e436fa33f36f0ac20e4ab0f0d1ccfd70e780d3773c",
       "modVersion": "5.3.0",
       "sizeBytes": 2771633,
-      "downloadCount": 25,
+      "downloadCount": 26,
       "releasedAt": "2026-09-24T16:54:36Z"
     },
     {
@@ -539,7 +557,7 @@
       "sha256": "3ce2f448443d4e71faa921015daf7a7b88e4af846aabd5096e502692a0e55dbe",
       "modVersion": "5.2.0",
       "sizeBytes": 2693007,
-      "downloadCount": 160,
+      "downloadCount": 161,
       "releasedAt": "2026-09-19T02:17:34Z"
     },
     {
@@ -557,7 +575,7 @@
       "sha256": "7d4281aac416ba8f0f2537156112b80aee1e662e36a00310066f82377c387ca2",
       "modVersion": "5.1.2",
       "sizeBytes": 2679600,
-      "downloadCount": 26,
+      "downloadCount": 27,
       "releasedAt": "2026-09-18T16:20:44Z"
     },
     {
@@ -575,7 +593,7 @@
       "sha256": "6fa6d1e117ef5645382957d577b36312e77fd20de6cfc6358aad7956b4c841bb",
       "modVersion": "5.1.1",
       "sizeBytes": 2678281,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "releasedAt": "2026-09-18T14:39:33Z"
     },
     {
@@ -593,7 +611,7 @@
       "sha256": "a80d7409c6ac268f6413dcb582d0dafdfd1a20ed695d4ca9bfb5fedd36a1a719",
       "modVersion": "5.1.0",
       "sizeBytes": 2669518,
-      "downloadCount": 131,
+      "downloadCount": 132,
       "releasedAt": "2026-09-13T09:03:45Z"
     },
     {
@@ -606,7 +624,7 @@
       "sha256": "37ecdfe7799e9ae25f4877900a211f200c190caf281ac5d4cd53a9c71a8b8961",
       "modVersion": "5.0.0",
       "sizeBytes": 2596988,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "releasedAt": "2026-09-11T13:35:41Z",
       "prerelease": true
     },
@@ -620,7 +638,7 @@
       "sha256": "03a3ef103eeaa54a4dcc6c3da90654c77ce73ea1eee75ee0a9a08c2df90696e9",
       "modVersion": "4.3.0-be.27771",
       "sizeBytes": 2595310,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "releasedAt": "2026-09-10T17:24:28Z",
       "prerelease": true
     },
@@ -634,7 +652,7 @@
       "sha256": "5e6932964853cfd43dfe7085316d65ff3293625d6c32aa7a02a0dea15714c461",
       "modVersion": "4.2.0-be.27771",
       "sizeBytes": 2549000,
-      "downloadCount": 5,
+      "downloadCount": 6,
       "releasedAt": "2026-09-09T11:47:39Z",
       "prerelease": true
     },
@@ -648,7 +666,7 @@
       "sha256": "76d14ae03c02779f76dfa797c29229730719c6d05d819e894ad6c735f3f50439",
       "modVersion": "4.1.0-be.27771",
       "sizeBytes": 2331701,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "releasedAt": "2026-09-07T13:12:27Z",
       "prerelease": true
     },
@@ -667,7 +685,7 @@
       "sha256": "ab7ec540b2b689c026504eac22d8bccf98f624146ac89812ad9ba7a443b9063f",
       "modVersion": "4.0.0",
       "sizeBytes": 2295040,
-      "downloadCount": 259,
+      "downloadCount": 260,
       "releasedAt": "2026-09-06T03:30:42Z"
     },
     {
@@ -685,7 +703,7 @@
       "sha256": "f32cb49014182f950df05bca731dcfd5ec9f46159af36996a857f67beb22ab0d",
       "modVersion": "3.1.0",
       "sizeBytes": 4600233,
-      "downloadCount": 34,
+      "downloadCount": 36,
       "releasedAt": "2026-09-05T12:28:57Z"
     },
     {
@@ -703,7 +721,7 @@
       "sha256": "84454a76279ed31d80180ae5048b43ef439c3f42b2a496851aa6d5ec756b52a2",
       "modVersion": "3.0.1",
       "sizeBytes": 4409112,
-      "downloadCount": 211,
+      "downloadCount": 213,
       "releasedAt": "2026-08-27T12:51:16Z"
     },
     {
@@ -721,7 +739,7 @@
       "sha256": "08d12219b4d053a1ebf434e94d0a3b7540e477221a8d8238b6f46213b26846ae",
       "modVersion": "3.0.0",
       "sizeBytes": 2123577,
-      "downloadCount": 28,
+      "downloadCount": 29,
       "releasedAt": "2026-08-27T07:07:27Z"
     },
     {
@@ -739,7 +757,7 @@
       "sha256": "2976b19f6ee70bc72ed1fe6469fe97d647dfb33fefe4c27213afcccc3a5b0b81",
       "modVersion": "2.3.0",
       "sizeBytes": 2022181,
-      "downloadCount": 126,
+      "downloadCount": 127,
       "releasedAt": "2026-08-23T14:16:45Z"
     },
     {
@@ -757,7 +775,7 @@
       "sha256": "63a2aab598c146e73fabc00bb12f557f152754f64e235339d8853547d67f0293",
       "modVersion": "2.2.0",
       "sizeBytes": 4186238,
-      "downloadCount": 7,
+      "downloadCount": 9,
       "releasedAt": "2026-08-23T13:53:35Z"
     },
     {
@@ -775,7 +793,7 @@
       "sha256": "553e976dd043fc07a5c873a580ebcdfc273a814a074588ad1c7a5ff957b85f6c",
       "modVersion": "2.1.8",
       "sizeBytes": 4149967,
-      "downloadCount": 18,
+      "downloadCount": 20,
       "releasedAt": "2026-08-23T10:07:44Z"
     },
     {
@@ -793,7 +811,7 @@
       "sha256": "31c538181f6e56837fd798944426270f12c74073ad00ba68ee730c67aa0e76ea",
       "modVersion": "2.1.7",
       "sizeBytes": 4148227,
-      "downloadCount": 171,
+      "downloadCount": 173,
       "releasedAt": "2026-08-18T16:49:59Z"
     },
     {
@@ -811,7 +829,7 @@
       "sha256": "058cb107027bc4db5fca82f9a61621a4e53c4c9c0a6bbf8a1ae3006a2595937c",
       "modVersion": "2.1.6",
       "sizeBytes": 4145145,
-      "downloadCount": 17,
+      "downloadCount": 20,
       "releasedAt": "2026-08-18T16:01:37Z"
     },
     {
@@ -829,7 +847,7 @@
       "sha256": "96912b888703eac1eaba46162e67bd7f9590a81ef7be18c3a9d19f412ba4bf2a",
       "modVersion": "2.1.5",
       "sizeBytes": 4135831,
-      "downloadCount": 50,
+      "downloadCount": 54,
       "releasedAt": "2026-08-18T04:28:39Z"
     },
     {
@@ -847,7 +865,7 @@
       "sha256": "a06ffa68547c7ab83481a231c32b7eed122b2a55cab473c838137338f22e9c8e",
       "modVersion": "2.1.4",
       "sizeBytes": 4133243,
-      "downloadCount": 35,
+      "downloadCount": 39,
       "releasedAt": "2026-08-17T08:49:56Z"
     },
     {
@@ -865,7 +883,7 @@
       "sha256": "a74bab18a3107a0e124536270c312c99a0844cfbb1eacdcdfdcfea9842371ab4",
       "modVersion": "2.1.3",
       "sizeBytes": 4101259,
-      "downloadCount": 3,
+      "downloadCount": 7,
       "releasedAt": "2026-08-17T06:33:37Z"
     },
     {
@@ -883,7 +901,7 @@
       "sha256": "14a08c0f7bcd50218dde0a649ddd0481a3e343b58b2bde9d291d5bca9a78f055",
       "modVersion": "2.1.2",
       "sizeBytes": 4082157,
-      "downloadCount": 172,
+      "downloadCount": 176,
       "releasedAt": "2026-08-10T07:06:17Z"
     },
     {
@@ -901,7 +919,7 @@
       "sha256": "6b4c14cce6a678b1ca2775eda003a7d72c2f23a7381ac04b76f6f6e0a77aec1e",
       "modVersion": "2.1.1",
       "sizeBytes": 4077469,
-      "downloadCount": 40,
+      "downloadCount": 44,
       "releasedAt": "2026-08-09T12:01:00Z"
     },
     {
@@ -919,7 +937,7 @@
       "sha256": "74622af59b8d32c7bffbf68ee4ababb8c37aeece8b5f47f8ba3bb36677c3b635",
       "modVersion": "2.1.0",
       "sizeBytes": 3940118,
-      "downloadCount": 47,
+      "downloadCount": 51,
       "releasedAt": "2026-08-08T17:28:39Z"
     },
     {
@@ -937,7 +955,7 @@
       "sha256": "7dad4c0e97ed02370f06b53a792209c3961c4e056ece5ac983797d9b3702fc5f",
       "modVersion": "2.0.0",
       "sizeBytes": 3929654,
-      "downloadCount": 15,
+      "downloadCount": 19,
       "releasedAt": "2026-08-08T14:23:18Z"
     },
     {
@@ -955,7 +973,7 @@
       "sha256": "91aeb1a2d84b8d1fe139941023baf7807febab4b10a385a0938af92dde044c33",
       "modVersion": "1.1.4",
       "sizeBytes": 3852846,
-      "downloadCount": 30,
+      "downloadCount": 34,
       "releasedAt": "2026-08-08T03:42:39Z"
     },
     {
@@ -973,7 +991,7 @@
       "sha256": "bcaa0bcd487fdc19f1904c83aa20cf30a9c99982ab19b44d4f43d7d40a56da21",
       "modVersion": "1.1.3",
       "sizeBytes": 3852846,
-      "downloadCount": 54,
+      "downloadCount": 58,
       "releasedAt": "2026-08-06T11:33:39Z"
     },
     {
@@ -991,7 +1009,7 @@
       "sha256": "44a7ac7f0e8b08ba7bd098e67c44ed698a5f0cefc3fa73fd59f13b551ddbd57f",
       "modVersion": "1.1.2",
       "sizeBytes": 3852446,
-      "downloadCount": 45,
+      "downloadCount": 49,
       "releasedAt": "2026-08-05T14:22:09Z"
     },
     {
@@ -1009,7 +1027,7 @@
       "sha256": "630b5c96fa2f0c2d4185e35e3b493b50518bcb7b45e81264dc4fc4b5030b4fd1",
       "modVersion": "1.1.1",
       "sizeBytes": 695422,
-      "downloadCount": 211,
+      "downloadCount": 214,
       "releasedAt": "2026-07-27T09:48:29Z"
     },
     {
@@ -1027,7 +1045,7 @@
       "sha256": "2f34d63a58cd4f2335222dfd10dadc20fb7b5d0bcaaf5ccc3aae18fa6a505a72",
       "modVersion": "1.1.0",
       "sizeBytes": 681562,
-      "downloadCount": 17,
+      "downloadCount": 22,
       "releasedAt": "2026-07-27T03:06:11Z"
     },
     {
@@ -1045,7 +1063,7 @@
       "sha256": "77637aa968914ee8e1b7359a7b44050c4f16214ae8706d011a3b76f79c0fbaaf",
       "modVersion": "1.0.0",
       "sizeBytes": 558048,
-      "downloadCount": 19,
+      "downloadCount": 25,
       "releasedAt": "2026-07-26T17:49:50Z"
     }
   ]
