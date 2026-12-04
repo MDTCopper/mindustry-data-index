@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "wu20100210/sector-production-overview",
-  "generatedAt": "2026-12-04T08:56:24.377Z",
+  "generatedAt": "2026-12-04T19:02:06.433Z",
   "modType": "java",
   "meta": {
     "name": "sector-production-overview",
     "author": "123456",
-    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并能在设置中切换每秒/每分钟单位、资源列对齐方式以及自定义资源顺序；模组还默认通过 GitHub 镜像检查更新。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and configure per-second/per-minute units, resource column alignment and a custom resource order in the mod settings. Updates are checked through a GitHub mirror by default.",
-    "version": "1.2",
+    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、视野缩放范围、镜头缩放速度与更新镜像站；另附本地音乐播放器，可播放数据目录 music 文件夹中的音频并显示内嵌歌词（ID3 USLT、Vorbis LYRICS 或同名 .lrc）。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, the camera zoom range and zoom speed, plus a configurable update mirror. A local music player plays audio from the music folder in the data directory and shows embedded lyrics (ID3 USLT, Vorbis LYRICS or a matching .lrc file).",
+    "version": "1.7.2",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,168 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "1.7.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.7.2/Sector-Production-Overview.jar",
+      "sha256": "efd07bc236a637023f4028e9a29e55c52126afa3ea6e54e887f68fe74634b699",
+      "modVersion": "1.7.2",
+      "sizeBytes": 2857795,
+      "downloadCount": 15,
+      "releasedAt": "2026-12-04T16:11:07Z"
+    },
+    {
+      "tag": "1.7.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.7.1/Sector-Production-Overview.jar",
+      "sha256": "fd222984b9b54320d5c0d5bc9abd26447ad0dff27eaee496dac9b187dc27a633",
+      "modVersion": "1.7.1",
+      "sizeBytes": 2853663,
+      "downloadCount": 10,
+      "releasedAt": "2026-12-04T15:37:46Z"
+    },
+    {
+      "tag": "1.7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.7/Sector-Production-Overview.jar",
+      "sha256": "ae007e6fd87dc6368df6f3540147e0c618f65620029a6e38aedf80918e3402f5",
+      "modVersion": "1.7",
+      "sizeBytes": 2847617,
+      "downloadCount": 5,
+      "releasedAt": "2026-12-04T15:03:41Z"
+    },
+    {
+      "tag": "1.6",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.6/Sector-Production-Overview.jar",
+      "sha256": "88d3a07c727b6f7d43cd2706e29d77fa7940287c893823d7a0a1c02ef89e85ec",
+      "modVersion": "1.5",
+      "sizeBytes": 2807811,
+      "downloadCount": 7,
+      "releasedAt": "2026-12-04T14:24:33Z"
+    },
+    {
+      "tag": "1.5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.5.1/Sector-Production-Overview.jar",
+      "sha256": "f94fa08390ffcd56599f041821ecb3d2f3a23f3ca78f29003e9920d33f87bd03",
+      "modVersion": "1.5",
+      "sizeBytes": 2804174,
+      "downloadCount": 8,
+      "releasedAt": "2026-12-04T13:54:35Z"
+    },
+    {
+      "tag": "1.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.5/Sector-Production-Overview.jar",
+      "sha256": "5ecfa4b69c920effce1c63af8e02e0f5cebdc436befd0cb0755b0de1ced8594d",
+      "modVersion": "1.5",
+      "sizeBytes": 2804133,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-04T13:41:44Z"
+    },
+    {
+      "tag": "1.4.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.4.1/Sector-Production-Overview.jar",
+      "sha256": "effe1704841b49dc6af02171be9191ec53e946cbd4c5383fb0bf7353dcd354a8",
+      "modVersion": "1.4.1",
+      "sizeBytes": 2707381,
+      "downloadCount": 22,
+      "releasedAt": "2026-12-04T11:58:25Z"
+    },
+    {
+      "tag": "1.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.4/Sector-Production-Overview.jar",
+      "sha256": "5ceebc8454890f99d5b335cab3456d21a23e4874994f6fdb05b35a3cb15c9566",
+      "modVersion": "1.3",
+      "sizeBytes": 2704927,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-04T11:17:43Z"
+    },
+    {
+      "tag": "1.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.3/Sector-Production-Overview.jar",
+      "sha256": "1db0db4024a2769fd4fe41a3559d59d5c2dd1eb9bfcd79ef93698666633136e1",
+      "modVersion": "1.3",
+      "sizeBytes": 2693861,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-04T10:47:33Z"
+    },
     {
       "tag": "2026-11-29-Build-2",
       "kind": "release",
@@ -34,7 +196,7 @@
       "sha256": "cba2ba19a365ac1f569298b0c55debd508f1895fcf1502b877d10b7661af24b5",
       "modVersion": "1.2",
       "sizeBytes": 2681284,
-      "downloadCount": 71,
+      "downloadCount": 72,
       "releasedAt": "2026-11-29T09:56:53Z"
     },
     {
