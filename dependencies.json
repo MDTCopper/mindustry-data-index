@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-05T13:25:41.141Z",
+  "generatedAt": "2026-12-05T22:11:30.184Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -1494,15 +1494,6 @@
       "version": "0.1",
       "dependencies": []
     },
-    "pictocanvas": {
-      "repo": "deltanedas/pictocanvas",
-      "source": "official",
-      "name": "pictocanvas",
-      "version": "2.5.8",
-      "dependencies": [
-        "ui_lib"
-      ]
-    },
     "ui_lib": {
       "repo": "deltanedas/ui-lib",
       "source": "official",
@@ -1718,6 +1709,20 @@
       "source": "official",
       "name": "Tripwire-dev",
       "version": "1.1.1",
+      "dependencies": []
+    },
+    "my-pump-mod": {
+      "repo": "deuzaoliveira759-cyber/pumps-mod",
+      "source": "official",
+      "name": "my-pump-mod",
+      "version": "1",
+      "dependencies": []
+    },
+    "thalassa-mod": {
+      "repo": "deuzaoliveira759-cyber/thalassa",
+      "source": "official",
+      "name": "thalassa-mod",
+      "version": "1",
       "dependencies": []
     },
     "fancyscience": {
@@ -2458,7 +2463,7 @@
       "repo": "hamsterhat/oct-lib",
       "source": "official",
       "name": "octlib",
-      "version": "1.3",
+      "version": "1.7",
       "dependencies": []
     },
     "hao1337-mod": {
@@ -3201,7 +3206,7 @@
       "version": "1.2",
       "dependencies": []
     },
-    "v4拓展": {
+    "pictocanvas": {
       "repo": "littlefoxhime/v4-expansion",
       "source": "official",
       "name": "V4拓展",
@@ -4089,13 +4094,6 @@
       "source": "official",
       "name": "neo-dustry",
       "version": "v0.3.1",
-      "dependencies": []
-    },
-    "random-things": {
-      "repo": "nikitapos/random-things",
-      "source": "official",
-      "name": "random-things",
-      "version": "v1.3.1",
       "dependencies": []
     },
     "signaturew": {
@@ -5405,7 +5403,7 @@
       "repo": "slashkig/astranium-mod",
       "source": "official",
       "name": "astramod",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "dependencies": []
     },
     "revision": {
@@ -5648,13 +5646,6 @@
       "version": "1.4",
       "dependencies": []
     },
-    "fos": {
-      "repo": "teamoct/fos",
-      "source": "official",
-      "name": "fos",
-      "version": "1.1 beta build-2.2",
-      "dependencies": []
-    },
     "project-viscott": {
       "repo": "teamviscott/modprojectviscott",
       "source": "official",
@@ -5864,7 +5855,7 @@
       "repo": "trmuhittin/mindtranslator",
       "source": "official",
       "name": "MindTranslator",
-      "version": "2.2",
+      "version": "2.4",
       "dependencies": []
     },
     "trrestghgytcftgbcxszdcheatdustry": {
@@ -6353,7 +6344,7 @@
       "repo": "wu20100210/sector-production-overview",
       "source": "official",
       "name": "sector-production-overview",
-      "version": "1.7.5",
+      "version": "1.8",
       "dependencies": []
     },
     "good-mod": {
@@ -6896,7 +6887,6 @@
     "wotanks": "wotanks",
     "azimut": "azimut",
     "carbounits": "carbounits",
-    "pictocanvas": "pictocanvas",
     "uilib": "ui_lib",
     "kadd": "kadd",
     "rainworldostreplace": "rain-world-ost-replace",
@@ -6928,6 +6918,8 @@
     "smartplacement": "smartplacement",
     "stealthpath": "stealth-path",
     "tripwiredev": "tripwire-dev",
+    "mypumpmod": "my-pump-mod",
+    "thalassamod": "thalassa-mod",
     "fancyscience": "fancyscience",
     "directedlib": "directed-lib",
     "sandstormv2": "sand stormv2",
@@ -7135,7 +7127,7 @@
     "notitansmoke": "notitansmoke",
     "randomaccent": "randomaccent",
     "showsecrets": "showsecrets",
-    "v4": "v4拓展",
+    "pictocanvas": "pictocanvas",
     "modlabhoming": "modlab-homing",
     "ed": "ed",
     "quartzindustry": "quartz-industry",
@@ -7258,7 +7250,6 @@
     "timefactor2": "time-factor 2",
     "novaarsenal": "nova-arsenal",
     "neodustry": "neo-dustry",
-    "randomthings": "random-things",
     "signaturew": "signaturew",
     "oe": "oe",
     "imagemsch": "image-msch",
@@ -7468,7 +7459,6 @@
     "aerion": "aerion",
     "chickenlogo": "chickenlogo",
     "erekirmusic": "erekir-music",
-    "fos": "fos",
     "projectviscott": "project-viscott",
     "deltarunemusicpack": "deltarune music pack",
     "silentorchestra": "silent-orchestra",
@@ -7652,10 +7642,6 @@
     "font-icon-lib": [
       "arikoth"
     ],
-    "ui_lib": [
-      "pictocanvas",
-      "canvasforge"
-    ],
     "betamindy": [
       "dt"
     ],
@@ -7684,6 +7670,9 @@
     ],
     "momiji-lib": [
       "ld"
+    ],
+    "ui_lib": [
+      "canvasforge"
     ],
     "terraria-content-mod": [
       "mindtera"
