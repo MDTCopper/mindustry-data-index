@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   releasesFromVersions,
+  sortVersionsNewestFirst,
 } from '../src/model-v3.js';
 import { buildReleasesFile } from '../src/releases.js';
 
@@ -104,5 +105,21 @@ test('版本级 modType：脚本旧版保留 tag，Java 新版取 jar，不再�
   assert.deepEqual(
     internal.map((entry) => entry.modType),
     ['java', 'js', 'js'],
+  );
+});
+
+test('批量恢复的 Release：publishedAt 都是恢复时间时按 tag 版本号排，不把旧版当最新', () => {
+  const restoredAt = '2026-12-04T16:19:00Z';
+  const versions = [
+    { tag: 'v1.7.8', kind: 'release', releasedAt: restoredAt },
+    { tag: 'v1.7.9', kind: 'release', releasedAt: restoredAt },
+    { tag: 'v1.8', kind: 'release', releasedAt: restoredAt },
+    { tag: 'v2.0', kind: 'release', releasedAt: restoredAt },
+    { tag: 'v7_0.1.2', kind: 'release', modVersion: '0.1.2', releasedAt: restoredAt },
+    { tag: 'v2.3.0', kind: 'release', releasedAt: '2026-10-07T13:14:00Z' },
+  ];
+  assert.deepEqual(
+    sortVersionsNewestFirst(versions).map((version) => version.tag),
+    ['v2.3.0', 'v2.0', 'v1.8', 'v1.7.9', 'v1.7.8', 'v7_0.1.2'],
   );
 });

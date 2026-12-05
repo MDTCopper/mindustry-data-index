@@ -241,22 +241,86 @@ export function buildV3Versions({
     }
     versions.push(version);
   }
-  versions.sort((a, b) => {
-    const aTime = a.releasedAt ? Date.parse(a.releasedAt) : Number.NaN;
-    const bTime = b.releasedAt ? Date.parse(b.releasedAt) : Number.NaN;
-    if (!Number.isNaN(aTime) || !Number.isNaN(bTime)) {
-      const av = Number.isNaN(aTime) ? -Infinity : aTime;
-      const bv = Number.isNaN(bTime) ? -Infinity : bTime;
-      if (av !== bv) return bv - av;
-    }
-    // 都没有 releasedAt：按自然版本号降序（v2.0 应排在 v1.0 前），避免字典序把最新版排到后面
-    const byNatural = String(a.tag).localeCompare(String(b.tag), 'en', {
-      numeric: true,
-      sensitivity: 'base',
-    });
-    return byNatural !== 0 ? -byNatural : String(a.tag) < String(b.tag) ? -1 : 1;
+  return sortVersionsNewestFirst(versions);
+}
+
+const BULK_RELEASE_WINDOW_MS = 10 * 60 * 1000;
+
+function compareTagAsc(left, right) {
+  const byNatural = String(left?.tag ?? '').localeCompare(String(right?.tag ?? ''), 'en', {
+    numeric: true,
+    sensitivity: 'base',
   });
-  return versions;
+  if (byNatural !== 0) return byNatural;
+  const a = String(left?.tag ?? '');
+  const b = String(right?.tag ?? '');
+  return a < b ? -1 : a > b ? 1 : 0;
+}
+
+// 取前导数字版本：`v1.10.6` → [1,10,6]，`2.0-alpha` → [2,0]，`v7_0.1.2` 的 modVersion 是 0.1.2。
+function versionNumberKey(version) {
+  const text = String(version?.modVersion ?? version?.tag ?? '').trim();
+  const match = /^[vV]?\s*(\d+(?:\.\d+)*)/.exec(text);
+  return match ? match[1].split('.').map((part) => Number(part)) : null;
+}
+
+function compareVersionNumberDesc(left, right) {
+  const a = versionNumberKey(left);
+  const b = versionNumberKey(right);
+  if (a && b) {
+    const length = Math.max(a.length, b.length);
+    for (let index = 0; index < length; index += 1) {
+      const diff = (b[index] ?? 0) - (a[index] ?? 0);
+      if (diff !== 0) return diff;
+    }
+  }
+  if (Boolean(a) !== Boolean(b)) return a ? -1 : 1;
+  return -compareTagAsc(left, right);
+}
+
+function compareByReleaseDateDesc(a, b) {
+  const aTime = a.releasedAt ? Date.parse(a.releasedAt) : Number.NaN;
+  const bTime = b.releasedAt ? Date.parse(b.releasedAt) : Number.NaN;
+  if (!Number.isNaN(aTime) || !Number.isNaN(bTime)) {
+    const av = Number.isNaN(aTime) ? -Infinity : aTime;
+    const bv = Number.isNaN(bTime) ? -Infinity : bTime;
+    if (av !== bv) return bv - av;
+  }
+  return -compareTagAsc(a, b);
+}
+
+// 同一批 Release 被上游删除后又恢复时，publishedAt 会全部变成恢复时间，
+// 旧版本反而排到最前。检测这种「几分钟内批量重建」的簇：若日期第一名不是版本号最大的 tag，
+// 改按 tag 自然版本号降序，避免把 1.7.8 当成最新版。
+function hasBulkRestoredReleaseTimestamps(versions) {
+  const times = versions
+    .map((version) => (version.releasedAt ? Date.parse(version.releasedAt) : Number.NaN))
+    .filter((time) => !Number.isNaN(time))
+    .sort((a, b) => a - b);
+  if (times.length < 3) return false;
+  let run = 1;
+  for (let index = 1; index < times.length; index += 1) {
+    if (times[index] - times[index - 1] <= BULK_RELEASE_WINDOW_MS) {
+      run += 1;
+      if (run >= 3) return true;
+    } else {
+      run = 1;
+    }
+  }
+  return false;
+}
+
+export function sortVersionsNewestFirst(versions) {
+  const sorted = [...versions];
+  if (hasBulkRestoredReleaseTimestamps(sorted)) {
+    const byVersion = [...sorted].sort(compareVersionNumberDesc);
+    const dateFirst = [...sorted].sort(compareByReleaseDateDesc)[0];
+    const versionFirst = byVersion[0];
+    if (dateFirst && versionFirst && dateFirst.tag !== versionFirst.tag) {
+      return byVersion;
+    }
+  }
+  return sorted.sort(compareByReleaseDateDesc);
 }
 
 // v3 per-mod 文件 → 内部 v2 风格 release/tag 条目（继续复用刷新/合并逻辑）
@@ -320,12 +384,16 @@ export function summarizeVersions(versions) {
   const releaseVersions = versions.filter((item) => item.kind === 'release');
   const visible = versions.filter((item) => item.removed !== true);
   const latest = visible[0] ?? versions[0] ?? null;
-  const releaseUpdatedAt =
+  const maxReleaseAt =
     visible
       .map((item) => item.releasedAt)
       .filter(Boolean)
       .sort()
       .at(-1) ?? null;
+  // 批量恢复的旧 Release 恢复时间不代表更新；用最新语义版本的发布时间
+  const releaseUpdatedAt = hasBulkRestoredReleaseTimestamps(visible)
+    ? latest?.releasedAt ?? maxReleaseAt
+    : maxReleaseAt;
   return {
     releaseCount: releaseVersions.length,
     tagCount: versions.length,
