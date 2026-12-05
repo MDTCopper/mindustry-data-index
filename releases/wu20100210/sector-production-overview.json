@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "wu20100210/sector-production-overview",
-  "generatedAt": "2026-12-05T02:25:54.222Z",
+  "generatedAt": "2026-12-05T08:49:32.187Z",
   "modType": "java",
   "meta": {
     "name": "sector-production-overview",
     "author": "123456",
-    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、视野缩放范围、镜头缩放速度与更新镜像站；另附本地音乐播放器，可播放数据目录 music 文件夹中的音频并显示内嵌歌词（ID3 USLT、Vorbis LYRICS 或同名 .lrc）。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, the camera zoom range and zoom speed, plus a configurable update mirror. A local music player plays audio from the music folder in the data directory and shows embedded lyrics (ID3 USLT, Vorbis LYRICS or a matching .lrc file).",
-    "version": "1.7.2",
+    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, the camera zoom range and zoom speed, plus a configurable update mirror.",
+    "version": "1.7.5",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,60 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "1.7.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.7.5/Sector-Production-Overview.jar",
+      "sha256": "39b92b736e55935f2966eec68d98366eb87e31eb13158a780764b30ef30108df",
+      "modVersion": "1.7.5",
+      "sizeBytes": 2807708,
+      "downloadCount": 18,
+      "releasedAt": "2026-12-05T06:13:05Z"
+    },
+    {
+      "tag": "1.7.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.7.4/Sector-Production-Overview.jar",
+      "sha256": "e68f5f3f6ce3dd4c4dfb82592fa3e45f033c9ba51d66dfa83012b4209f122488",
+      "modVersion": "1.7.4",
+      "sizeBytes": 2881194,
+      "downloadCount": 22,
+      "releasedAt": "2026-12-05T03:27:35Z"
+    },
+    {
+      "tag": "1.7.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.7.3/Sector-Production-Overview.jar",
+      "sha256": "9137cce5266ce1dc1068dc1da28728e3332f37c4bd104a17bfa67d46cc4effb9",
+      "modVersion": "1.7.3",
+      "sizeBytes": 2879235,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-05T03:06:49Z"
+    },
     {
       "tag": "1.7.2",
       "kind": "release",
@@ -34,7 +88,7 @@
       "sha256": "efd07bc236a637023f4028e9a29e55c52126afa3ea6e54e887f68fe74634b699",
       "modVersion": "1.7.2",
       "sizeBytes": 2857795,
-      "downloadCount": 34,
+      "downloadCount": 40,
       "releasedAt": "2026-12-04T16:11:07Z"
     },
     {
@@ -52,7 +106,7 @@
       "sha256": "fd222984b9b54320d5c0d5bc9abd26447ad0dff27eaee496dac9b187dc27a633",
       "modVersion": "1.7.1",
       "sizeBytes": 2853663,
-      "downloadCount": 10,
+      "downloadCount": 11,
       "releasedAt": "2026-12-04T15:37:46Z"
     },
     {
@@ -232,7 +286,7 @@
       "sha256": "f7378da42706cbe7ac6fbfec381ab11d8b17d90462a241ceb87904d02c160817",
       "modVersion": "1",
       "sizeBytes": 2646861,
-      "downloadCount": 51,
+      "downloadCount": 52,
       "releasedAt": "2026-11-28T08:54:03Z"
     }
   ]

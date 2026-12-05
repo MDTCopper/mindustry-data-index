@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "redeagle0705/shinny-dustry",
-  "generatedAt": "2026-12-05T02:25:54.222Z",
+  "generatedAt": "2026-12-05T08:49:32.187Z",
   "modType": "java",
   "meta": {
     "name": "mshaders",
     "author": "REDEagle0705, Claude",
     "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8.",
-    "version": "0.2.9",
+    "version": "0.2.10",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.2.10",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/redeagle0705/Shinny-Dustry/releases/download/v0.2.10/mshaders-0.2.10-release.jar",
+      "sha256": "050cf09b26ea79b320f43e11455e75ab70bf6b38c836c2b3d090a5bb6735ca1b",
+      "modVersion": "0.2.10",
+      "sizeBytes": 3853629,
+      "downloadCount": 4,
+      "releasedAt": "2026-12-05T04:15:24Z"
+    },
     {
       "tag": "v0.2.9",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "95d8503b116f492a355804a765f0a5298d4abdd365b8fec8e388c6baa7fd841d",
       "modVersion": "0.2.9",
       "sizeBytes": 3817233,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "releasedAt": "2026-12-04T22:42:16Z"
     },
     {
@@ -106,7 +124,7 @@
       "sha256": "3d6d2e982de1d9aeb41131eed3d866ff3db55b17ed2a7bf718e59b480e38cbc0",
       "modVersion": "0.2.5",
       "sizeBytes": 3757911,
-      "downloadCount": 158,
+      "downloadCount": 172,
       "releasedAt": "2026-11-30T22:28:20Z"
     },
     {

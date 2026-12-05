@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "new-guys5634/mechy-chaos",
-  "generatedAt": "2026-11-30T00:09:38.970Z",
+  "generatedAt": "2026-12-05T08:49:32.187Z",
   "modType": "json",
   "meta": {
     "name": "mech",
@@ -19,6 +19,22 @@
     "hasJava": false
   },
   "versions": [
+    {
+      "tag": "V1.5.5",
+      "kind": "tag",
+      "modType": "json",
+      "minGameVersion": "145",
+      "gameVersionRanges": [
+        {
+          "from": "145",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/new-guys5634/mechy-chaos/archive/refs/tags/V1.5.5.zip",
+      "modVersion": "1.2",
+      "releasedAt": "2024-08-11T09:40:37Z",
+      "prerelease": true
+    },
     {
       "tag": "v0.29.5",
       "kind": "tag",
@@ -78,7 +94,7 @@
       "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/v0.27/mechy-mod.zip",
       "modVersion": "1.2",
       "sizeBytes": 2385674,
-      "downloadCount": 16,
+      "downloadCount": 18,
       "releasedAt": "2024-12-31T23:46:19Z"
     },
     {
@@ -202,42 +218,6 @@
       "sizeBytes": 1383286,
       "downloadCount": 3,
       "releasedAt": "2024-11-29T20:23:25Z",
-      "prerelease": true
-    },
-    {
-      "tag": "v0.2.1",
-      "kind": "release",
-      "modType": "json",
-      "minGameVersion": "145",
-      "gameVersionRanges": [
-        {
-          "from": "145",
-          "to": "160.8"
-        }
-      ],
-      "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/v0.2.1/mechy-mod.zip",
-      "modVersion": "1.2",
-      "sizeBytes": 1307226,
-      "downloadCount": 2,
-      "releasedAt": "2024-11-08T19:53:31Z",
-      "prerelease": true
-    },
-    {
-      "tag": "v0.2",
-      "kind": "release",
-      "modType": "json",
-      "minGameVersion": "145",
-      "gameVersionRanges": [
-        {
-          "from": "145",
-          "to": "160.8"
-        }
-      ],
-      "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/v0.2/mechy-mod.zip",
-      "modVersion": "1.2",
-      "sizeBytes": 1213878,
-      "downloadCount": 3,
-      "releasedAt": "2024-11-05T06:07:14Z",
       "prerelease": true
     },
     {
@@ -382,8 +362,8 @@
       "prerelease": true
     },
     {
-      "tag": "0.17.5",
-      "kind": "release",
+      "tag": "v0.17.4.1",
+      "kind": "tag",
       "modType": "json",
       "minGameVersion": "145",
       "gameVersionRanges": [
@@ -392,12 +372,8 @@
           "to": "160.8"
         }
       ],
-      "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/0.17.5/mechy-mod.zip",
-      "modVersion": "1.2",
-      "sizeBytes": 937605,
-      "downloadCount": 3,
-      "releasedAt": "2024-10-13T07:10:01Z",
-      "prerelease": true
+      "downloadUrl": "https://github.com/new-guys5634/mechy-chaos/archive/refs/tags/v0.17.4.1.zip",
+      "modVersion": "1.2"
     },
     {
       "tag": "v0.17.4",
@@ -546,22 +522,6 @@
       "downloadUrl": "https://github.com/new-guys5634/mechy-chaos/archive/refs/tags/v0.16.zip",
       "modVersion": "1.2",
       "releasedAt": "2024-08-13T18:52:22Z",
-      "prerelease": true
-    },
-    {
-      "tag": "V1.5.5",
-      "kind": "tag",
-      "modType": "json",
-      "minGameVersion": "145",
-      "gameVersionRanges": [
-        {
-          "from": "145",
-          "to": "160.8"
-        }
-      ],
-      "downloadUrl": "https://github.com/new-guys5634/mechy-chaos/archive/refs/tags/V1.5.5.zip",
-      "modVersion": "1.2",
-      "releasedAt": "2024-08-11T09:40:37Z",
       "prerelease": true
     },
     {
@@ -741,8 +701,8 @@
       "prerelease": true
     },
     {
-      "tag": "v0.17.4.1",
-      "kind": "tag",
+      "tag": "v0.2.1",
+      "kind": "release",
       "modType": "json",
       "minGameVersion": "145",
       "gameVersionRanges": [
@@ -751,8 +711,48 @@
           "to": "160.8"
         }
       ],
-      "downloadUrl": "https://github.com/new-guys5634/mechy-chaos/archive/refs/tags/v0.17.4.1.zip",
-      "modVersion": "1.2"
+      "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/v0.2.1/mechy-mod.zip",
+      "modVersion": "1.2",
+      "sizeBytes": 1307226,
+      "downloadCount": 2,
+      "releasedAt": "2024-11-08T19:53:31Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v0.2",
+      "kind": "release",
+      "modType": "json",
+      "minGameVersion": "145",
+      "gameVersionRanges": [
+        {
+          "from": "145",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/v0.2/mechy-mod.zip",
+      "modVersion": "1.2",
+      "sizeBytes": 1213878,
+      "downloadCount": 3,
+      "releasedAt": "2024-11-05T06:07:14Z",
+      "prerelease": true
+    },
+    {
+      "tag": "0.17.5",
+      "kind": "release",
+      "modType": "json",
+      "minGameVersion": "145",
+      "gameVersionRanges": [
+        {
+          "from": "145",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/New-guys5634/Mechy-chaos/releases/download/0.17.5/mechy-mod.zip",
+      "modVersion": "1.2",
+      "sizeBytes": 937605,
+      "downloadCount": 3,
+      "releasedAt": "2024-10-13T07:10:01Z",
+      "prerelease": true
     }
   ]
 }

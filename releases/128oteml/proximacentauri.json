@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "128oteml/proximacentauri",
-  "generatedAt": "2026-12-03T15:02:54.477Z",
+  "generatedAt": "2026-12-05T08:49:32.187Z",
   "modType": "java",
   "meta": {
     "name": "proxima",
@@ -20,6 +20,41 @@
   },
   "versions": [
     {
+      "tag": "mindustry-mod",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "157.4",
+      "gameVersionRanges": [
+        {
+          "from": "157.4",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/128OTEML/ProximaCentauri/releases/download/mindustry-mod/ProximaCentauri.0.0.1.jar",
+      "sha256": "2affe127b6c1b741205ce0445cdddae619c96d310686c2c033b1d170318d90ae",
+      "modVersion": "1",
+      "sizeBytes": 660131,
+      "downloadCount": 3,
+      "releasedAt": "2026-05-01T10:02:49Z"
+    },
+    {
+      "tag": "Mindustry",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/128oteml/proximacentauri/archive/refs/tags/Mindustry.zip",
+      "modVersion": "1",
+      "sizeBytes": 11020989,
+      "downloadCount": 12,
+      "releasedAt": "2026-02-21T05:26:16Z"
+    },
+    {
       "tag": "0.0.9",
       "kind": "release",
       "modType": "java",
@@ -34,7 +69,7 @@
       "sha256": "2e22c5d089cd26d1592fe12e7ade389dabadeef80c67135c44afbc9284ccb8f1",
       "modVersion": "1",
       "sizeBytes": 3292760,
-      "downloadCount": 199,
+      "downloadCount": 203,
       "releasedAt": "2026-07-07T10:04:00Z"
     },
     {
@@ -108,41 +143,6 @@
       "sizeBytes": 706903,
       "downloadCount": 2,
       "releasedAt": "2026-05-01T10:12:26Z"
-    },
-    {
-      "tag": "mindustry-mod",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "157.4",
-      "gameVersionRanges": [
-        {
-          "from": "157.4",
-          "to": "160.8"
-        }
-      ],
-      "downloadUrl": "https://github.com/128OTEML/ProximaCentauri/releases/download/mindustry-mod/ProximaCentauri.0.0.1.jar",
-      "sha256": "2affe127b6c1b741205ce0445cdddae619c96d310686c2c033b1d170318d90ae",
-      "modVersion": "1",
-      "sizeBytes": 660131,
-      "downloadCount": 3,
-      "releasedAt": "2026-05-01T10:02:49Z"
-    },
-    {
-      "tag": "Mindustry",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.8"
-        }
-      ],
-      "downloadUrl": "https://github.com/128oteml/proximacentauri/archive/refs/tags/Mindustry.zip",
-      "modVersion": "1",
-      "sizeBytes": 11020989,
-      "downloadCount": 12,
-      "releasedAt": "2026-02-21T05:26:16Z"
     }
   ]
 }
