@@ -14,6 +14,7 @@ import {
   longInactivityPenalty,
   newModMultiplier,
   percentileRanks,
+  activityReleaseEntries,
   releaseUpdatesInWindow,
   selectHistoryFiles,
   signedLog1p,
@@ -100,6 +101,24 @@ test('releaseUpdatesInWindow：只计窗口内、有 Release 且未删除的条�
   assert.equal(releaseUpdatesInWindow(releases, NOW, 7), 1);
   assert.equal(releaseUpdatesInWindow(releases, NOW, 30), 2);
   assert.equal(releaseUpdatesInWindow(releases, NOW, 180), 2);
+});
+
+test('activityReleaseEntries：批量恢复的旧 Release 只保留最新语义版本，避免恢复时间算近期活动', () => {
+  const restoredAt = new Date(NOW - 2 * DAY).toISOString();
+  const releases = [
+    { tag: 'v1.7.8', hasRelease: true, publishedAt: restoredAt, modVersion: '1.7.8 beta' },
+    { tag: 'v1.8', hasRelease: true, publishedAt: restoredAt, modVersion: '1.8 beta' },
+    { tag: 'v2.0', hasRelease: true, publishedAt: restoredAt, modVersion: '2.0-alpha-35' },
+    {
+      tag: 'v2.3.0',
+      hasRelease: true,
+      publishedAt: new Date(NOW - 60 * DAY).toISOString(),
+      modVersion: '2.3.0',
+    },
+  ];
+  const activity = activityReleaseEntries(releases);
+  assert.deepEqual(activity.map((release) => release.tag), ['v2.3.0']);
+  assert.equal(releaseUpdatesInWindow(activity, NOW, 7), 0);
 });
 
 test('commitsInWindow / daysSinceLastCommit：52 周数组按 fetchedAt 锚定并支持窗口', () => {

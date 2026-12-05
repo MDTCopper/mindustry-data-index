@@ -74,6 +74,7 @@ import {
   computeHeat,
   daysBetween,
   daysSinceLastCommit,
+  activityReleaseEntries,
   earliestReleasePublishedAt,
   findSnapshotAtOrBefore,
   formatDateKey,
@@ -2456,7 +2457,8 @@ async function runHeat(options, context) {
         : earliestRelease !== null
           ? daysBetween(earliestRelease, nowMs)
           : null;
-    const lastReleaseMs = latestReleasePublishedAt(releases);
+    const activityReleases = activityReleaseEntries(releases);
+    const lastReleaseMs = latestReleasePublishedAt(activityReleases);
     const daysSinceRelease =
       lastReleaseMs !== null
         ? daysBetween(lastReleaseMs, nowMs)
@@ -2514,7 +2516,7 @@ async function runHeat(options, context) {
       releaseUpdates: Object.fromEntries(
         UPDATE_WINDOWS.map((window) => [
           window,
-          releaseUpdatesInWindow(releases, nowMs, window),
+          releaseUpdatesInWindow(activityReleases, nowMs, window),
         ]),
       ),
       commits: Object.fromEntries(

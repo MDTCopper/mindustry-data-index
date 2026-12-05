@@ -3,6 +3,8 @@
 // v2：存量指标用「占全量百分比 + sqrt 柔化 + 少量百分位」；变化量/活动量仍用百分位/log1p，
 // 窗口全 0 记 0；release/提交活动改为更长窗口 + log1p 递减收益后按最大值归一化；新 mod 倍率更陡。
 
+import { sortVersionsNewestFirst } from './model-v3.js';
+
 export const HEAT_FORMAT_VERSION = 1;
 export const HEAT_WINDOWS = [1, 7, 30, 180];
 export const UPDATE_WINDOWS = [7, 30, 90, 180];
@@ -314,6 +316,29 @@ export function snapshotValue(snapshot, repo, field) {
 }
 
 // 最近若干天的 release 更新数（有 Release、未被删除、publishedAt 在窗口内）
+// 批量恢复的 Release（publishedAt 全变成恢复时间）不应算近期更新：
+// 只保留按版本号判定的最新一条，避免恢复旧版本把热度/更新分拉高。
+export function activityReleaseEntries(releases) {
+  const list = (Array.isArray(releases) ? releases : []).filter(
+    (release) => release && release.removed !== true,
+  );
+  if (list.length < 3) return list;
+  const shaped = list.map((release) => ({
+    tag: release.tag,
+    modVersion: release.modVersion,
+    releasedAt: release.publishedAt,
+  }));
+  const ordered = sortVersionsNewestFirst(shaped);
+  const dateFirst = [...shaped]
+    .filter((release) => release.releasedAt)
+    .sort((a, b) => Date.parse(b.releasedAt) - Date.parse(a.releasedAt))[0];
+  if (!dateFirst || !ordered[0] || ordered[0].tag === dateFirst.tag) {
+    return list;
+  }
+  const latest = list.find((release) => release.tag === ordered[0].tag);
+  return latest ? [latest] : list;
+}
+
 export function releaseUpdatesInWindow(releases, nowMs, days) {
   const since = nowMs - days * 86_400_000;
   let count = 0;
