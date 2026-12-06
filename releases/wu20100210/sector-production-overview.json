@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "wu20100210/sector-production-overview",
-  "generatedAt": "2026-12-06T03:14:05.273Z",
+  "generatedAt": "2026-12-06T13:26:51.911Z",
   "modType": "java",
   "meta": {
     "name": "sector-production-overview",
     "author": "123456",
-    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关与间隔、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle and interval, the camera zoom range and zoom speed, plus a configurable update mirror.",
-    "version": "1.8",
+    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关、间隔与显示位置、阻止设备息屏、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle, interval and display position, keep-screen-awake, the camera zoom range and zoom speed, plus a configurable update mirror.",
+    "version": "1.9.1",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,96 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "1.9.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.9.1/Sector-Production-Overview.jar",
+      "sha256": "3e044c554ae840c71913061570b3ca14942359115da2a21bafab315f5c87fa0b",
+      "modVersion": "1.9.1",
+      "sizeBytes": 2855360,
+      "downloadCount": 24,
+      "releasedAt": "2026-12-06T08:39:41Z"
+    },
+    {
+      "tag": "1.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.9/Sector-Production-Overview.jar",
+      "sha256": "a5c55b6132109b94feb7157453d8c95918d02e6d46679d392aff273c1e8bd3f3",
+      "modVersion": "1.9",
+      "sizeBytes": 2837971,
+      "downloadCount": 12,
+      "releasedAt": "2026-12-06T06:28:08Z"
+    },
+    {
+      "tag": "1.8.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.8.4/Sector-Production-Overview.jar",
+      "sha256": "90029e110ab2c3f0c726c7fd24ebb6d7de13fc670d8b73074ee4aedd9740198c",
+      "modVersion": "1.8.4",
+      "sizeBytes": 2849334,
+      "downloadCount": 5,
+      "releasedAt": "2026-12-06T06:11:56Z"
+    },
+    {
+      "tag": "1.8.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.8.2/Sector-Production-Overview.jar",
+      "sha256": "b8e8800632c7eb8d5ea74895697fcf486e88f3a1a96860d9316271690aa760a5",
+      "modVersion": "1.8.2",
+      "sizeBytes": 2853591,
+      "downloadCount": 10,
+      "releasedAt": "2026-12-06T04:44:31Z"
+    },
+    {
+      "tag": "1.8.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wu20100210/Sector-Production-Overview/releases/download/1.8.1/Sector-Production-Overview.jar",
+      "sha256": "798e9e03f7ba3e52251b75c022b7b3f991f942b70fded27f3dc826a4b41d6a9e",
+      "modVersion": "1.8.1",
+      "sizeBytes": 2851465,
+      "downloadCount": 7,
+      "releasedAt": "2026-12-06T04:24:05Z"
+    },
     {
       "tag": "1.8",
       "kind": "release",
@@ -34,7 +124,7 @@
       "sha256": "70a0495a8b57b926f73379cac663c1dc8e8bacd52d526bc2213ac7f847a446e6",
       "modVersion": "1.8",
       "sizeBytes": 2850345,
-      "downloadCount": 36,
+      "downloadCount": 40,
       "releasedAt": "2026-12-05T14:49:44Z"
     },
     {
@@ -268,7 +358,7 @@
       "sha256": "cba2ba19a365ac1f569298b0c55debd508f1895fcf1502b877d10b7661af24b5",
       "modVersion": "1.2",
       "sizeBytes": 2681284,
-      "downloadCount": 74,
+      "downloadCount": 75,
       "releasedAt": "2026-11-29T09:56:53Z"
     },
     {

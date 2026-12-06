@@ -1,16 +1,16 @@
 {
   "formatVersion": 3,
   "repo": "laohuajiofficial/unitarsenal",
-  "generatedAt": "2026-12-06T03:14:05.273Z",
+  "generatedAt": "2026-12-06T13:26:51.911Z",
   "modType": "java",
   "meta": {
     "name": "unit-arsenal",
     "author": "LaoHuaJi",
     "description": "A mindustry mod which allow customize player's unit via using existing contents.",
-    "version": "1.03",
-    "minGameVersion": "158",
+    "version": "1.16.3",
+    "minGameVersion": "160.6",
     "dependencies": {},
-    "hidden": true,
+    "hidden": false,
     "legacyCompatible": false,
     "main": "arsenal.ArsenalMain",
     "java": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "160+",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.6",
+      "gameVersionRanges": [
+        {
+          "from": "160.6",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/LaoHuaJiOfficial/UnitArsenal/releases/download/160%2B/UnitArsenal.jar",
+      "sha256": "b5692922a0b214c45d5167d3ca179b7372d1a609b09f79f4e237c092eb7f598a",
+      "modVersion": "1.16.3",
+      "sizeBytes": 218510,
+      "downloadCount": 12,
+      "releasedAt": "2026-12-06T12:20:35Z"
+    },
     {
       "tag": "1.03",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "e9d5d21fb6497290a93050eddd7af2a7260859c4d7e816b6ea916264224a8ddc",
       "modVersion": "1.03",
       "sizeBytes": 36674,
-      "downloadCount": 5751,
+      "downloadCount": 5765,
       "releasedAt": "2026-06-01T19:06:36Z"
     },
     {
@@ -51,7 +69,7 @@
       "downloadUrl": "https://github.com/LaoHuaJiOfficial/UnitArsenal/releases/download/1.02/UnitArsenal.1.02.jar",
       "modVersion": "1.02",
       "sizeBytes": 36678,
-      "downloadCount": 6746,
+      "downloadCount": 6748,
       "releasedAt": "2025-04-24T12:24:30Z"
     }
   ]
