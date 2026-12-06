@@ -1,14 +1,14 @@
 {
   "formatVersion": 3,
   "repo": "yuria-shikibe/newhorizonmod",
-  "generatedAt": "2026-12-05T21:56:55.560Z",
+  "generatedAt": "2026-12-06T03:14:05.273Z",
   "modType": "java",
   "meta": {
     "name": "new-horizon",
-    "author": "Yuria",
-    "description": "Adds new content, including units, turrets, blocks, etc.\n\n [sky]You can get the Mod Guide in the GitHub-README-MOD Guide.[] You can get there through [accent]<link>[] in the [accent]<Start Dialog>[]\n\n [accent]This mod adds a new setting dialog when starting the game.[] [gray]By choosing the available settings, you can activate the in-game debug panel and advanced loading, which creates outline icons and unit full icons automatically. However, the advanced loading now causes a stuck problem when the game is loaded on a phone. So, for your gaming experience, I made it false by default. If you are confident with your device, activate it. If you find that your device cannot afford it, open the mod file folder and find the 'new-horizon' folder, open the properties file in it, and rewrite the '@active.advance-load' to false, then open the game again.[]",
-    "version": "1.7.8 beta",
-    "minGameVersion": "126.2",
+    "author": "Yuria C.",
+    "description": "Expanded contents, including Units, Turrets, Blocks, etc.",
+    "version": "1.2 beta",
+    "minGameVersion": "122",
     "dependencies": {},
     "hidden": false,
     "legacyCompatible": false,
@@ -33,7 +33,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v2.3.0/NewHorizonMod.2.3.0.jar",
       "modVersion": "2.3.0",
       "sizeBytes": 9677339,
-      "downloadCount": 31921,
+      "downloadCount": 31995,
       "releasedAt": "2026-10-07T13:14:00Z"
     },
     {
@@ -51,7 +51,7 @@
       "sha256": "4d9c1d036e4bfe59f5c790c7064f776d63ebb951f24b4ab9aae71046e4615c87",
       "modVersion": "2.2.1",
       "sizeBytes": 11513541,
-      "downloadCount": 56112,
+      "downloadCount": 56114,
       "releasedAt": "2026-07-31T14:10:35Z"
     },
     {
@@ -69,7 +69,7 @@
       "sha256": "e22ac5762931b35f836b56b2c9b8eebe7b4ec607d47ab997e052f3e4ef20f1bf",
       "modVersion": "2.1.2",
       "sizeBytes": 11046424,
-      "downloadCount": 20638,
+      "downloadCount": 20641,
       "releasedAt": "2026-07-07T07:39:38Z"
     },
     {
@@ -87,7 +87,7 @@
       "sha256": "859489f1152a83457fc7f5e997ad0308de36d0ac5df827ab0835b930465fb5fb",
       "modVersion": "2.1.1",
       "sizeBytes": 10995827,
-      "downloadCount": 2548,
+      "downloadCount": 2549,
       "releasedAt": "2026-07-05T05:43:14Z"
     },
     {
@@ -105,7 +105,7 @@
       "sha256": "3d1f6874d54c9fbaa652c178b87df43e9b597cc0546984bad9491a04f1f8d9e8",
       "modVersion": "2.1.0",
       "sizeBytes": 10886541,
-      "downloadCount": 5957,
+      "downloadCount": 5958,
       "releasedAt": "2026-06-28T12:15:09Z"
     },
     {
@@ -123,7 +123,7 @@
       "sha256": "2a6205cb41d3b947f87d717b26fced8e087f73283f71e3198d9b300115a88448",
       "modVersion": "2.0-pre-beta-4",
       "sizeBytes": 7889286,
-      "downloadCount": 30310,
+      "downloadCount": 30312,
       "releasedAt": "2026-12-04T16:15:33Z"
     },
     {
@@ -141,7 +141,7 @@
       "sha256": "e1d0693ebe3a4390a5ba2b6a1c857bd0b8e20d4f03a4a4cce7cd1e6fe6013899",
       "modVersion": "2.0-pre-beta-1",
       "sizeBytes": 7825647,
-      "downloadCount": 15477,
+      "downloadCount": 15480,
       "releasedAt": "2026-12-04T16:15:36Z"
     },
     {
@@ -158,7 +158,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v2.0/NewHorizonMod.2a36.jar",
       "modVersion": "2.0-alpha-35",
       "sizeBytes": 7456869,
-      "downloadCount": 65846,
+      "downloadCount": 65849,
       "releasedAt": "2026-12-04T16:15:38Z"
     },
     {
@@ -176,7 +176,7 @@
       "sha256": "052545941e5a306b2ca03cb80e90d4138efc4d78db21c44138dd55e5830d0003",
       "modVersion": "2.0_v154_1",
       "sizeBytes": 10522878,
-      "downloadCount": 114829,
+      "downloadCount": 114831,
       "releasedAt": "2026-12-04T16:15:28Z"
     },
     {
@@ -194,7 +194,7 @@
       "sha256": "eb670752043b032edac19d7169179f3cc6057db283a4904117f2c3bb9ac0b038",
       "modVersion": "2.0_v154_0",
       "sizeBytes": 10213876,
-      "downloadCount": 4773,
+      "downloadCount": 4775,
       "releasedAt": "2026-12-04T16:15:31Z"
     },
     {
@@ -1031,6 +1031,584 @@
       "releasedAt": "2026-12-04T16:19:12Z"
     },
     {
+      "tag": "v1.7.7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126.2",
+      "gameVersionRanges": [
+        {
+          "from": "126.2",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.7/NewHorizonMod.jar",
+      "modVersion": "1.7.7 beta",
+      "sizeBytes": 2687219,
+      "downloadCount": 660,
+      "releasedAt": "2026-12-04T16:19:14Z"
+    },
+    {
+      "tag": "v1.7.6",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126.2",
+      "gameVersionRanges": [
+        {
+          "from": "126.2",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.6/NewHorizonMod.jar",
+      "modVersion": "1.7.6 beta",
+      "sizeBytes": 2495408,
+      "downloadCount": 592,
+      "releasedAt": "2026-12-04T16:19:16Z"
+    },
+    {
+      "tag": "v1.7.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126.2",
+      "gameVersionRanges": [
+        {
+          "from": "126.2",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.5/NewHorizonMod.jar",
+      "modVersion": "1.7.5 beta",
+      "sizeBytes": 1921641,
+      "downloadCount": 724,
+      "releasedAt": "2026-12-04T16:19:19Z"
+    },
+    {
+      "tag": "v1.7.4.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126.2",
+      "gameVersionRanges": [
+        {
+          "from": "126.2",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.4.2/NewHorizonMod.jar",
+      "modVersion": "1.7.4.2 beta",
+      "sizeBytes": 1883220,
+      "downloadCount": 525,
+      "releasedAt": "2026-12-04T16:19:21Z"
+    },
+    {
+      "tag": "v1.7.4.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126.2",
+      "gameVersionRanges": [
+        {
+          "from": "126.2",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.4.1/NewHorizonMod.jar",
+      "modVersion": "1.7.4.1 beta",
+      "sizeBytes": 1884273,
+      "downloadCount": 85,
+      "releasedAt": "2026-12-04T16:19:23Z"
+    },
+    {
+      "tag": "v1.7.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126.2",
+      "gameVersionRanges": [
+        {
+          "from": "126.2",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.4/NewHorizonMod.jar",
+      "modVersion": "1.7.4 beta",
+      "sizeBytes": 1880914,
+      "downloadCount": 25,
+      "releasedAt": "2026-12-04T16:19:25Z"
+    },
+    {
+      "tag": "v1.7.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.3/NewHorizonMod.jar",
+      "modVersion": "1.7.3 beta",
+      "sizeBytes": 1606563,
+      "downloadCount": 1129,
+      "releasedAt": "2026-12-04T16:19:27Z"
+    },
+    {
+      "tag": "v1.7.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.2/NewHorizonMod.jar",
+      "modVersion": "1.7.2 beta",
+      "sizeBytes": 1571890,
+      "downloadCount": 671,
+      "releasedAt": "2026-12-04T16:19:29Z"
+    },
+    {
+      "tag": "v1.7.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.1/NewHorizonMod.jar",
+      "modVersion": "1.7.1 beta",
+      "sizeBytes": 1553518,
+      "downloadCount": 99,
+      "releasedAt": "2026-12-04T16:19:32Z"
+    },
+    {
+      "tag": "v1.7.0.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.0.1/NewHorizonMod.jar",
+      "modVersion": "1.7.0.1 beta",
+      "sizeBytes": 1539437,
+      "downloadCount": 486,
+      "releasedAt": "2026-12-04T16:19:34Z"
+    },
+    {
+      "tag": "v1.7.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.7.0/NewHorizonMod.jar",
+      "modVersion": "1.7.0 beta",
+      "sizeBytes": 1533097,
+      "downloadCount": 44,
+      "releasedAt": "2026-12-04T16:19:37Z"
+    },
+    {
+      "tag": "v1.6.9.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.9.1/NewHorizonMod.jar",
+      "modVersion": "1.6.9.1 beta",
+      "sizeBytes": 1526395,
+      "downloadCount": 414,
+      "releasedAt": "2026-12-04T16:19:39Z"
+    },
+    {
+      "tag": "v1.6.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.9/NewHorizonMod.jar",
+      "modVersion": "1.6.9 beta",
+      "sizeBytes": 1509890,
+      "downloadCount": 94,
+      "releasedAt": "2026-12-04T16:19:41Z"
+    },
+    {
+      "tag": "v1.6.8.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "126",
+      "gameVersionRanges": [
+        {
+          "from": "126",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.8.5/NewHorizonMod.jar",
+      "modVersion": "1.6.8.5 beta",
+      "sizeBytes": 1495473,
+      "downloadCount": 71,
+      "releasedAt": "2026-12-04T16:19:43Z"
+    },
+    {
+      "tag": "v1.6.8.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.8.2/NewHorizonMod.jar",
+      "modVersion": "1.6.8.2 beta",
+      "sizeBytes": 1495131,
+      "downloadCount": 470,
+      "releasedAt": "2026-12-04T16:19:46Z"
+    },
+    {
+      "tag": "v1.6.8.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.8.1/NewHorizonMod.jar",
+      "modVersion": "1.6.8.1 beta",
+      "sizeBytes": 1494477,
+      "downloadCount": 43,
+      "releasedAt": "2026-12-04T16:19:48Z"
+    },
+    {
+      "tag": "v1.6.8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.8/NewHorizonMod.jar",
+      "modVersion": "1.6.8 beta",
+      "sizeBytes": 1491199,
+      "downloadCount": 16,
+      "releasedAt": "2026-12-04T16:19:50Z"
+    },
+    {
+      "tag": "v1.6.7.8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.7.8/NewHorizonMod.jar",
+      "modVersion": "1.6.7.8 beta",
+      "sizeBytes": 1471059,
+      "downloadCount": 59,
+      "releasedAt": "2026-12-04T16:19:53Z"
+    },
+    {
+      "tag": "v1.6.7.7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.7.7/NewHorizonMod.jar",
+      "modVersion": "1.6.7.7 beta",
+      "sizeBytes": 1471022,
+      "downloadCount": 12,
+      "releasedAt": "2026-12-04T16:19:55Z"
+    },
+    {
+      "tag": "v1.6.7.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.7.5/NewHorizonMod.jar",
+      "modVersion": "1.6.7.5 beta",
+      "sizeBytes": 1468174,
+      "downloadCount": 57,
+      "releasedAt": "2026-12-04T16:19:57Z"
+    },
+    {
+      "tag": "v1.6.7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.7/NewHorizonMod.jar",
+      "modVersion": "1.6.7 beta",
+      "sizeBytes": 1467639,
+      "downloadCount": 56,
+      "releasedAt": "2026-12-04T16:19:59Z"
+    },
+    {
+      "tag": "v1.6.6.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v1.6.6.5/NewHorizonMod.jar",
+      "modVersion": "1.6.6.5 beta",
+      "sizeBytes": 1448389,
+      "downloadCount": 19,
+      "releasedAt": "2026-12-04T16:20:02Z"
+    },
+    {
+      "tag": "Update1.6.6",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.6.6/NewHorizonMod.jar",
+      "modVersion": "1.6.6 beta",
+      "sizeBytes": 1451221,
+      "downloadCount": 59,
+      "releasedAt": "2026-12-04T16:20:04Z"
+    },
+    {
+      "tag": "Update1.6.5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.6.5.1/NewHorizonMod.jar",
+      "modVersion": "1.6.5.1 beta",
+      "sizeBytes": 1441282,
+      "downloadCount": 106,
+      "releasedAt": "2026-12-04T16:20:06Z"
+    },
+    {
+      "tag": "Update1.6.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.6.4/NewHorizonMod.jar",
+      "modVersion": "1.6.4 beta",
+      "sizeBytes": 1427479,
+      "downloadCount": 252,
+      "releasedAt": "2026-12-04T16:20:08Z"
+    },
+    {
+      "tag": "Update1.6.3.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.6.3.1/NewHorizonMod.jar",
+      "modVersion": "1.6.3.1 beta",
+      "sizeBytes": 1901004,
+      "downloadCount": 145,
+      "releasedAt": "2026-12-04T16:20:11Z"
+    },
+    {
+      "tag": "Update1.6.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.6.1/NewHorizonMod.jar",
+      "modVersion": "1.6.1 beta",
+      "sizeBytes": 1907065,
+      "downloadCount": 156,
+      "releasedAt": "2026-12-04T16:20:13Z"
+    },
+    {
+      "tag": "Update1.6.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "125",
+      "gameVersionRanges": [
+        {
+          "from": "125",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.6.0/NewHorizonMod.jar",
+      "modVersion": "1.6.0 beta",
+      "sizeBytes": 1899989,
+      "downloadCount": 32,
+      "releasedAt": "2026-12-04T16:20:16Z"
+    },
+    {
+      "tag": "Update1.5.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "124",
+      "gameVersionRanges": [
+        {
+          "from": "124",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.5.9/NewHorizonMod.jar",
+      "modVersion": "1.5.9 beta",
+      "sizeBytes": 1210440,
+      "downloadCount": 258,
+      "releasedAt": "2026-12-04T16:20:18Z"
+    },
+    {
+      "tag": "UpdateMod",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "122",
+      "gameVersionRanges": [
+        {
+          "from": "122",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/UpdateMod/NewHorizonMod.jar",
+      "modVersion": "1.5.7.4 beta",
+      "sizeBytes": 1116636,
+      "downloadCount": 283,
+      "releasedAt": "2026-12-04T16:20:20Z"
+    },
+    {
+      "tag": "Update1.5.7.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "122",
+      "gameVersionRanges": [
+        {
+          "from": "122",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.5.7.3/NewHorizonMod.1.5.7.3.jar",
+      "modVersion": "1.5.7.3 beta",
+      "sizeBytes": 1098120,
+      "downloadCount": 658,
+      "releasedAt": "2026-12-04T16:20:22Z"
+    },
+    {
+      "tag": "Update1.5.7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "122",
+      "gameVersionRanges": [
+        {
+          "from": "122",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update1.5.7/NewHorizonMod.1.5.7.jar",
+      "modVersion": "1.5.7 beta",
+      "sizeBytes": 1097890,
+      "downloadCount": 44,
+      "releasedAt": "2026-12-04T16:20:24Z"
+    },
+    {
+      "tag": "1.4.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "122",
+      "gameVersionRanges": [
+        {
+          "from": "122",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/1.4.5/NewHorizonMod.1.4.5.jar",
+      "modVersion": "1.4.5 beta",
+      "sizeBytes": 917242,
+      "downloadCount": 75,
+      "releasedAt": "2026-12-04T16:20:30Z"
+    },
+    {
+      "tag": "Update",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "122",
+      "gameVersionRanges": [
+        {
+          "from": "122",
+          "to": "135.2"
+        }
+      ],
+      "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/Update/NewHorizonMod.1.2.beta.jar",
+      "modVersion": "1.2 beta",
+      "sizeBytes": 636684,
+      "downloadCount": 83,
+      "releasedAt": "2026-12-04T16:20:32Z"
+    },
+    {
       "tag": "0.5.8",
       "kind": "release",
       "modType": "java",
@@ -1044,7 +1622,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.5.8/NewHorizonMod.0.5.8.jar",
       "modVersion": "0.5.8",
       "sizeBytes": 8112316,
-      "downloadCount": 60395,
+      "downloadCount": 60397,
       "releasedAt": "2026-12-04T16:15:41Z"
     },
     {
@@ -1061,7 +1639,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.5.7/NewHorizonMod.0.5.7hotfix.jar",
       "modVersion": "0.5.7",
       "sizeBytes": 7942652,
-      "downloadCount": 15507,
+      "downloadCount": 15509,
       "releasedAt": "2026-12-04T16:15:43Z"
     },
     {
@@ -1078,7 +1656,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.5.4/NewHorizonMod.0.5.4.jar",
       "modVersion": "0.5.4",
       "sizeBytes": 7667980,
-      "downloadCount": 32543,
+      "downloadCount": 32546,
       "releasedAt": "2026-12-04T16:15:45Z"
     },
     {
@@ -1095,7 +1673,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.5.3/NewHorizonMod.0.5.3.2-vietnamese-translation.jar",
       "modVersion": "0.5.3-a",
       "sizeBytes": 15167087,
-      "downloadCount": 18490,
+      "downloadCount": 18492,
       "releasedAt": "2026-12-04T16:15:48Z"
     },
     {
@@ -1112,7 +1690,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.5.2/NewHorizonMod.jar",
       "modVersion": "0.5.2",
       "sizeBytes": 7346096,
-      "downloadCount": 13419,
+      "downloadCount": 13420,
       "releasedAt": "2026-12-04T16:15:51Z"
     },
     {
@@ -1129,7 +1707,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.5.1/NewHorizonMod.jar",
       "modVersion": "0.5.1",
       "sizeBytes": 7101943,
-      "downloadCount": 15810,
+      "downloadCount": 15812,
       "releasedAt": "2026-12-04T16:15:54Z"
     },
     {
@@ -1146,7 +1724,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.5.0/NewHorizonMod.jar",
       "modVersion": "0.5.0",
       "sizeBytes": 7007937,
-      "downloadCount": 13864,
+      "downloadCount": 13866,
       "releasedAt": "2026-12-04T16:15:56Z"
     },
     {
@@ -1163,7 +1741,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.8/NewHorizonMod.jar",
       "modVersion": "0.4.8",
       "sizeBytes": 7100128,
-      "downloadCount": 131263,
+      "downloadCount": 131265,
       "releasedAt": "2026-12-04T16:15:58Z"
     },
     {
@@ -1180,7 +1758,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.7/NewHorizonMod.jar",
       "modVersion": "0.4.2.1",
       "sizeBytes": 6943604,
-      "downloadCount": 3371,
+      "downloadCount": 3372,
       "releasedAt": "2026-12-04T16:16:00Z"
     },
     {
@@ -1197,7 +1775,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.6/NewHorizonMod.jar",
       "modVersion": "0.4.2.1",
       "sizeBytes": 6922982,
-      "downloadCount": 2713,
+      "downloadCount": 2714,
       "releasedAt": "2026-12-04T16:16:03Z"
     },
     {
@@ -1214,7 +1792,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.4/NewHorizonMod.jar",
       "modVersion": "0.4.2.1",
       "sizeBytes": 6721711,
-      "downloadCount": 2652,
+      "downloadCount": 2653,
       "releasedAt": "2026-12-04T16:16:08Z"
     },
     {
@@ -1231,7 +1809,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.3/NewHorizonMod.jar",
       "modVersion": "0.4.2.1",
       "sizeBytes": 6619170,
-      "downloadCount": 1842,
+      "downloadCount": 1843,
       "releasedAt": "2026-12-04T16:16:11Z"
     },
     {
@@ -1248,7 +1826,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/0.4.5/NewHorizonMod.jar",
       "modVersion": "0.4.2.1",
       "sizeBytes": 6861577,
-      "downloadCount": 5823,
+      "downloadCount": 5824,
       "releasedAt": "2026-12-04T16:16:06Z"
     },
     {
@@ -1265,7 +1843,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.2.1/NewHorizonMod.jar",
       "modVersion": "0.4.2",
       "sizeBytes": 6596211,
-      "downloadCount": 1095,
+      "downloadCount": 1096,
       "releasedAt": "2026-12-04T16:16:14Z"
     },
     {
@@ -1282,7 +1860,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.2/NewHorizonMod.jar",
       "modVersion": "0.4.1",
       "sizeBytes": 6593360,
-      "downloadCount": 847,
+      "downloadCount": 848,
       "releasedAt": "2026-12-04T16:16:16Z"
     },
     {
@@ -1299,7 +1877,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4.1/NewHorizonMod.jar",
       "modVersion": "0.4",
       "sizeBytes": 6547566,
-      "downloadCount": 8693,
+      "downloadCount": 8694,
       "releasedAt": "2026-12-04T16:16:18Z"
     },
     {
@@ -1316,7 +1894,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.4/NewHorizonMod.jar",
       "modVersion": "0.3.3",
       "sizeBytes": 6457447,
-      "downloadCount": 1507,
+      "downloadCount": 1508,
       "releasedAt": "2026-12-04T16:16:21Z"
     },
     {
@@ -1333,7 +1911,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.3.3/NewHorizonMod.jar",
       "modVersion": "0.3.3",
       "sizeBytes": 6203251,
-      "downloadCount": 5059,
+      "downloadCount": 5060,
       "releasedAt": "2026-12-04T16:16:23Z"
     },
     {
@@ -1350,7 +1928,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.3.2.2/NewHorizonMod.jar",
       "modVersion": "0.3.1.1",
       "sizeBytes": 6109760,
-      "downloadCount": 7393,
+      "downloadCount": 7394,
       "releasedAt": "2026-12-04T16:16:26Z"
     },
     {
@@ -1367,7 +1945,7 @@
       "downloadUrl": "https://github.com/Yuria-Shikibe/NewHorizonMod/releases/download/v0.3.2/NewHorizonMod.jar",
       "modVersion": "0.3.1.1",
       "sizeBytes": 6101529,
-      "downloadCount": 491,
+      "downloadCount": 493,
       "releasedAt": "2026-12-04T16:16:28Z"
     },
     {
