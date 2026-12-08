@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-08T05:08:49.132Z",
+  "generatedAt": "2026-12-08T18:32:34.825Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -210,6 +210,13 @@
       "source": "official",
       "name": "sectorguessr",
       "version": "1.0",
+      "dependencies": []
+    },
+    "op-things": {
+      "repo": "abezinn/op-mod",
+      "source": "official",
+      "name": "op-things",
+      "version": "1.2.8",
       "dependencies": []
     },
     "invincible cheat mod v8": {
@@ -946,13 +953,6 @@
       "version": "v8-misanthrope-fix-2",
       "dependencies": []
     },
-    "absurd-processors": {
-      "repo": "bufomind/absurd-processors",
-      "source": "official",
-      "name": "absurd-processors",
-      "version": "1.0",
-      "dependencies": []
-    },
     "library": {
       "repo": "c9cps/cdxlib",
       "source": "official",
@@ -1029,7 +1029,7 @@
       "repo": "cardillan/mlogdevtools",
       "source": "official",
       "name": "mlog-assertions-8",
-      "version": "0.14.0",
+      "version": "0.14.1",
       "dependencies": []
     },
     "sector-logic": {
@@ -1718,6 +1718,15 @@
       "version": "1.1.1",
       "dependencies": []
     },
+    "masatomo-sandbox-addon": {
+      "repo": "deuzaoliveira759-cyber/masatomo-sandbox-addon",
+      "source": "official",
+      "name": "masatomo-sandbox-addon",
+      "version": "1.0",
+      "dependencies": [
+        "masatomo"
+      ]
+    },
     "my-pump-mod": {
       "repo": "deuzaoliveira759-cyber/pumps-mod",
       "source": "official",
@@ -2142,13 +2151,6 @@
       "source": "official",
       "name": "notva",
       "version": "0.2",
-      "dependencies": []
-    },
-    "steam-achievements": {
-      "repo": "ffw-99/steam-achievements",
-      "source": "official",
-      "name": "steam-achievements",
-      "version": "0.1.2",
       "dependencies": []
     },
     "weather-optimizer": {
@@ -3645,6 +3647,15 @@
       "name": "[red]Engineer Gaming",
       "version": "2.2",
       "dependencies": []
+    },
+    "o-ru": {
+      "repo": "mimithecat837/omaloon-ru",
+      "source": "official",
+      "name": "o-ru",
+      "version": "0.1 (Omaloon - 0.1.2A Alpha Indev 9)",
+      "dependencies": [
+        "omaloon"
+      ]
     },
     "fooinstaller": {
       "repo": "mindustry-antigrief/installer",
@@ -6744,6 +6755,7 @@
     "edmdustry": "edmdustry",
     "pauseenemy": "pause-enemy",
     "sectorguessr": "sectorguessr",
+    "opthings": "op-things",
     "invinciblecheatmodv8": "invincible cheat mod v8",
     "randommod": "randommod",
     "onlyrouters": "only-routers",
@@ -6848,7 +6860,6 @@
     "efk": "efk",
     "factorysim": "factory-sim",
     "virtuality": "virtuality",
-    "absurdprocessors": "absurd-processors",
     "library": "library",
     "stridentcrisismusicpack": "strident-crisis-music-pack",
     "annoica": "annoica",
@@ -6956,6 +6967,7 @@
     "smartplacement": "smartplacement",
     "stealthpath": "stealth-path",
     "tripwiredev": "tripwire-dev",
+    "masatomosandboxaddon": "masatomo-sandbox-addon",
     "mypumpmod": "my-pump-mod",
     "resonanceaddon": "resonance-addon",
     "thalassamod": "thalassa-mod",
@@ -7016,7 +7028,6 @@
     "extendedui": "extended-ui",
     "putunloaderback": "putunloaderback",
     "notva": "notva",
-    "steamachievements": "steam-achievements",
     "weatheroptimizer": "weather-optimizer",
     "kapdoshir": "kap-dosh-ir",
     "ensmod": "ens-mod",
@@ -7224,6 +7235,7 @@
     "canvasforge": "canvasforge",
     "unittableui": "unit-table-ui",
     "engineergaming": "engineer gaming",
+    "oru": "o-ru",
     "fooinstaller": "fooinstaller",
     "serpdp": "serpdp",
     "vanillaplus": "vanillaplus",
@@ -7685,6 +7697,7 @@
       "arikoth"
     ],
     "masatomo": [
+      "masatomo-sandbox-addon",
       "resonance-addon"
     ],
     "betamindy": [
@@ -7718,6 +7731,9 @@
     ],
     "ui_lib": [
       "canvasforge"
+    ],
+    "omaloon": [
+      "o-ru"
     ],
     "terraria-content-mod": [
       "mindtera"
