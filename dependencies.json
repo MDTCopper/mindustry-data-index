@@ -1,12 +1,19 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-07T15:33:57.995Z",
+  "generatedAt": "2026-12-08T05:08:49.132Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
       "source": "official",
       "name": "scheme-size",
       "version": "3.0.0",
+      "dependencies": []
+    },
+    "cores": {
+      "repo": "0ideafornamaa2/noyau",
+      "source": "official",
+      "name": "cores",
+      "version": "0.1",
       "dependencies": []
     },
     "emelia": {
@@ -1718,6 +1725,15 @@
       "version": "1",
       "dependencies": []
     },
+    "resonance-addon": {
+      "repo": "deuzaoliveira759-cyber/resonanceaddon",
+      "source": "official",
+      "name": "resonance-addon",
+      "version": "1.0",
+      "dependencies": [
+        "masatomo"
+      ]
+    },
     "thalassa-mod": {
       "repo": "deuzaoliveira759-cyber/thalassa",
       "source": "official",
@@ -2128,6 +2144,13 @@
       "version": "0.2",
       "dependencies": []
     },
+    "steam-achievements": {
+      "repo": "ffw-99/steam-achievements",
+      "source": "official",
+      "name": "steam-achievements",
+      "version": "0.1.2",
+      "dependencies": []
+    },
     "weather-optimizer": {
       "repo": "ffw-99/weather-optimization",
       "source": "official",
@@ -2463,7 +2486,7 @@
       "repo": "hamsterhat/oct-lib",
       "source": "official",
       "name": "octlib",
-      "version": "1.7",
+      "version": "1.9",
       "dependencies": []
     },
     "hao1337-mod": {
@@ -5716,6 +5739,13 @@
       "version": "1.0",
       "dependencies": []
     },
+    "speedrun-timer": {
+      "repo": "theking0661/mindustry-speedrun-timer",
+      "source": "official",
+      "name": "speedrun-timer",
+      "version": "1.1",
+      "dependencies": []
+    },
     "tekton": {
       "repo": "thepi14/tekton",
       "source": "official",
@@ -6686,6 +6716,7 @@
   },
   "aliases": {
     "schemesize": "scheme-size",
+    "cores": "cores",
     "emelia": "emelia",
     "erekirmods": "erekir-mods",
     "proxima": "proxima",
@@ -6926,6 +6957,7 @@
     "stealthpath": "stealth-path",
     "tripwiredev": "tripwire-dev",
     "mypumpmod": "my-pump-mod",
+    "resonanceaddon": "resonance-addon",
     "thalassamod": "thalassa-mod",
     "fancyscience": "fancyscience",
     "directedlib": "directed-lib",
@@ -6984,6 +7016,7 @@
     "extendedui": "extended-ui",
     "putunloaderback": "putunloaderback",
     "notva": "notva",
+    "steamachievements": "steam-achievements",
     "weatheroptimizer": "weather-optimizer",
     "kapdoshir": "kap-dosh-ir",
     "ensmod": "ens-mod",
@@ -7476,6 +7509,7 @@
     "anserjuafreeresource": "anser jua free resource",
     "anserjualiquidpackunpack": "anser jua liquid pack unpack",
     "extraeditor": "extra-editor",
+    "speedruntimer": "speedrun-timer",
     "tekton": "tekton",
     "starterbuffer": "starter buffer",
     "tefu": "tefu",
@@ -7649,6 +7683,9 @@
     ],
     "font-icon-lib": [
       "arikoth"
+    ],
+    "masatomo": [
+      "resonance-addon"
     ],
     "betamindy": [
       "dt"

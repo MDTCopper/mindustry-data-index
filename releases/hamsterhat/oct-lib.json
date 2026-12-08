@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "hamsterhat/oct-lib",
-  "generatedAt": "2026-12-07T15:15:35.987Z",
+  "generatedAt": "2026-12-08T05:00:13.293Z",
   "modType": "java",
   "meta": {
     "name": "octlib",
     "author": null,
     "description": "",
-    "version": "1.7",
+    "version": "1.9",
     "minGameVersion": "159",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/HamsterHat/Oct-Lib/releases/download/v1.9/OctLib.jar",
+      "sha256": "70b2c887de90e66241e55585a869bbc2cc76de902f2b022a0b39b77ed6f3a977",
+      "modVersion": "1.9",
+      "sizeBytes": 212922,
+      "downloadCount": 14,
+      "releasedAt": "2026-12-07T17:37:11Z"
+    },
+    {
+      "tag": "v1.8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/HamsterHat/Oct-Lib/releases/download/v1.8/OctLib.jar",
+      "sha256": "54714391692fdfa58162fd2adf368abbde824bbc158a64f866fda85d372e208b",
+      "modVersion": "1.8",
+      "sizeBytes": 212934,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-07T17:19:28Z"
+    },
     {
       "tag": "v1.7",
       "kind": "release",
@@ -34,7 +70,7 @@
       "sha256": "8e5aa2ba67edb1ab7e8e9d8eac3cd162045dd1fc18113488c22a28e82056f1a9",
       "modVersion": "1.7",
       "sizeBytes": 205344,
-      "downloadCount": 23,
+      "downloadCount": 24,
       "releasedAt": "2026-12-05T19:32:14Z"
     },
     {

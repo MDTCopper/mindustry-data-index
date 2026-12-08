@@ -1,0 +1,43 @@
+{
+  "formatVersion": 3,
+  "repo": "deuzaoliveira759-cyber/resonanceaddon",
+  "generatedAt": "2026-12-08T05:00:13.293Z",
+  "modType": "java",
+  "meta": {
+    "name": "resonance-addon",
+    "author": "deuzaoliveira759-cyber",
+    "description": "Adds custom Resonance blocks utilizing Masatomo as a dependency.",
+    "version": "1.0",
+    "minGameVersion": "160",
+    "dependencies": [
+      "masatomo"
+    ],
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": "resonanceaddon.ResonanceAddon",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/deuzaoliveira759-cyber/ResonanceAddon/releases/download/1.0/ResonanceAddonBuild1.jar",
+      "sha256": "fa9612e6ade82be0c71f8b07f415d39adbb03da01b3fe24d6e8c5b9e707d8610",
+      "modVersion": "1.0",
+      "sizeBytes": 97264,
+      "downloadCount": 12,
+      "releasedAt": "2026-12-07T15:40:11Z"
+    }
+  ]
+}
