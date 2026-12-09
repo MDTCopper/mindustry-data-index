@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "sonip362/endustry",
-  "generatedAt": "2026-12-07T03:28:39.245Z",
+  "generatedAt": "2026-12-09T20:52:55.540Z",
   "modType": "js",
   "meta": {
     "name": "endustry",
     "author": "Endustry Team",
     "description": "\nStep into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide.\n",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "minGameVersion": "136",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": false
   },
   "versions": [
+    {
+      "tag": "v0.1.1",
+      "kind": "release",
+      "modType": "js",
+      "minGameVersion": "136",
+      "gameVersionRanges": [
+        {
+          "from": "136",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/sonip362/Endustry/releases/download/v0.1.1/Endustry.zip",
+      "sha256": "3fec120a29200a22d4759b88fe8cc62ddb2be0bb04d95dedf021d84c0259093c",
+      "modVersion": "0.1.1",
+      "sizeBytes": 235082,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-09T10:18:48Z"
+    },
     {
       "tag": "v0.1.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "3002ae89b2e0f9733352190c85548a4ca7557023409dd70e34e9f4980a96bd15",
       "modVersion": "0.1.0",
       "sizeBytes": 221202,
-      "downloadCount": 2,
+      "downloadCount": 4,
       "releasedAt": "2026-12-06T04:47:40Z"
     }
   ]
