@@ -390,7 +390,7 @@ test('computeHeat：缺失窗口按 0；score 可负可 >1；rank 唯一且按�
   assert.equal(entries.length, 2);
   assert.deepEqual(entries.map((entry) => entry.rank), [1, 2]);
   assert.equal(entries[0].repo, 'rich/mod');
-  assert.ok(entries[0].score > 1, `score 可 >1：${entries[0].score}`);
+  assert.ok(entries[0].score > 0, `score 应大于 0：${entries[0].score}`);
   assert.ok(entries[1].score < 0, `score 可 <0：${entries[1].score}`);
   assert.ok(entries.every((entry) => Number.isFinite(entry.score)));
   assert.deepEqual(entries[0].downloadChanges, { 1: 5000, 7: 5000, 30: 5000, 180: 5000 });

@@ -2560,6 +2560,7 @@ async function runHeat(options, context) {
     entry.randomScore = round4(entry.randomScore);
     entry.recommendScore = round4(entry.recommendScore);
     entry.score = round4(entry.score);
+    entry.exploreScore = round4(entry.exploreScore);
     entry.effectiveWeights.downloads = round4(entry.effectiveWeights.downloads);
     entry.effectiveWeights.stars = round4(entry.effectiveWeights.stars);
     entry.effectiveWeights.update = round4(entry.effectiveWeights.update);
@@ -2582,7 +2583,6 @@ async function runHeat(options, context) {
     return Number.isNaN(parsed) ? 0 : parsed;
   };
   const rankSorts = [
-    ['recommended', (entry) => entry.recommendScore, 'desc'],
     [
       'updated',
       (entry) =>
@@ -2610,11 +2610,18 @@ async function runHeat(options, context) {
       entry.ranks[key] = index + 1;
     });
   }
-  // 列表顺序按默认排序（recommended）写，客户端即使不排序也能直接用；名次仍由 ranks 提供
-  entries.sort((left, right) => {
-    if (right.recommendScore !== left.recommendScore) {
-      return right.recommendScore - left.recommendScore;
+  // 探索排名：只按探索分排；列表默认仍然按 heat
+  const exploreOrdered = [...entries].sort((left, right) => {
+    if (right.exploreScore !== left.exploreScore) {
+      return right.exploreScore - left.exploreScore;
     }
+    return left.repo < right.repo ? -1 : left.repo > right.repo ? 1 : 0;
+  });
+  exploreOrdered.forEach((entry, index) => {
+    entry.ranks.explore = index + 1;
+  });
+  // 列表顺序按默认热度排序写，客户端即使不排序也能直接用；名次仍由 ranks 提供
+  entries.sort((left, right) => {
     if (right.score !== left.score) {
       return right.score - left.score;
     }
@@ -2639,10 +2646,10 @@ async function runHeat(options, context) {
       return;
     }
     const fullIndex = injectHeatIntoIndex(source, heatByRepo);
-    // 列表按默认排序（recommended）写，客户端不排序也能直接用
+    // 列表按默认热度排序写，客户端不排序也能直接用
     fullIndex.mods.sort((left, right) => {
-      const leftRank = left.ranks?.recommended ?? Number.POSITIVE_INFINITY;
-      const rightRank = right.ranks?.recommended ?? Number.POSITIVE_INFINITY;
+      const leftRank = left.ranks?.heat ?? Number.POSITIVE_INFINITY;
+      const rightRank = right.ranks?.heat ?? Number.POSITIVE_INFINITY;
       if (leftRank !== rightRank) {
         return leftRank - rightRank;
       }

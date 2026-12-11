@@ -681,8 +681,9 @@ stars 不记）/ `release-added` / `tag-removed` / `release-removed`。首次建
 官方/社区各有两份列表：`index.json` / `community/index.json` 是**默认列表**（只含
 `recommendVisible=true`），`index-full.json` / `community/index-full.json` 是全量列表；
 两份列表条目都带同一个精简 `score` 对象（恰好 6 个字段）。`summary.json/csv` 仍是全量，
-带 `rank`（热度名次）/`recommendVisible` 列。`ranks.heat` 是旧热度权重名次，`ranks.recommended`
-是默认推荐权重名次；**总分不落盘**，客户端用组件分和自己的权重计算。
+带 `rank`（热度名次）/`recommendVisible` 列。`ranks.heat` 是默认排序，`ranks.explore`
+是探索名次；`recommended` 排序暂时移除，后续改为人工维护列表。**总分不落盘**，
+客户端用组件分和自己的权重计算。
 
 ```json
 "score": {
@@ -694,8 +695,8 @@ stars 不记）/ `release-added` / `tag-removed` / `release-removed`。首次建
   "recommendVisible": true
 },
 "ranks": {
-  "recommended": 3,
   "heat": 11,
+  "explore": 40,
   "updated": 12,
   "downloads": 5,
   "stars": 8,
@@ -705,8 +706,9 @@ stars 不记）/ `release-added` / `tag-removed` / `release-removed`。首次建
 
 - 权重/窗口/倍率/惩罚等参数固定在仓库代码 `src/heat.js`；输出不携带总分/中间值。
 - 非 Java 的版本/tag 活动不计入 `updateScore`，改由提交承担 0.8（`NON_JAVA_COMMIT_UPDATE_WEIGHT`）。
-- 推荐权重：下载量 0.25、星标 0.3、更新 0.3、时间戳随机数 0.3、新 mod 加成 0.325、
-  长期不更新扣分 0.4；随机数按 6 小时时间桶固定，跨时间段轮换。默认 `defaultSort = recommended`。
+- `heat` 默认排序：组件分下载 0.4 / 星标 0.5 / 更新 0.1，不再乘新 mod 倍率，
+  只扣长期不更新惩罚；`defaultSort = heat`。
+- `explore`：`0.3×新鲜度 + 0.4×近期变化分 + 0.3×更新分`，新鲜度来自新 mod 倍率。
 - `recommendVisible = score >= MIN_SCORE`（`MIN_SCORE` 默认 `0`，常量在 `src/heat.js`），
   不按长期停更过滤；默认列表严格等于全量列表按该字段过滤的结果。
 - validator 会校验：默认列表 == 全量过滤结果、全局 `ranks.heat` 1..N 唯一、

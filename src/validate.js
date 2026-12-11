@@ -514,12 +514,14 @@ export function validateIndexHeat(mod, { where, errors }) {
       return;
     }
     for (const key of SORT_KEYS) {
+      // 旧数据可能没有 explore；recommended 已从默认排序移除，仅兼容旧产物
+      if (key === 'explore' && ranks[key] === undefined) continue;
       if (!Number.isInteger(ranks[key]) || ranks[key] < 1) {
         errors.push(`${where}.ranks.${key} 应为正整数`);
       }
     }
     for (const key of Object.keys(ranks)) {
-      if (!SORT_KEYS.includes(key)) {
+      if (!SORT_KEYS.includes(key) && key !== 'recommended') {
         errors.push(`${where}.ranks 含未知排序键：${key}`);
       }
     }

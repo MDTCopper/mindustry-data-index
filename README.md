@@ -52,20 +52,19 @@ per-mod 文件：`releases/<owner>/<repo>.json`（≤200 个版本）或
 - **`score`**（6 字段）：`downloadsScore`、`starsScore`、`updateScore`、`penaltyScore`、
   `newModMultiplier`、`recommendVisible`。**总分不落盘**，客户端可用这些组件分按自己的权重计算。
   非 Java 的版本/tag 活动不计入 `updateScore`，改由提交承担 0.8（`NON_JAVA_COMMIT_UPDATE_WEIGHT`）。
-- **`ranks`**：`recommended`（默认排序）、`heat`、`updated`、`downloads`、`stars`、`newest`，
+- **`ranks`**：`heat`（默认排序）、`explore`、`updated`、`downloads`、`stars`、`newest`，
   都是官方+社区合并后的**全局**名次（不是各文件内 1..N；默认列表过滤后序号会有跳号）。
-  列表顶层有 `sortOptions` 与 `defaultSort="recommended"`。
-- 推荐权重在 `src/heat.js` 的 `RECOMMEND_WEIGHTS`：下载 0.25 / 星标 0.3 / 更新 0.3 /
-  6 小时时间桶随机 0.3 / 新 mod 加成 0.325 / 长期不更新扣分 0.4。
-  **随机只用于 `recommended`，`heat` 没有随机因素**。
-- 热度权重（`heat` 排名）：组件分 下载 0.4 / 星标 0.5 / 更新 0.1；
+  列表顶层有 `sortOptions` 与 `defaultSort="heat"`。`recommended` 排序暂时移除，
+  后续改为人工维护列表。
+- **`heat` 排名**：组件分 下载 0.4 / 星标 0.5 / 更新 0.1，**不再乘新 mod 倍率**；
   `downloadsScore = 0.40 总下载量 + 0.35 近期变化 + 0.25 tag 平均下载量`，
   `starsScore = 0.6 总星标 + 0.4 近期变化`；更新分 Java 为 0.7 release + 0.3 commit，
   非 Java 为 0.8 commit。tag 平均下载量只统计有首选资源的 Release，tag-only/source 不计入；
   没有任何可用资源的模组下载项按缺失处理，剩余权重归一。
-  `heat` 排名再乘新 mod 倍率（最高 1.325）并减长期不更新扣分。
   上游把旧 Release 批量恢复时，恢复点前后的快照下载量跳变会从跨过恢复点的变化窗口扣除，
   避免恢复历史版本被当成近期下载增长。
+- **`explore` 排名**：`0.3×新鲜度 + 0.4×近期变化分 + 0.3×更新分`，
+  新鲜度来自新 mod 倍率；旧模组也会参与排名但通常靠后。
   `updated`/`downloads`/`stars`/`newest` 是单一字段排序。
 - **Copper 原生模组**：用 `copper.mod.json`/`copper.mod.hjson`；index 条目带 `copper: true`，`modType` 为 `java`。
 - **`gameVersionRanges`**：实际游戏版本闭区间（如 `[{from:"154",to:"160.7"}]`），按 `minGameVersion`

@@ -30,14 +30,14 @@ export const RECOMMEND_HIDDEN_REASONS = ['score-below-min'];
 // recommended 是默认排序（综合推荐权重），heat 是原有热度权重预设；
 // updated/downloads/stars/newest 是特定字段的极端/单一权重排序。
 export const SORT_OPTIONS = [
-  { key: 'recommended', label: '推荐' },
   { key: 'heat', label: '热度' },
+  { key: 'explore', label: '探索' },
   { key: 'updated', label: '最近更新' },
   { key: 'downloads', label: '下载量' },
   { key: 'stars', label: '星标' },
   { key: 'newest', label: '最新发布' },
 ];
-export const DEFAULT_SORT = 'recommended';
+export const DEFAULT_SORT = 'heat';
 export const SORT_KEYS = SORT_OPTIONS.map((option) => option.key);
 // 推荐排序的权重预设：组件分 + 时间戳随机数（不同时间段推不同的 mod）+ 新 mod 加成 - 长期不更新扣分
 export const RECOMMEND_WEIGHTS = {
@@ -577,16 +577,19 @@ export function computeHeat(mods, { recommendOptions = {}, now = new Date() } = 
           update: COMPONENT_WEIGHTS.update / availableWeight,
         }
       : { ...COMPONENT_WEIGHTS };
+    // 热度 = 长期质量分，不含新 mod 倍率；新 mod 只用于探索榜
     const score = downloadsMissing
       ? (starsScore * COMPONENT_WEIGHTS.stars + updateScore * COMPONENT_WEIGHTS.update) /
-          availableWeight *
-          multiplier -
+          availableWeight -
         penalty * PENALTY_WEIGHT
-      : (downloadsScore * COMPONENT_WEIGHTS.downloads +
-          starsScore * COMPONENT_WEIGHTS.stars +
-          updateScore * COMPONENT_WEIGHTS.update) *
-          multiplier -
+      : downloadsScore * COMPONENT_WEIGHTS.downloads +
+        starsScore * COMPONENT_WEIGHTS.stars +
+        updateScore * COMPONENT_WEIGHTS.update -
         penalty * PENALTY_WEIGHT;
+    const freshness =
+      multiplier > 1 ? (multiplier - 1) / (NEW_MOD_MAX_MULTIPLIER - 1) : 0;
+    const exploreGrowth = 0.6 * downloadChangeScore + 0.4 * starChangeScore;
+    const exploreScore = 0.3 * freshness + 0.4 * exploreGrowth + 0.3 * updateScore;
     // 推荐排序预设：组件分 + 时间戳随机数 + 新 mod 加成 - 长期不更新扣分
     const randomScore = recommendRandomScore(mod.repo, now);
     const newModBonus =
@@ -671,6 +674,7 @@ export function computeHeat(mods, { recommendOptions = {}, now = new Date() } = 
           }),
         },
       score,
+      exploreScore,
       rank: null,
       ageDays: mod.ageDays ?? null,
     };
