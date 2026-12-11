@@ -64,6 +64,8 @@ per-mod 文件：`releases/<owner>/<repo>.json`（≤200 个版本）或
   非 Java 为 0.8 commit。tag 平均下载量只统计有首选资源的 Release，tag-only/source 不计入；
   没有任何可用资源的模组下载项按缺失处理，剩余权重归一。
   `heat` 排名再乘新 mod 倍率（最高 1.325）并减长期不更新扣分。
+  上游把旧 Release 批量恢复时，恢复点前后的快照下载量跳变会从跨过恢复点的变化窗口扣除，
+  避免恢复历史版本被当成近期下载增长。
   `updated`/`downloads`/`stars`/`newest` 是单一字段排序。
 - **Copper 原生模组**：用 `copper.mod.json`/`copper.mod.hjson`；index 条目带 `copper: true`，`modType` 为 `java`。
 - **`gameVersionRanges`**：实际游戏版本闭区间（如 `[{from:"154",to:"160.7"}]`），按 `minGameVersion`

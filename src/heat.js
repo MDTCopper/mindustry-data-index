@@ -339,6 +339,70 @@ export function activityReleaseEntries(releases) {
   return latest ? [latest] : list;
 }
 
+const RESTORE_BURST_WINDOW_MS = 10 * 60 * 1000;
+
+// 找出「批量恢复」的发布时间点：短时间内大量重建 Release，且这一簇里不包含版本号最大的 Release。
+// 返回恢复时间（毫秒），用于把恢复瞬间的总下载量跳变从窗口增量里扣掉。
+export function restoreDatesFromReleases(releases) {
+  const list = (Array.isArray(releases) ? releases : [])
+    .filter(
+      (release) =>
+        release &&
+        release.hasRelease !== false &&
+        release.removed !== true &&
+        release.publishedAt,
+    )
+    .map((release) => ({
+      tag: release.tag,
+      modVersion: release.modVersion,
+      releasedAt: release.publishedAt,
+      time: Date.parse(release.publishedAt),
+    }))
+    .filter((release) => Number.isFinite(release.time))
+    .sort((a, b) => a.time - b.time);
+  if (list.length < 3) return [];
+  const latest = sortVersionsNewestFirst(
+    list.map((release) => ({
+      tag: release.tag,
+      modVersion: release.modVersion,
+      releasedAt: release.releasedAt,
+    })),
+  )[0];
+  const clusters = [];
+  let current = null;
+  for (const release of list) {
+    if (!current || release.time - current[current.length - 1].time > RESTORE_BURST_WINDOW_MS) {
+      current = [release];
+      clusters.push(current);
+    } else {
+      current.push(release);
+    }
+  }
+  return clusters
+    .filter(
+      (cluster) =>
+        cluster.length >= 3 && !cluster.some((release) => release.tag === latest?.tag),
+    )
+    .map((cluster) => cluster[cluster.length - 1].time);
+}
+
+// 恢复点前后最近快照的总下载量差，用来估计恢复瞬间新增的历史下载量
+export function restoreJumpFromSnapshots(snapshots, repo, restoreAt) {
+  const dated = (Array.isArray(snapshots) ? snapshots : [])
+    .map((snapshot) => ({
+      snapshot,
+      time: parseTime(snapshot?.generatedAt),
+    }))
+    .filter((item) => item.time !== null)
+    .sort((a, b) => a.time - b.time);
+  const before = [...dated].reverse().find((item) => item.time <= restoreAt);
+  const after = dated.find((item) => item.time > restoreAt);
+  if (!before || !after) return 0;
+  const beforeValue = snapshotValue(before.snapshot, repo, 'totalDownloads');
+  const afterValue = snapshotValue(after.snapshot, repo, 'totalDownloads');
+  return Math.max(0, afterValue - beforeValue);
+}
+
 export function releaseUpdatesInWindow(releases, nowMs, days) {
   const since = nowMs - days * 86_400_000;
   let count = 0;

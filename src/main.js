@@ -90,6 +90,8 @@ import {
   maintenanceStatus,
   percentileRanks,
   releaseUpdatesInWindow,
+  restoreDatesFromReleases,
+  restoreJumpFromSnapshots,
   round4,
   selectHistoryFiles,
   snapshotValue,
@@ -2458,6 +2460,7 @@ async function runHeat(options, context) {
           ? daysBetween(earliestRelease, nowMs)
           : null;
     const activityReleases = activityReleaseEntries(releases);
+    const restoreDates = restoreDatesFromReleases(releases);
     const lastReleaseMs = latestReleasePublishedAt(activityReleases);
     const daysSinceRelease =
       lastReleaseMs !== null
@@ -2494,9 +2497,23 @@ async function runHeat(options, context) {
       const snapshot = findSnapshotAtOrBefore(previousSnapshots, target);
       const baseDownloads = snapshotValue(snapshot, mod.repo, 'totalDownloads');
       const baseStars = snapshotValue(snapshot, mod.repo, 'stars');
-      downloadChanges[window] = snapshot
+      let downloadDelta = snapshot
         ? (Number(totals?.totalDownloads) || 0) - baseDownloads
         : 0;
+      // 批量恢复的旧 Release 会把历史下载量一次性加进总量；跨过恢复点的窗口要扣掉这次跳变
+      const baseAt = snapshot ? Date.parse(snapshot.generatedAt) : null;
+      if (snapshot && Number.isFinite(baseAt)) {
+        for (const restoreAt of restoreDates) {
+          if (baseAt < restoreAt && restoreAt <= nowMs) {
+            downloadDelta -= restoreJumpFromSnapshots(
+              previousSnapshots,
+              mod.repo,
+              restoreAt,
+            );
+          }
+        }
+      }
+      downloadChanges[window] = Math.max(0, downloadDelta);
       starChanges[window] = snapshot
         ? (Number(totals?.stars) || 0) - baseStars
         : 0;

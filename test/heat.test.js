@@ -16,6 +16,8 @@ import {
   percentileRanks,
   activityReleaseEntries,
   releaseUpdatesInWindow,
+  restoreDatesFromReleases,
+  restoreJumpFromSnapshots,
   selectHistoryFiles,
   signedLog1p,
   stockScores,
@@ -119,6 +121,26 @@ test('activityReleaseEntries：批量恢复的旧 Release 只保留最新语义�
   const activity = activityReleaseEntries(releases);
   assert.deepEqual(activity.map((release) => release.tag), ['v2.3.0']);
   assert.equal(releaseUpdatesInWindow(activity, NOW, 7), 0);
+});
+
+test('restoreDatesFromReleases / restoreJumpFromSnapshots：识别批量恢复并从快照估计跳变', () => {
+  const restoredAt = '2026-12-04T16:19:00Z';
+  const releases = [
+    { tag: 'v1.7.8', hasRelease: true, publishedAt: restoredAt, modVersion: '1.7.8' },
+    { tag: 'v1.7.9', hasRelease: true, publishedAt: restoredAt, modVersion: '1.7.9' },
+    { tag: 'v1.8', hasRelease: true, publishedAt: restoredAt, modVersion: '1.8' },
+    { tag: 'v2.3.0', hasRelease: true, publishedAt: '2026-10-07T13:14:00Z', modVersion: '2.3.0' },
+  ];
+  const dates = restoreDatesFromReleases(releases);
+  assert.equal(dates.length, 1);
+  assert.equal(dates[0], Date.parse(restoredAt));
+
+  const snapshots = [
+    { generatedAt: '2026-11-29T17:08:50.716Z', mods: { 'a/b': { totalDownloads: 1000 } } },
+    { generatedAt: '2026-12-06T22:04:43.072Z', mods: { 'a/b': { totalDownloads: 9000 } } },
+  ];
+  assert.equal(restoreJumpFromSnapshots(snapshots, 'a/b', Date.parse(restoredAt)), 8000);
+  assert.equal(restoreJumpFromSnapshots(snapshots, 'a/missing', Date.parse(restoredAt)), 0);
 });
 
 test('commitsInWindow / daysSinceLastCommit：52 周数组按 fetchedAt 锚定并支持窗口', () => {
