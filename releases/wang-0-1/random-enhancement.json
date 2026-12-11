@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "wang-0-1/random-enhancement",
-  "generatedAt": "2026-12-11T05:51:08.322Z",
+  "generatedAt": "2026-12-11T13:05:52.716Z",
   "modType": "java",
   "meta": {
     "name": "raen",
     "author": "WaNg-0-1",
     "description": "一个给单位或子弹提供随机强化的Java模组\n A Java mod that gives random buffs to units or bullets",
-    "version": "160.4.15",
+    "version": "160.4.16",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,23 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v160.4.16",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/WaNg-0-1/Random-Enhancement/releases/download/v160.4.16/Random-Enhancement.jar",
+      "sha256": "702f77b633b51bf85cf128b0a88d351833f0ca39877a1998ca4288a0e3163871",
+      "modVersion": "160.4.16",
+      "sizeBytes": 672450,
+      "releasedAt": "2026-12-11T13:08:05Z"
+    },
     {
       "tag": "v160.4.15",
       "kind": "release",
@@ -34,7 +51,7 @@
       "sha256": "4bba29a24af3fb913abafb91715bca4c283e75eb803cc4e5c40eb981e93b13b2",
       "modVersion": "160.4.15",
       "sizeBytes": 614833,
-      "downloadCount": 27,
+      "downloadCount": 29,
       "releasedAt": "2026-12-06T12:54:00Z"
     },
     {

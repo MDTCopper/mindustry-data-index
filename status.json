@@ -1,15 +1,20 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-11T13:03:31.243Z",
+  "generatedAt": "2026-12-11T13:25:31.063Z",
   "datasets": {
     "official": {
-      "updatedAt": "2026-12-11T05:51:08.322Z",
+      "updatedAt": "2026-12-11T13:05:52.716Z",
       "modCount": 1002,
-      "releaseCount": 4187,
-      "skipped": []
+      "releaseCount": 4190,
+      "skipped": [
+        {
+          "repo": "0ideafornamaa2/noyau",
+          "reason": "http-404"
+        }
+      ]
     },
     "community": {
-      "updatedAt": "2026-12-11T06:01:24.356Z",
+      "updatedAt": "2026-12-11T13:23:15.238Z",
       "modCount": 490,
       "releaseCount": 858,
       "skipped": []
@@ -28,9 +33,9 @@
     }
   },
   "api": {
-    "requests": 0,
-    "remaining": null,
-    "resetAt": null
+    "requests": 3021,
+    "remaining": 3485,
+    "resetAt": "2026-12-11T14:05:51.000Z"
   },
   "validate": {
     "errors": 2,
