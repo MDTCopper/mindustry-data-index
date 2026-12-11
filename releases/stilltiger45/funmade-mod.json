@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "stilltiger45/funmade-mod",
-  "generatedAt": "2026-12-10T10:22:58.243Z",
+  "generatedAt": "2026-12-11T23:25:43.998Z",
   "modType": "js",
   "meta": {
     "name": "funmade-mod",
     "author": "FunMade",
     "description": "[#ff9c5a]Все ванильные юниты Serpulo и Erekir[] из Mindustry (56 штук) — перенесены для тестов и изучения.",
-    "version": "2.2-alpha",
+    "version": "2.3-alpha",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,25 @@
     "hasJava": false
   },
   "versions": [
+    {
+      "tag": "v2.3-alpha",
+      "kind": "release",
+      "modType": "js",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Stilltiger45/FunMade-mod/releases/download/v2.3-alpha/FunMade-Mod-v2.3-alpha.zip",
+      "sha256": "fd0206069aa95017442534bd688daea7bbf7d3d32b16f8f08ab4ecc37430df55",
+      "modVersion": "2.3-alpha",
+      "sizeBytes": 632535,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-11T19:53:10Z",
+      "prerelease": true
+    },
     {
       "tag": "v2.2-alpha",
       "kind": "release",
@@ -34,7 +53,7 @@
       "sha256": "91afaa544127fb0042d2786c7f51f7693dd2104e38e50386efcd9788f2894ba3",
       "modVersion": "2.2-alpha",
       "sizeBytes": 654301,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "releasedAt": "2026-12-09T19:18:05Z",
       "prerelease": true
     },

@@ -1,14 +1,14 @@
 {
   "formatVersion": 3,
-  "repo": "JiroCab/Nyfalis",
-  "generatedAt": "2026-12-05T08:59:49.365Z",
+  "repo": "jirocab/nyfalis",
+  "generatedAt": "2026-12-11T23:25:43.998Z",
   "modType": "java",
   "meta": {
     "name": "olupis",
-    "author": ";3\nProgramming:\nRushieWashie, Siede, WMF Industries, Otamamori \n---------------------\nSprites:\nRushieWashie, NightmarishWolf, Ethanol10, kapzduke, Otamamori, Catana, Lixie, ItsKirby69\n---------------------\nMaps:\nRushieWashie, MrApple, NightmarishWolf",
-    "description": "(⚠Work in progress⚠)\n Yet another planet mod \nThat does it's best to give the player(s) a bit of something new,\n with a minor hint of what the base game has to offer, focus on RTS controls, and pain on top",
-    "version": "1.7.9",
-    "minGameVersion": "136",
+    "author": ";3\nFounded by:RushieWashie, NightmarishWolf\n With massive help and thanks to: Ethanol10, Siede, WMF Industries, MrApple, Kapzduke, Otamamori, Catana, ItsKirby69, slario&asterisk.txt",
+    "description": "(⚠Work in progress⚠)\n Yet another planet mod \nThat does it's best to give the player(s) a bit of something new,\n with a minor hint of what the base game has to offer, focus on RTS controls, complexity and pain\nStable Releases is v7, Alpha versions is on V8!",
+    "version": "2.0.1",
+    "minGameVersion": "154.3",
     "dependencies": {},
     "hidden": false,
     "legacyCompatible": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "2.0.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154.3",
+      "gameVersionRanges": [
+        {
+          "from": "154.3",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/2.0.1/Nyfalis.jar",
+      "sha256": "0e7938698db156f615983b1fd7792b8bdb1f8ec09ffe9a6e7a411f5057093491",
+      "modVersion": "2.0.1",
+      "sizeBytes": 6202289,
+      "downloadCount": 31,
+      "releasedAt": "2026-12-11T15:14:10Z"
+    },
     {
       "tag": "1.7.9",
       "kind": "release",
@@ -33,7 +51,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.9/Nyfalis-1.7.9.jar",
       "modVersion": "1.7.9",
       "sizeBytes": 5004729,
-      "downloadCount": 16123,
+      "downloadCount": 16124,
       "releasedAt": "2025-02-19T15:21:05Z"
     },
     {
@@ -50,7 +68,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.8/Nyfalis-1.7.8.jar",
       "modVersion": "1.7.8",
       "sizeBytes": 4996371,
-      "downloadCount": 296,
+      "downloadCount": 298,
       "releasedAt": "2025-02-12T18:46:56Z"
     },
     {
@@ -67,7 +85,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.7/Nyfalis-1.7.7.jar",
       "modVersion": "1.7.7",
       "sizeBytes": 4991682,
-      "downloadCount": 177,
+      "downloadCount": 179,
       "releasedAt": "2025-02-08T16:01:17Z"
     },
     {
@@ -84,7 +102,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.6/Nyfalis-1.7.6.jar",
       "modVersion": "1.7.6",
       "sizeBytes": 4977127,
-      "downloadCount": 465,
+      "downloadCount": 467,
       "releasedAt": "2025-01-19T15:41:34Z"
     },
     {
@@ -101,7 +119,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.5/Nyfalis-1.7.5.jar",
       "modVersion": "1.7.5",
       "sizeBytes": 4963621,
-      "downloadCount": 678,
+      "downloadCount": 680,
       "releasedAt": "2024-12-24T14:24:21Z"
     },
     {
@@ -118,7 +136,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.4/Nyfalis-1.7.4.jar",
       "modVersion": "1.7.4",
       "sizeBytes": 4963391,
-      "downloadCount": 45,
+      "downloadCount": 47,
       "releasedAt": "2024-12-24T11:47:56Z"
     },
     {
@@ -135,7 +153,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.3/Nyfalis-1.7.3.jar",
       "modVersion": "1.7.3",
       "sizeBytes": 4955602,
-      "downloadCount": 352,
+      "downloadCount": 354,
       "releasedAt": "2024-12-11T19:40:37Z"
     },
     {
@@ -152,7 +170,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.1/Nyfalis-1.7.1.jar",
       "modVersion": "1.7.1",
       "sizeBytes": 9307565,
-      "downloadCount": 2297,
+      "downloadCount": 2301,
       "releasedAt": "2024-09-18T04:57:42Z"
     },
     {
@@ -169,7 +187,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.7.0/Olupis-1.7.0.jar",
       "modVersion": "1.7.0",
       "sizeBytes": 4650672,
-      "downloadCount": 212,
+      "downloadCount": 213,
       "releasedAt": "2024-09-14T03:26:04Z"
     },
     {
@@ -186,7 +204,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.6/Olupis-1.6.jar",
       "modVersion": "1.6",
       "sizeBytes": 52439486,
-      "downloadCount": 13130,
+      "downloadCount": 13131,
       "releasedAt": "2023-12-09T10:45:26Z"
     },
     {
@@ -203,7 +221,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.5/Olupis-1.5.jar",
       "modVersion": "1.5",
       "sizeBytes": 52046190,
-      "downloadCount": 3670,
+      "downloadCount": 3671,
       "releasedAt": "2023-09-25T18:06:39Z"
     },
     {
@@ -220,7 +238,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.4.A/Olupis-1.4.A.jar",
       "modVersion": "1.4",
       "sizeBytes": 5337706,
-      "downloadCount": 1938,
+      "downloadCount": 1939,
       "releasedAt": "2023-07-23T07:35:24Z"
     },
     {
@@ -237,7 +255,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/1.4/Olupis-1.4.jar",
       "modVersion": "1.4",
       "sizeBytes": 5338074,
-      "downloadCount": 62,
+      "downloadCount": 63,
       "releasedAt": "2023-07-23T03:40:38Z"
     },
     {
@@ -254,7 +272,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/B1-3/Olupis-but-a-jar.jar",
       "modVersion": "1.3",
       "sizeBytes": 4892452,
-      "downloadCount": 55,
+      "downloadCount": 56,
       "releasedAt": "2023-02-28T13:44:18Z",
       "prerelease": true
     },
@@ -272,7 +290,7 @@
       "downloadUrl": "https://github.com/JiroCab/Nyfalis/releases/download/B1-2/Olupis-but-a-jar.jar",
       "modVersion": "1.2",
       "sizeBytes": 841734,
-      "downloadCount": 54,
+      "downloadCount": 55,
       "releasedAt": "2023-01-01T07:39:22Z",
       "prerelease": true
     },
@@ -287,10 +305,10 @@
           "to": "146"
         }
       ],
-      "downloadUrl": "https://github.com/JiroCab/Nyfalis/archive/refs/tags/B1-1a.zip",
+      "downloadUrl": "https://github.com/jirocab/nyfalis/archive/refs/tags/B1-1a.zip",
       "modVersion": "1",
       "sizeBytes": 416898,
-      "downloadCount": 15,
+      "downloadCount": 16,
       "releasedAt": "2022-12-10T05:56:25Z",
       "prerelease": true
     }

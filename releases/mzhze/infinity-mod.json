@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "mzhze/infinity-mod",
-  "generatedAt": "2026-12-11T13:05:52.716Z",
+  "generatedAt": "2026-12-11T23:25:43.998Z",
   "modType": "java",
   "meta": {
     "name": "infinity-mod",
     "author": "Zero",
     "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before.",
-    "version": "0.95.1_beta",
+    "version": "0.95.2_beta",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.95.2-beta",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/MZHZE/infinity-mod/releases/download/v0.95.2-beta/infinity-mod.jar",
+      "sha256": "9bae8ccc845509e45c3036e04a2941f8f9fdd24fc83b3cb91d14224710c18ba4",
+      "modVersion": "0.95.2_beta",
+      "sizeBytes": 9868122,
+      "downloadCount": 5,
+      "releasedAt": "2026-12-11T20:20:47Z"
+    },
     {
       "tag": "v0.95.1-beta",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "b627b4a7acea590326b44e8e22534c8b46646faacecefb8809d9bbb4bbb37cd9",
       "modVersion": "0.95.1_beta",
       "sizeBytes": 9579210,
-      "downloadCount": 55,
+      "downloadCount": 78,
       "releasedAt": "2026-12-10T19:59:25Z"
     }
   ]
