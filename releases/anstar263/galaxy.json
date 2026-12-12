@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "anstar263/galaxy",
-  "generatedAt": "2026-12-11T23:25:43.998Z",
+  "generatedAt": "2026-12-12T14:45:54.042Z",
   "modType": "java",
   "meta": {
     "name": "galaxy",
     "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "description": "\n星系 Mod（由 Mindustry v5 1.7.9 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n感谢 2356 整理科技树。\nQQ群: 953341609\n作者QQ: 2631444979\n",
-    "version": "2.1.8",
+    "description": "\n星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com\n",
+    "version": "2.1.9",
     "minGameVersion": "160.8",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v2.1.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.8",
+      "gameVersionRanges": [
+        {
+          "from": "160.8",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/AnStar263/Galaxy/releases/download/v2.1.9/Galaxy_V2.1.9.jar",
+      "sha256": "401f4e659cf3863d14baeb0a63ae757699255d332d0914300479a3de18302cb7",
+      "modVersion": "2.1.9",
+      "sizeBytes": 1373767,
+      "downloadCount": 55,
+      "releasedAt": "2026-12-12T06:25:58Z"
+    },
     {
       "tag": "v2.1.8",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "c225af5ad7b97b8d2f50f1aed610fc60d28b06ec570f659ef5408d7a3bd1a140",
       "modVersion": "2.1.8",
       "sizeBytes": 1347525,
-      "downloadCount": 60,
+      "downloadCount": 83,
       "releasedAt": "2026-12-11T11:44:01Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "3ab8bec664bba728a340646446336e089d434e18dd03accbf3151f5327174b5e",
       "modVersion": "2.1.7",
       "sizeBytes": 1311688,
-      "downloadCount": 53,
+      "downloadCount": 55,
       "releasedAt": "2026-12-10T15:26:48Z"
     },
     {
@@ -106,7 +124,7 @@
       "sha256": "9827f9d61bf425d1ad316dd57b19248c1bd23f28e58a35db1a0f791137f3b9f9",
       "modVersion": "2.1.0",
       "sizeBytes": 1190034,
-      "downloadCount": 5,
+      "downloadCount": 6,
       "releasedAt": "2026-12-10T10:31:56Z"
     },
     {

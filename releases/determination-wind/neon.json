@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/neon",
-  "generatedAt": "2026-12-11T23:25:43.998Z",
+  "generatedAt": "2026-12-12T14:45:54.042Z",
   "modType": "java",
   "meta": {
     "name": "Neon",
     "author": "DeterMination (BEK)",
     "description": "All-in-one QoL toolkit: map editing, minimap, radial build, RTS formation, pinyin search, stealth path, terrain generation, auto pruning, duct coloring, logic sugar, tripwire alert, screenshot, projector overlay, logistics monitor, hotkeys, player database, patch viewer, marker, server translator, poly AI, advanced replace, mod updater, Random, and lock-on focus fire. / 全能辅助模组集：地图编辑、小地图、圆盘菜单、RTS 编队、拼音搜索、偷袭小道、地形生成、智能拆除、导管染色、LogicSugar、地理围栏、截图、投影覆盖、物流监控、快捷键、玩家数据库、补丁查看器、自定义标记、服务器翻译、Poly AI、高级替换、模组更新、随机化和锁定攻击。",
-    "version": "200000",
+    "version": "200001",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,25 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "B20.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.1/Neon-B20.1.jar",
+      "sha256": "b570f62a17c38402425f913b743261a7fd0bc462e1f73bbd1dfdcfa8adb9c2da",
+      "modVersion": "200001",
+      "sizeBytes": 13199449,
+      "downloadCount": 9,
+      "releasedAt": "2026-12-12T11:03:38Z",
+      "prerelease": true
+    },
     {
       "tag": "N20",
       "kind": "release",
@@ -34,7 +53,7 @@
       "sha256": "9670455e73dbf491ed342ec7f915508f687f14e36067bc2338e002a2ed005673",
       "modVersion": "200000",
       "sizeBytes": 12895432,
-      "downloadCount": 637,
+      "downloadCount": 746,
       "releasedAt": "2026-12-04T02:21:07Z"
     },
     {
@@ -336,7 +355,7 @@
       "sha256": "65942f3573a1fce79caee21d52cb05e26c1db991ffbb5a11eeed9dba840085a6",
       "modVersion": "180002",
       "sizeBytes": 45373996,
-      "downloadCount": 76,
+      "downloadCount": 77,
       "releasedAt": "2026-10-18T09:34:25Z",
       "prerelease": true
     },

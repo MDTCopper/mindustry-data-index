@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "nightmarishwolf/wulfs-client",
+  "generatedAt": "2026-12-12T14:45:54.042Z",
+  "modType": "java",
+  "meta": {
+    "name": "wulfs-client-installer",
+    "author": "NightmarishWolf",
+    "description": "Installs Wülfs Client, a modified Mindustry build with player and modder tools, into your game. PC only. It backs up your game first and can put vanilla back at any time.",
+    "version": "0.6.0",
+    "minGameVersion": "160",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "wulfsinstaller.WulfsInstaller",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v0.6.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/NightmarishWolf/wulfs-client/releases/download/v0.6.0/wulfs-client-installer.jar",
+      "sha256": "cf3cb252f27e3c5ac4df50a08be2813a4ecd9df0a3bd76306cd065ccd3cfd750",
+      "modVersion": "0.6.0",
+      "sizeBytes": 1114783,
+      "downloadCount": 6,
+      "releasedAt": "2026-12-12T01:48:40Z"
+    }
+  ]
+}

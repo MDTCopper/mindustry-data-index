@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "nightmarishwolf/wulfs-proving-grounds",
+  "generatedAt": "2026-12-12T14:45:54.042Z",
+  "modType": "java",
+  "meta": {
+    "name": "wulfs-proving-grounds",
+    "author": "NightmarishWolf",
+    "description": "Test blocks, floors, walls, overlays and props for the Wülfs Client sprite editor. Draw a sprite in the client, put it on one of these, and see how it looks in game while you draw. Kept separate from the client on purpose: servers only let you join when your content mods match, so turn this off before playing online.",
+    "version": "0.1.0",
+    "minGameVersion": "160",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": "wulfsproving.ProvingGrounds",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v0.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/NightmarishWolf/wulfs-proving-grounds/releases/download/v0.1.0/wulfs-proving-grounds.jar",
+      "sha256": "ea9bae11d599c1a0c58ea90a773016dd2cc71c5b7059bd1740c8ae33027d33f9",
+      "modVersion": "0.1.0",
+      "sizeBytes": 24290,
+      "downloadCount": 7,
+      "releasedAt": "2026-12-12T01:50:54Z"
+    }
+  ]
+}
