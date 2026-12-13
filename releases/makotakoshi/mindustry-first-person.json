@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "makotakoshi/mindustry-first-person",
+  "generatedAt": "2026-12-13T06:29:44.847Z",
+  "modType": "java",
+  "meta": {
+    "name": "first-person",
+    "author": "makotakoshi",
+    "description": "Play Mindustry in first person. Press F6 in a game to switch between the normal view and a 3D view from your unit's eyes.\n\nWASD moves where you look, the mouse turns your view, left click shoots. Hold Left Alt to free the mouse for menus and to pick a block from the build menu; release it and left click places the block in 3D, R rotates, right click deconstructs, middle click copies a block.\n\nThe world is built from the game's own sprites, so every block and unit from every mod works: live animated block tops, 3D turret heads and units, bullets, lasers and explosions in 3D, and a combat HUD. Client-side only: works in multiplayer without others needing it. Mouse capture is Windows-only (elsewhere, drag with the right mouse button).\n\nMade for fun with Claude (Anthropic's AI). A rough base: fork it and add your own 3D models and ideas.",
+    "version": "0.5.0",
+    "minGameVersion": "160.8",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "fp.FpMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v0.5.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.8",
+      "gameVersionRanges": [
+        {
+          "from": "160.8",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/makotakoshi/mindustry-first-person/releases/download/v0.5.0/FirstPerson.jar",
+      "sha256": "af611d6e06131646f09ff1d0e8b003aa1813e6980bf1927af44a079f7723e63b",
+      "modVersion": "0.5.0",
+      "sizeBytes": 35761,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-13T04:38:38Z"
+    }
+  ]
+}

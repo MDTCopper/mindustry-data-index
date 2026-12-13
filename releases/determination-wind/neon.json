@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/neon",
-  "generatedAt": "2026-12-12T14:45:54.042Z",
+  "generatedAt": "2026-12-13T06:29:44.847Z",
   "modType": "java",
   "meta": {
     "name": "Neon",
     "author": "DeterMination (BEK)",
     "description": "All-in-one QoL toolkit: map editing, minimap, radial build, RTS formation, pinyin search, stealth path, terrain generation, auto pruning, duct coloring, logic sugar, tripwire alert, screenshot, projector overlay, logistics monitor, hotkeys, player database, patch viewer, marker, server translator, poly AI, advanced replace, mod updater, Random, and lock-on focus fire. / 全能辅助模组集：地图编辑、小地图、圆盘菜单、RTS 编队、拼音搜索、偷袭小道、地形生成、智能拆除、导管染色、LogicSugar、地理围栏、截图、投影覆盖、物流监控、快捷键、玩家数据库、补丁查看器、自定义标记、服务器翻译、Poly AI、高级替换、模组更新、随机化和锁定攻击。",
-    "version": "200001",
+    "version": "200004",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,63 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "B20.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.4/Neon-B20.4.jar",
+      "sha256": "15ebd2a6a65345b01259d0500ad78ffdd764d1b1c630e94cb77406b92441c2f7",
+      "modVersion": "200004",
+      "sizeBytes": 13243530,
+      "downloadCount": 6,
+      "releasedAt": "2026-12-13T01:55:55Z",
+      "prerelease": true
+    },
+    {
+      "tag": "B20.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.3/Neon-B20.3.jar",
+      "sha256": "73d01de95dc54fb3bd0fce2eb08174845514b4e6883c4a948ea11f48514b1026",
+      "modVersion": "200003",
+      "sizeBytes": 13241299,
+      "downloadCount": 14,
+      "releasedAt": "2026-12-12T15:44:19Z",
+      "prerelease": true
+    },
+    {
+      "tag": "B20.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.2/Neon-B20.2.jar",
+      "sha256": "3dd588f2821db6b5d4ca58f9ddb6a9b3d443aa26eae8de6f87d2133b8cc5bd2c",
+      "modVersion": "200002",
+      "sizeBytes": 13238564,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-12T15:06:35Z",
+      "prerelease": true
+    },
     {
       "tag": "B20.1",
       "kind": "release",
@@ -34,7 +91,7 @@
       "sha256": "b570f62a17c38402425f913b743261a7fd0bc462e1f73bbd1dfdcfa8adb9c2da",
       "modVersion": "200001",
       "sizeBytes": 13199449,
-      "downloadCount": 9,
+      "downloadCount": 11,
       "releasedAt": "2026-12-12T11:03:38Z",
       "prerelease": true
     },
@@ -53,7 +110,7 @@
       "sha256": "9670455e73dbf491ed342ec7f915508f687f14e36067bc2338e002a2ed005673",
       "modVersion": "200000",
       "sizeBytes": 12895432,
-      "downloadCount": 746,
+      "downloadCount": 857,
       "releasedAt": "2026-12-04T02:21:07Z"
     },
     {
@@ -1069,7 +1126,7 @@
       "sha256": "57e8d8729436e0050b1f8c11e9b65562c8ecb7cba8d929e02623471f47b64be6",
       "modVersion": "10.0.2",
       "sizeBytes": 41351322,
-      "downloadCount": 948,
+      "downloadCount": 950,
       "releasedAt": "2026-06-29T15:00:07Z",
       "prerelease": true
     },
