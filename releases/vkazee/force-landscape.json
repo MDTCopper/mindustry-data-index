@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "vkazee/force-landscape",
-  "generatedAt": "2026-12-13T23:46:09.665Z",
+  "generatedAt": "2026-12-14T13:59:11.879Z",
   "modType": "java",
   "meta": {
     "name": "force-landscape-toggle",
     "author": "Vkazee",
     "description": "Added a manual option in Settings to force landscape mode on Android/iOS, without having to change the phone's rotation settings.",
-    "version": "1",
+    "version": "1.1",
     "minGameVersion": "158",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Vkazee/force-landscape/releases/download/v1.1/force-landscape.jar",
+      "sha256": "dc942fcf0a9f72528171124ced56697f9e466270125ef232c3d1cb13edb57b0c",
+      "modVersion": "1.1",
+      "sizeBytes": 17976,
+      "downloadCount": 20,
+      "releasedAt": "2026-12-14T03:51:48Z"
+    },
     {
       "tag": "v1.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "6fee87a4f2db3c2cd097fa8150f3383576f9b69d59c1c7b503f97b60334a61b7",
       "modVersion": "1",
       "sizeBytes": 15961,
-      "downloadCount": 414,
+      "downloadCount": 415,
       "releasedAt": "2026-07-04T15:19:29Z"
     }
   ]
