@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "cardillan/mlogdevtools",
-  "generatedAt": "2026-12-13T06:29:44.847Z",
+  "generatedAt": "2026-12-13T23:46:09.665Z",
   "modType": "java",
   "meta": {
     "name": "mlog-assertions-8",
     "author": "cardillan",
     "description": "\nThis mod aims to make debugging in Mindustry Logic a bit easier:[[]lightgray]\n\nEnhanced [[]accent]Vars[[]] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[[]accent]Memory[[]]/[[]accent]Properties[[]] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [[]accent]Vars[[]] screen.\n\n[[]accent]Watch Window[[]] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[[]accent]Snapshots[[]] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [[]accent]profiler[[]] for gathering statistics about program execution.\n\n[[]accent]Logging[[]]: a custom [[]accent]log[[]] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [[]accent]wait[[]] instruction, and failed runtime checks, directly on the map.\n\n[[]white]Using this mod on maps with lots of processors may impact the game's performance.[[]]\n\nSee the [[]accent]README.md[[]] file in the mod's GitHub repository for more information.\n",
-    "version": "0.14.4",
+    "version": "0.14.5",
     "minGameVersion": "160.5",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.14.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.5",
+      "gameVersionRanges": [
+        {
+          "from": "160.5",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/cardillan/MlogDevTools/releases/download/v0.14.5/MlogDevTools.jar",
+      "sha256": "894b97d198f60580d7dcf01b9a06502602b0e96872ad2739d02a54331a57a323",
+      "modVersion": "0.14.5",
+      "sizeBytes": 472403,
+      "downloadCount": 5,
+      "releasedAt": "2026-12-13T21:19:11Z"
+    },
     {
       "tag": "v0.14.4",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "4f86db5fbe7ff05f44a98613ceeccb20d8812366a8324dbb0e271a4b82232583",
       "modVersion": "0.14.4",
       "sizeBytes": 467106,
-      "downloadCount": 48,
+      "downloadCount": 67,
       "releasedAt": "2026-12-12T09:00:35Z"
     },
     {
@@ -250,7 +268,7 @@
       "sha256": "bd810ff7c891476b21d3fd740a9e1c95338633448bc126c7153ff85e893ebf40",
       "modVersion": "0.13.0",
       "sizeBytes": 403336,
-      "downloadCount": 148,
+      "downloadCount": 149,
       "releasedAt": "2026-11-29T09:42:52Z"
     },
     {
@@ -358,7 +376,7 @@
       "sha256": "a50a78978fa2bf82a602b077b2523e7b9c4c5ebca2ba63234a50619f03f4c84d",
       "modVersion": "0.11.7",
       "sizeBytes": 328516,
-      "downloadCount": 94,
+      "downloadCount": 95,
       "releasedAt": "2026-10-14T17:16:12Z"
     },
     {
@@ -466,7 +484,7 @@
       "sha256": "8e6e8fa2635803007626e7763aee0d6cc2078000b3e4e6ee2200d3aac36aa32f",
       "modVersion": "0.11.1",
       "sizeBytes": 250463,
-      "downloadCount": 88,
+      "downloadCount": 89,
       "releasedAt": "2026-09-30T21:57:30Z"
     },
     {
@@ -503,7 +521,7 @@
       "sha256": "a9836470374bf81ccfdb1c311c578b5fcae6bfedd0bfe5a5fefd7c4ae14eea84",
       "modVersion": "0.10.21",
       "sizeBytes": 166191,
-      "downloadCount": 49,
+      "downloadCount": 50,
       "releasedAt": "2026-09-24T20:47:41Z"
     },
     {
@@ -521,7 +539,7 @@
       "sha256": "fdddff2bda36684035b5d4bf5ab5ca6715a08462eeddccf4a26051081643b996",
       "modVersion": "0.10.22",
       "sizeBytes": 166057,
-      "downloadCount": 142,
+      "downloadCount": 143,
       "releasedAt": "2026-09-24T20:42:50Z"
     },
     {
@@ -862,7 +880,7 @@
       "downloadUrl": "https://github.com/cardillan/MlogDevTools/releases/download/v0.3.0/MlogAssertions.jar",
       "modVersion": "0.3.0",
       "sizeBytes": 55585,
-      "downloadCount": 203,
+      "downloadCount": 204,
       "releasedAt": "2025-04-24T11:50:22Z"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-13T06:46:12.185Z",
+  "generatedAt": "2026-12-14T00:01:49.330Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -994,7 +994,7 @@
       "repo": "cardillan/mlogdevtools",
       "source": "official",
       "name": "mlog-assertions-8",
-      "version": "0.14.4",
+      "version": "0.14.5",
       "dependencies": []
     },
     "sector-logic": {
@@ -2062,11 +2062,25 @@
       "version": "1",
       "dependencies": []
     },
+    "graphic-design": {
+      "repo": "ffw-99/graphic-design",
+      "source": "official",
+      "name": "graphic-design",
+      "version": "1.0",
+      "dependencies": []
+    },
     "notva": {
       "repo": "ffw-99/notva",
       "source": "official",
       "name": "notva",
       "version": "0.2",
+      "dependencies": []
+    },
+    "steam-achievements": {
+      "repo": "ffw-99/steam-achievements",
+      "source": "official",
+      "name": "steam-achievements",
+      "version": "1.0",
       "dependencies": []
     },
     "weather-optimizer": {
@@ -3912,7 +3926,7 @@
       "repo": "newxaky/neowex",
       "source": "official",
       "name": "newex",
-      "version": "v1.0.28",
+      "version": "v1.0.39",
       "dependencies": []
     },
     "ci": {
@@ -4192,8 +4206,10 @@
       "repo": "oleksiy1409liut/oleksiysstuff",
       "source": "official",
       "name": "oleksiyresprites",
-      "version": "0.15",
-      "dependencies": []
+      "version": "0.21",
+      "dependencies": [
+        "multicrafter"
+      ]
     },
     "osakanretinkered": {
       "repo": "oleksiy1409liut/osakan-worlds-retinkered",
@@ -4218,7 +4234,7 @@
       "repo": "oleksiy1409liut/pollution",
       "source": "official",
       "name": "pollution",
-      "version": "1.8",
+      "version": "1.9",
       "dependencies": []
     },
     "xorinal": {
@@ -4369,7 +4385,7 @@
       "repo": "pinaplast/more-drones",
       "source": "official",
       "name": "more-drones",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "dependencies": []
     },
     "athens": {
@@ -5225,7 +5241,7 @@
       "repo": "skyeboxuwu/erekir-092",
       "source": "official",
       "name": "erekir092",
-      "version": "0.1",
+      "version": "0.2",
       "dependencies": []
     },
     "evide": {
@@ -6789,7 +6805,9 @@
     "extendedui": "extended-ui",
     "putunloaderback": "putunloaderback",
     "catearsaddition": "cat-ears-addition",
+    "graphicdesign": "graphic-design",
     "notva": "notva",
+    "steamachievements": "steam-achievements",
     "weatheroptimizer": "weather-optimizer",
     "kapdoshir": "kap-dosh-ir",
     "ensmod": "ens-mod",
@@ -7419,6 +7437,7 @@
       "b",
       "suck_mod",
       "factorio",
+      "oleksiyresprites",
       "periodic",
       "funipowdermod",
       "space-expansion",
