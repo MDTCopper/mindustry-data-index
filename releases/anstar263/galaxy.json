@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "anstar263/galaxy",
-  "generatedAt": "2026-12-14T13:59:11.879Z",
+  "generatedAt": "2026-12-15T11:25:08.769Z",
   "modType": "java",
   "meta": {
     "name": "galaxy",
     "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
     "description": "\n星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com\n",
-    "version": "2.1.12",
+    "version": "2.1.13",
     "minGameVersion": "160.8",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v2.1.13",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.8",
+      "gameVersionRanges": [
+        {
+          "from": "160.8",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/AnStar263/Galaxy/releases/download/v2.1.13/Galaxy_V2.1.13.jar",
+      "sha256": "d2ccbb9d06820464e5391b1dde4c6d65ceadb56d81a250ecde2b85047168ffd7",
+      "modVersion": "2.1.13",
+      "sizeBytes": 1583564,
+      "downloadCount": 32,
+      "releasedAt": "2026-12-15T03:52:50Z"
+    },
     {
       "tag": "v2.1.12",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "ed14717d0cc52fab7fcfcd6b39321d3ab33372564d9f9b08e01574b2de6b2f8b",
       "modVersion": "2.1.12",
       "sizeBytes": 1488166,
-      "downloadCount": 32,
+      "downloadCount": 59,
       "releasedAt": "2026-12-14T06:37:21Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "70d9073b528622b96cad5b4a8d9e8aba4b016a5abaaab592027903a2b44c5ddb",
       "modVersion": "2.1.11",
       "sizeBytes": 1462035,
-      "downloadCount": 84,
+      "downloadCount": 85,
       "releasedAt": "2026-12-13T04:48:55Z"
     },
     {
@@ -70,7 +88,7 @@
       "sha256": "c9e945fa96130ba16890ed9d3cdf51ac174a6166237d721b977e17a312094eee",
       "modVersion": "2.1.10",
       "sizeBytes": 1461885,
-      "downloadCount": 27,
+      "downloadCount": 28,
       "releasedAt": "2026-12-12T16:48:02Z"
     },
     {
@@ -88,7 +106,7 @@
       "sha256": "401f4e659cf3863d14baeb0a63ae757699255d332d0914300479a3de18302cb7",
       "modVersion": "2.1.9",
       "sizeBytes": 1373767,
-      "downloadCount": 62,
+      "downloadCount": 63,
       "releasedAt": "2026-12-12T06:25:58Z"
     },
     {
@@ -106,7 +124,7 @@
       "sha256": "c225af5ad7b97b8d2f50f1aed610fc60d28b06ec570f659ef5408d7a3bd1a140",
       "modVersion": "2.1.8",
       "sizeBytes": 1347525,
-      "downloadCount": 83,
+      "downloadCount": 84,
       "releasedAt": "2026-12-11T11:44:01Z"
     },
     {
@@ -124,7 +142,7 @@
       "sha256": "3ab8bec664bba728a340646446336e089d434e18dd03accbf3151f5327174b5e",
       "modVersion": "2.1.7",
       "sizeBytes": 1311688,
-      "downloadCount": 55,
+      "downloadCount": 56,
       "releasedAt": "2026-12-10T15:26:48Z"
     },
     {
@@ -142,7 +160,7 @@
       "sha256": "12704ccee80953019f5bb278fb6ef7e03896f7fda98d2bad12341ce0418b668b",
       "modVersion": "2.1.6",
       "sizeBytes": 1230615,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "releasedAt": "2026-12-10T13:58:25Z"
     },
     {
@@ -160,7 +178,7 @@
       "sha256": "110ecd54daf8838dbc0574f900a059c2e5bc984a94f3e308dc766f26ecc01e12",
       "modVersion": "2.1.4",
       "sizeBytes": 1224810,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-12-10T13:08:17Z"
     },
     {
@@ -178,7 +196,7 @@
       "sha256": "9827f9d61bf425d1ad316dd57b19248c1bd23f28e58a35db1a0f791137f3b9f9",
       "modVersion": "2.1.0",
       "sizeBytes": 1190034,
-      "downloadCount": 7,
+      "downloadCount": 8,
       "releasedAt": "2026-12-10T10:31:56Z"
     },
     {
@@ -196,7 +214,7 @@
       "sha256": "44c42b1bd6806f1b86014b4cbeb441c948e0f6a5b435c85859cb0f35d79a4a33",
       "modVersion": "2.0.4",
       "sizeBytes": 1083250,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "releasedAt": "2026-12-10T09:10:26Z"
     },
     {
@@ -214,7 +232,7 @@
       "sha256": "39265735bf227a00639606be4b67a0f77b2d21375a2836ed22299ffe6aabe44c",
       "modVersion": "2.0.3",
       "sizeBytes": 830644,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "releasedAt": "2026-12-10T08:31:10Z"
     },
     {
@@ -232,7 +250,7 @@
       "sha256": "7348bec4603e364ae16c8e706a98ad7cdc1015a36f48f349c8073848d8c7adc3",
       "modVersion": "2.0.2",
       "sizeBytes": 822485,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-12-10T08:14:40Z"
     },
     {
@@ -250,7 +268,7 @@
       "sha256": "c739b16a1ab808fa42fcf8ecf5f75316ea8e6b3258450f2f095fa9575fe67c31",
       "modVersion": "2.0.1",
       "sizeBytes": 823356,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-12-10T08:09:06Z"
     },
     {
@@ -268,7 +286,7 @@
       "sha256": "abdd486193cd72235a0a03e91df47d295e23ebb72d07688cf4626004bdd5acaa",
       "modVersion": "2.0",
       "sizeBytes": 821132,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-12-10T07:54:01Z"
     }
   ]
