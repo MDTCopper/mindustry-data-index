@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-17T06:01:47.343Z",
+  "generatedAt": "2026-12-17T13:13:49.485Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -440,7 +440,7 @@
       "repo": "anstar263/galaxy",
       "source": "official",
       "name": "galaxy",
-      "version": "2.1.13",
+      "version": "2.1.14",
       "dependencies": []
     },
     "technical": {
@@ -1547,7 +1547,7 @@
       "repo": "determination-wind/logicsugar",
       "source": "official",
       "name": "LogicSugar",
-      "version": "6.4.5",
+      "version": "6.4.6",
       "dependencies": []
     },
     "mobilejoystickcontrol": {
@@ -1575,7 +1575,7 @@
       "repo": "determination-wind/neon",
       "source": "official",
       "name": "Neon",
-      "version": "200007",
+      "version": "200008",
       "dependencies": []
     },
     "patchviewer": {
@@ -4051,6 +4051,13 @@
       "dependencies": [
         "ctcoresystem"
       ]
+    },
+    "ctcoresystem": {
+      "repo": "no9527dada/ctcoresystem",
+      "source": "official",
+      "name": "ctcoresystem",
+      "version": "1.56",
+      "dependencies": []
     },
     "mscience": {
       "repo": "no9527dada/mscience",
@@ -7104,6 +7111,7 @@
     "cttd": "cttd",
     "creators": "creators",
     "ctfantasyproject": "ct_fantasy_project",
+    "ctcoresystem": "ctcoresystem",
     "mscience": "mscience",
     "password": "password",
     "betternames": "betternames",
@@ -7564,18 +7572,6 @@
       "repo": "mitemi/rubiginosus",
       "source": "official",
       "dependency": "edt"
-    },
-    {
-      "id": "cttd",
-      "repo": "no9527dada/creatortd",
-      "source": "official",
-      "dependency": "ctcoresystem"
-    },
-    {
-      "id": "ct_fantasy_project",
-      "repo": "no9527dada/ct3fantasyproject",
-      "source": "official",
-      "dependency": "ctcoresystem"
     },
     {
       "id": "suck_mod",
