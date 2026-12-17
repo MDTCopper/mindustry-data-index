@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-17T00:17:48.111Z",
+  "generatedAt": "2026-12-17T06:01:47.343Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -2564,18 +2564,18 @@
         "fcell"
       ]
     },
-    "hunnimbus gas resprites": {
-      "repo": "hungrycloud4913/hunnimbus-gas-resprites",
-      "source": "official",
-      "name": "HunNimbus Gas Resprites",
-      "version": "1.0",
-      "dependencies": []
-    },
     "esocatalyst": {
       "repo": "hunnimbus/esocatalyst",
       "source": "official",
       "name": "Esocatalyst",
       "version": "Lost Track?",
+      "dependencies": []
+    },
+    "hunnimbus gas resprites": {
+      "repo": "hunnimbus/hunnimbus-gas-resprites",
+      "source": "official",
+      "name": "HunNimbus Gas Resprites",
+      "version": "1.0",
       "dependencies": []
     },
     "hunnimbus item resprites": {
@@ -4052,13 +4052,6 @@
         "ctcoresystem"
       ]
     },
-    "ctcoresystem": {
-      "repo": "no9527dada/ctcoresystem",
-      "source": "official",
-      "name": "ctcoresystem",
-      "version": "1.56",
-      "dependencies": []
-    },
     "mscience": {
       "repo": "no9527dada/mscience",
       "source": "official",
@@ -5397,7 +5390,7 @@
       "repo": "sputnuc/deepsea",
       "source": "official",
       "name": "deepsea",
-      "version": "0.4 (indev)",
+      "version": "0.4.5 (pre-beta)",
       "dependencies": []
     },
     "expansion": {
@@ -6905,8 +6898,8 @@
     "loveclab": "loveclab",
     "lovec": "lovec",
     "projreind": "projreind",
-    "hunnimbusgasresprites": "hunnimbus gas resprites",
     "esocatalyst": "esocatalyst",
+    "hunnimbusgasresprites": "hunnimbus gas resprites",
     "hunnimbusitemresprites": "hunnimbus item resprites",
     "hunnimbusliquidresprites": "hunnimbus liquid resprites",
     "adminbutton2": "admin-button-2",
@@ -7111,7 +7104,6 @@
     "cttd": "cttd",
     "creators": "creators",
     "ctfantasyproject": "ct_fantasy_project",
-    "ctcoresystem": "ctcoresystem",
     "mscience": "mscience",
     "password": "password",
     "betternames": "betternames",
@@ -7572,6 +7564,18 @@
       "repo": "mitemi/rubiginosus",
       "source": "official",
       "dependency": "edt"
+    },
+    {
+      "id": "cttd",
+      "repo": "no9527dada/creatortd",
+      "source": "official",
+      "dependency": "ctcoresystem"
+    },
+    {
+      "id": "ct_fantasy_project",
+      "repo": "no9527dada/ct3fantasyproject",
+      "source": "official",
+      "dependency": "ctcoresystem"
     },
     {
       "id": "suck_mod",

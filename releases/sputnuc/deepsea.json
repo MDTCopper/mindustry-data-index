@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "sputnuc/deepsea",
-  "generatedAt": "2026-12-17T00:01:59.562Z",
+  "generatedAt": "2026-12-17T05:48:12.333Z",
   "modType": "java",
   "meta": {
     "name": "deepsea",
     "author": "[#ffd469[]]Sputnuc[]",
     "description": "The mod is about underwater campaign and more. \n[#4b457a[]]You're going TOO DEEP to come back[white[]] \n\nSpecial thanks to: \n [#ef75ff[]]Cirrusisakey (c4anide) - for many things[white[]] \n [#ffb969[]]AnDashik - some help[white[]] \n [#ff3d61[]]Skifor - some sounds[white[]] \n [#d488db[]]Scp Solverion - music[white[]]",
-    "version": "0.4 (indev)",
+    "version": "0.4.5 (pre-beta)",
     "minGameVersion": "159",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,25 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "pre-beta-0.4.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/Sputnuc/DeepSea/releases/download/pre-beta-0.4.5/DeepSea.jar",
+      "sha256": "eb9dbda500df580beda4bb1f38d05157d56a8c42c007e6896a7c5f0584d52317",
+      "modVersion": "0.4.5 (pre-beta)",
+      "sizeBytes": 42540779,
+      "downloadCount": 5,
+      "releasedAt": "2026-12-17T01:40:12Z",
+      "prerelease": true
+    },
     {
       "tag": "alpha-0-4_Global-review",
       "kind": "release",
@@ -34,7 +53,7 @@
       "sha256": "af30e8fc6dfaac55990955cf12ddc185d61f8eb527811a40ff341f84d0cf2c8e",
       "modVersion": "0.4 (indev)",
       "sizeBytes": 35536230,
-      "downloadCount": 1965,
+      "downloadCount": 1994,
       "releasedAt": "2026-11-16T19:49:01Z"
     },
     {
