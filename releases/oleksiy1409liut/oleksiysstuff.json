@@ -1,16 +1,17 @@
 {
   "formatVersion": 3,
   "repo": "oleksiy1409liut/oleksiysstuff",
-  "generatedAt": "2026-12-18T05:17:29.310Z",
+  "generatedAt": "2026-12-18T12:41:06.266Z",
   "modType": "js",
   "meta": {
     "name": "oleksiyresprites",
     "author": "oleskiy",
-    "description": " \nrandom additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\ndoes he know\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\n",
-    "version": "0.21",
+    "description": " \nrandom additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\ndoes he know\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\n",
+    "version": "0.22",
     "minGameVersion": "154",
     "dependencies": [
-      "multicrafter"
+      "multicrafter",
+      "cosmic-out"
     ],
     "hidden": false,
     "legacyCompatible": false,
@@ -21,6 +22,21 @@
     "hasJava": false
   },
   "versions": [
+    {
+      "tag": "0.22",
+      "kind": "tag",
+      "modType": "js",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/oleksiy1409liut/oleksiysstuff/archive/refs/tags/0.22.zip",
+      "modVersion": "0.22",
+      "releasedAt": "2026-12-18T10:50:06Z"
+    },
     {
       "tag": "0.21",
       "kind": "tag",
