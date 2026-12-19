@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "pproton96/cursorspoofer",
-  "generatedAt": "2026-12-09T04:45:54.556Z",
+  "generatedAt": "2026-12-19T12:00:00.024Z",
   "modType": "java",
   "meta": {
     "name": "cursor-spoofer",
     "author": "PProton",
     "description": "Hides your cursor from cheaters, now it will appear to always be on your unit, unless you try to shoot.",
-    "version": "1",
+    "version": "1.2.0",
     "minGameVersion": "154",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.2.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/PProton96/CursorSpoofer/releases/download/v1.2.0/CursorSpoofer.jar",
+      "sha256": "134f1b0850054578c13fd83b43e997e10d745ab67d2ca5b1b854ee975b43abdb",
+      "modVersion": "1.2.0",
+      "sizeBytes": 54835,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-19T09:56:22Z"
+    },
     {
       "tag": "alpha",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "ff16a63c458a96614545e28d033493506e5bfb40e37aabfabfda23022d3cfa96",
       "modVersion": "1",
       "sizeBytes": 47287,
-      "downloadCount": 378,
+      "downloadCount": 379,
       "releasedAt": "2026-05-04T13:47:40Z"
     }
   ]

@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "palle00/eclipse-build",
-  "generatedAt": "2026-12-19T05:06:53.231Z",
+  "generatedAt": "2026-12-19T12:00:00.024Z",
   "modType": "java",
   "meta": {
     "name": "eclipse",
     "author": "palle00",
     "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare.",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.2.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/palle00/ECLIPSE-build/releases/download/v1.2.2/Eclipse.jar",
+      "sha256": "bf5fdaa35734cdc98b98f9a16547ba8ae500c55977d813906b634c33a24882bb",
+      "modVersion": "1.2.2",
+      "sizeBytes": 16041178,
+      "downloadCount": 26,
+      "releasedAt": "2026-12-19T08:38:49Z"
+    },
     {
       "tag": "v1.2.1",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "3c6b510238b8ec6ac5e72d2dd6b5bace68b65add34caf73178e9f51f6ab4fe4f",
       "modVersion": "1.2.1",
       "sizeBytes": 16035493,
-      "downloadCount": 79,
+      "downloadCount": 105,
       "releasedAt": "2026-12-18T17:58:37Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "3305f97e8292cddd4e89b673d1497ce7fde7897824e95211946c2610e8a13847",
       "modVersion": "1.2.0",
       "sizeBytes": 16035291,
-      "downloadCount": 58,
+      "downloadCount": 59,
       "releasedAt": "2026-12-18T11:41:26Z"
     },
     {
@@ -89,7 +107,7 @@
       "sha256": "77683c03f0744f90cdd60b21c1b36ac5bdaeada1c379249baf09d082b3c3fa7d",
       "modVersion": "1.1.1",
       "sizeBytes": 11286417,
-      "downloadCount": 496,
+      "downloadCount": 498,
       "releasedAt": "2026-12-09T15:01:07Z"
     },
     {
@@ -143,7 +161,7 @@
       "sha256": "6a6b4646fd4646ac86accc673c964800c4b710617bf7d4612bea29aa5033266d",
       "modVersion": "1.0.0",
       "sizeBytes": 3092310,
-      "downloadCount": 59,
+      "downloadCount": 62,
       "releasedAt": "2026-11-25T16:28:24Z"
     },
     {
@@ -161,7 +179,7 @@
       "sha256": "9740ec6dbacf58c2566e718e35e0da1b17868abedaafc4c467a4b679646a1d52",
       "modVersion": "0.5.1",
       "sizeBytes": 2035431,
-      "downloadCount": 318,
+      "downloadCount": 321,
       "releasedAt": "2026-11-20T07:13:39Z"
     },
     {
@@ -179,7 +197,7 @@
       "sha256": "ea7debabbd9710751bf518dbcf2ebad0c7fe010c19f4e9f528a542dfbe5c798b",
       "modVersion": "0.5.0",
       "sizeBytes": 1804213,
-      "downloadCount": 168,
+      "downloadCount": 169,
       "releasedAt": "2026-11-18T16:49:34Z"
     },
     {
@@ -197,7 +215,7 @@
       "sha256": "70124cb06fd5cb6afb053a45e1720534bda985fdedd6367e5075faf918d62edb",
       "modVersion": "0.4.1",
       "sizeBytes": 1790751,
-      "downloadCount": 44,
+      "downloadCount": 45,
       "releasedAt": "2026-11-18T13:13:13Z"
     },
     {
@@ -215,7 +233,7 @@
       "sha256": "d008e5d249762f3e92fea5f746213d6f34619fbcfe1c56e33b84435107989b1e",
       "modVersion": "0.4.0",
       "sizeBytes": 1789058,
-      "downloadCount": 39,
+      "downloadCount": 40,
       "releasedAt": "2026-11-18T09:16:30Z"
     },
     {
@@ -233,7 +251,7 @@
       "sha256": "1466e36d070297d34858b387d76b2cb25f27c199e4944a767a4c6bf97a4be446",
       "modVersion": "0.3.2",
       "sizeBytes": 1780155,
-      "downloadCount": 6,
+      "downloadCount": 8,
       "releasedAt": "2026-11-18T08:12:47Z"
     },
     {
@@ -251,7 +269,7 @@
       "sha256": "6c111bbcbfba26ce729116bdb858fafe7098d1d013ca2e7c961fb1c23f6fdb03",
       "modVersion": "0.3.1",
       "sizeBytes": 1780174,
-      "downloadCount": 160,
+      "downloadCount": 163,
       "releasedAt": "2026-11-16T06:17:21Z"
     },
     {
@@ -269,7 +287,7 @@
       "sha256": "b4022c69d07c6bf2acda3395c068c87accd127971957f2ac8126c5453351af53",
       "modVersion": "0.3.0",
       "sizeBytes": 2005002,
-      "downloadCount": 252,
+      "downloadCount": 253,
       "releasedAt": "2026-11-13T12:03:25Z"
     },
     {
@@ -287,7 +305,7 @@
       "sha256": "ac91749c93f0fdbdc37fcfaf5c55220fd62b4e7ffb9461fd6e2846f61b259639",
       "modVersion": "0.2.0",
       "sizeBytes": 1996927,
-      "downloadCount": 7,
+      "downloadCount": 8,
       "releasedAt": "2026-11-13T11:52:44Z"
     },
     {
