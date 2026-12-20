@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/mlogcopilot",
-  "generatedAt": "2026-12-20T08:10:46.196Z",
+  "generatedAt": "2026-12-20T14:31:03.884Z",
   "modType": "java",
   "meta": {
     "name": "MlogCopilot",
     "author": "DeterMination-Wind",
     "description": "An in-game Mlog workbench with live agent progress, AskUser, MlogCli validation and confirmed edits.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "minGameVersion": "159",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.2.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/MlogCopilot/releases/download/v0.2.0/MlogCopilot.jar",
+      "sha256": "455f3cb3c4fbea0bb106f7dc695aef33e6df7ea30af7c9588cb280fc8b46e867",
+      "modVersion": "0.2.0",
+      "sizeBytes": 444453,
+      "downloadCount": 4,
+      "releasedAt": "2026-12-20T09:51:26Z"
+    },
+    {
+      "tag": "v0.1.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/MlogCopilot/releases/download/v0.1.1/MlogCopilot.jar",
+      "sha256": "447eb1e9c1efa88b354f92f1a194aa7dadabad546dce1b2d555144520b9f3e16",
+      "modVersion": "0.1.1",
+      "sizeBytes": 323350,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-20T09:15:32Z"
+    },
     {
       "tag": "v0.1.0",
       "kind": "release",

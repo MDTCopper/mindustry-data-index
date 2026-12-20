@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "yan-cat/mod-hot-reload",
+  "generatedAt": "2026-12-20T14:31:03.884Z",
+  "modType": "java",
+  "meta": {
+    "name": "mod-hot-reload",
+    "author": "yancat",
+    "description": "在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态（实验性）。",
+    "version": "0.1.0",
+    "minGameVersion": "160.7",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "hotreload.HotReloadMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v0.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/yan-cat/mod-hot-reload/releases/download/v0.1.0/mod-hot-reload.jar",
+      "sha256": "80ff33e64a8cf8a40bc4aa4e3ded0648b212fe04a10ebf0a8454ddecba40d158",
+      "modVersion": "0.1.0",
+      "sizeBytes": 30460,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-20T10:44:26Z"
+    }
+  ]
+}
