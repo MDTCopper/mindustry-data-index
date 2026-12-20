@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-20T14:44:42.684Z",
+  "generatedAt": "2026-12-20T20:17:28.070Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -1554,7 +1554,7 @@
       "repo": "determination-wind/mlogcopilot",
       "source": "official",
       "name": "MlogCopilot",
-      "version": "0.2.0",
+      "version": "0.3.1",
       "dependencies": []
     },
     "mobilejoystickcontrol": {
@@ -3585,6 +3585,15 @@
       "version": "0.2.preview",
       "dependencies": []
     },
+    "hightech-pack": {
+      "repo": "mindustrynew/hightech-pack-mindustry",
+      "source": "official",
+      "name": "hightech-pack",
+      "version": "3.5",
+      "dependencies": [
+        "multicrafter"
+      ]
+    },
     "xevanon-mod": {
       "repo": "mindustrynew/mindustry-randomideas",
       "source": "official",
@@ -4373,11 +4382,46 @@
       "version": "0.2",
       "dependencies": []
     },
+    "block-search": {
+      "repo": "palle00/block-search",
+      "source": "official",
+      "name": "block-search",
+      "version": "1.0.0",
+      "dependencies": []
+    },
     "eclipse": {
       "repo": "palle00/eclipse-build",
       "source": "official",
       "name": "eclipse",
-      "version": "1.2.3",
+      "version": "1.2.4",
+      "dependencies": []
+    },
+    "line-upgrader": {
+      "repo": "palle00/line-upgrader",
+      "source": "official",
+      "name": "line-upgrader",
+      "version": "1.0.0",
+      "dependencies": []
+    },
+    "live-map": {
+      "repo": "palle00/live-map",
+      "source": "official",
+      "name": "live-map",
+      "version": "1.0.0",
+      "dependencies": []
+    },
+    "production-panel": {
+      "repo": "palle00/production-panel",
+      "source": "official",
+      "name": "production-panel",
+      "version": "1.0.0",
+      "dependencies": []
+    },
+    "turret-stats": {
+      "repo": "palle00/turret-stats",
+      "source": "official",
+      "name": "turret-stats",
+      "version": "1.0.0",
       "dependencies": []
     },
     "tuff-mod": {
@@ -7124,6 +7168,7 @@
     "schematicbrowser": "schematic-browser",
     "testing": "testing",
     "extrophaxenolithe": "extrophaxenolithe",
+    "hightechpack": "hightech-pack",
     "xevanonmod": "xevanon-mod",
     "mindustrytool": "mindustry-tool",
     "urmod": "urmod",
@@ -7232,7 +7277,12 @@
     "snow": "snow",
     "industrialustry": "industrialustry",
     "neonium": "neonium",
+    "blocksearch": "block-search",
     "eclipse": "eclipse",
+    "lineupgrader": "line-upgrader",
+    "livemap": "live-map",
+    "productionpanel": "production-panel",
+    "turretstats": "turret-stats",
     "tuffmod": "tuff-mod",
     "emeraldmod": "emerald-mod",
     "ratislavchikmod": "ratislavchik-mod",
@@ -7557,6 +7607,7 @@
       "star-system-nexus",
       "iron",
       "bit",
+      "hightech-pack",
       "b",
       "suck_mod",
       "factorio",
