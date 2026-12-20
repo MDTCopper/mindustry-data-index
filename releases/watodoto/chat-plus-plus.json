@@ -1,24 +1,42 @@
 {
   "formatVersion": 3,
   "repo": "watodoto/chat-plus-plus",
-  "generatedAt": "2026-12-19T21:14:51.995Z",
+  "generatedAt": "2026-12-20T00:54:50.223Z",
   "modType": "java",
   "meta": {
     "name": "chat-plus-plus",
     "author": "wato",
-    "description": "A mod that adds some useful chat features to your game :D\r\n\r\nThis mod is heavily WIP! Be careful of bugs!\r\n\r\nFeatures:\r\nAn emoji picker on the left of the chat bar (Compatible with Foo's client)\r\n\r\nIf there are any bugs, create a GitHub issue!",
-    "version": "1.0.0",
+    "description": "A mod that adds some useful chat features to your game :D\r\n\r\nThis mod is heavily WIP! Be careful of bugs!\r\n\r\nFeatures:\r\n- An emoji picker on the left of the chat bar\r\n- A text color picker that appears whenever you select text then right click\r\n\r\nIf there are any bugs, create a GitHub issue!",
+    "version": "1.1.0",
     "minGameVersion": "160.7",
     "dependencies": [],
     "hidden": true,
     "legacyCompatible": false,
-    "main": "wato.mod.chatplusplus.ChatPlusPlusMod",
+    "main": "wato.mod.chatplusplus.chatplusplus",
     "java": true,
     "copper": false,
     "hasScripts": false,
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/watodoto/chat-plus-plus/releases/download/v1.1.0/chat-plus-plus.jar",
+      "sha256": "c74fcf64b3163929cd238ae04875fec57c269bc82db6b3288b12653810f9cbfe",
+      "modVersion": "1.1.0",
+      "sizeBytes": 12041,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-20T00:40:18Z"
+    },
     {
       "tag": "v1.0.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "0d2b48882ec6e6186f8cb568e0a07f282554e8c36622bd36b06265be6e213a27",
       "modVersion": "1.0.0",
       "sizeBytes": 7905,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "releasedAt": "2026-12-19T19:35:30Z"
     }
   ]
