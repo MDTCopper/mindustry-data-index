@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/mlogcopilot",
-  "generatedAt": "2026-12-21T05:35:31.972Z",
+  "generatedAt": "2026-12-21T15:11:40.129Z",
   "modType": "java",
   "meta": {
     "name": "MlogCopilot",
     "author": "DeterMination-Wind",
     "description": "An in-game Mlog workbench with live agent progress, AskUser, MlogCli validation and confirmed edits.",
-    "version": "0.3.1",
+    "version": "0.3.3",
     "minGameVersion": "159",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.3.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/MlogCopilot/releases/download/v0.3.3/MlogCopilot.jar",
+      "sha256": "362990354be6d18d18380b60c13a08708507ea2c639a8dec7b2214416dd0f514",
+      "modVersion": "0.3.3",
+      "sizeBytes": 627556,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-21T13:04:49Z"
+    },
+    {
+      "tag": "v0.3.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/MlogCopilot/releases/download/v0.3.2/MlogCopilot.jar",
+      "sha256": "7b4f3c51600d27559b2002872a655524b3117b003473010ac2215ccce3683096",
+      "modVersion": "0.3.2",
+      "sizeBytes": 590532,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-21T08:20:35Z"
+    },
     {
       "tag": "v0.3.1",
       "kind": "release",
@@ -34,7 +70,7 @@
       "sha256": "6741ad7638253c0870f54370905c4922d528b5670ee5fc69b4d63370661c1ef9",
       "modVersion": "0.3.1",
       "sizeBytes": 561228,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "releasedAt": "2026-12-20T16:13:21Z"
     },
     {

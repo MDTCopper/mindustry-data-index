@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/neon",
-  "generatedAt": "2026-12-21T05:35:31.972Z",
+  "generatedAt": "2026-12-21T15:11:40.129Z",
   "modType": "java",
   "meta": {
     "name": "Neon",
     "author": "DeterMination (BEK)",
     "description": "All-in-one QoL toolkit: map editing, minimap, radial build, RTS formation, pinyin search, stealth path, terrain generation, auto pruning, duct coloring, logic sugar, tripwire alert, screenshot, projector overlay, logistics monitor, hotkeys, player database, patch viewer, marker, server translator, poly AI, advanced replace, mod updater, Random, and lock-on focus fire. / 全能辅助模组集：地图编辑、小地图、圆盘菜单、RTS 编队、拼音搜索、偷袭小道、地形生成、智能拆除、导管染色、LogicSugar、地理围栏、截图、投影覆盖、物流监控、快捷键、玩家数据库、补丁查看器、自定义标记、服务器翻译、Poly AI、高级替换、模组更新、随机化和锁定攻击。",
-    "version": "200009",
+    "version": "200010",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,25 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "B20.10",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.8"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.10/Neon-B20.10.jar",
+      "sha256": "5dc73a5057d33abb55ed234235b6cf2a908c2744a2c1fb08a2cbb08d306c8a21",
+      "modVersion": "200010",
+      "sizeBytes": 13214172,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-21T12:59:03Z",
+      "prerelease": true
+    },
     {
       "tag": "B20.9",
       "kind": "release",
@@ -205,7 +224,7 @@
       "sha256": "9670455e73dbf491ed342ec7f915508f687f14e36067bc2338e002a2ed005673",
       "modVersion": "200000",
       "sizeBytes": 12895432,
-      "downloadCount": 1479,
+      "downloadCount": 1494,
       "releasedAt": "2026-12-04T02:21:07Z"
     },
     {
