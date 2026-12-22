@@ -1,0 +1,37 @@
+{
+  "formatVersion": 3,
+  "repo": "robert-qm/mindustry-stationed-manager",
+  "generatedAt": "2026-12-22T06:41:42.537Z",
+  "modType": "js",
+  "meta": {
+    "name": "hold-position-for-all-units",
+    "author": "豆包",
+    "description": "给全游戏所有单位（塞普罗 / 埃雷基尔 / 海军 / 空军 / 支援机）解锁可用的「原地驻守」姿态：单位不再追击，只对进入自身武器射程的目标开火，空军可以停在防空炮射程外持续输出。驻守时位移完全交给引擎自身的单位碰撞物理，被友军挤开时会像原版维修单位一样柔和地滑开，不会被钉死、也不会抽搐。\nAdds a working hold-position stance to every unit: they stop chasing, fire only at targets inside their own weapon range, and still get pushed around softly by unit collisions, just like vanilla repair units.",
+    "version": "1.1.0",
+    "minGameVersion": "159",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": null,
+    "java": false,
+    "copper": false,
+    "hasScripts": true,
+    "hasJava": false
+  },
+  "versions": [
+    {
+      "tag": "main",
+      "kind": "source",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/robert-qm/mindustry-stationed-manager/archive/refs/heads/main.zip",
+      "modVersion": "1.1.0",
+      "committedAt": "2026-12-22T04:46:03Z"
+    }
+  ]
+}
