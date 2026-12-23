@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "oleksiy1409liut/multiblock-v8",
-  "generatedAt": "2026-12-23T17:14:27.211Z",
+  "generatedAt": "2026-12-23T22:53:58.475Z",
   "modType": "java",
   "meta": {
     "name": "multiblock",
     "author": "olek",
     "description": "Adds rotatable blocks of any shape and WIDTHxHEIGHT: drills, crafters, turrets, pumps, generators and more. Library for JSON and Java mods. Works with Pollution and MultiCrafter.",
-    "version": "1.4",
+    "version": "1.5",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "1.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/oleksiy1409liut/multiblock-v8/releases/download/1.5/Multiblock.jar",
+      "sha256": "bd1c5d515aa2b30b7c44100264d784c71811ee3a648f6c1bb4574c0cbe4d3648",
+      "modVersion": "1.5",
+      "sizeBytes": 149067,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-23T21:15:38Z"
+    },
     {
       "tag": "1.4",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "49f175c60d02f1fd3d5b696b2b78ecc5f3ac4e9aee3ab3e022474d4569551ccf",
       "modVersion": "1.4",
       "sizeBytes": 147738,
-      "downloadCount": 142,
+      "downloadCount": 151,
       "releasedAt": "2026-12-18T20:53:07Z"
     },
     {

@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "yan-cat/mod-hot-reload",
-  "generatedAt": "2026-12-23T17:14:27.211Z",
+  "generatedAt": "2026-12-23T22:53:58.475Z",
   "modType": "java",
   "meta": {
     "name": "mod-hot-reload",
     "author": "DeepSeek x yancat",
     "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "minGameVersion": "160.7",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.1.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/yan-cat/mod-hot-reload/releases/download/v0.1.5/mod-hot-reload.jar",
+      "sha256": "290b0e56b47a170e25cec54069ea6ae94b8c4bea13750cb5756c82a3179cb8be",
+      "modVersion": "0.1.5",
+      "sizeBytes": 51702,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-23T17:22:03Z"
+    },
     {
       "tag": "v0.1.4",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "4003b2f1a77547a13e484dc6e30eebdd917c9a5fedcfabec7762171a4d8d49a1",
       "modVersion": "0.1.4",
       "sizeBytes": 51646,
-      "downloadCount": 12,
+      "downloadCount": 14,
       "releasedAt": "2026-12-22T06:45:54Z"
     },
     {
