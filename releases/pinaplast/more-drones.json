@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "pinaplast/more-drones",
-  "generatedAt": "2026-12-23T08:51:42.918Z",
+  "generatedAt": "2026-12-23T17:14:27.211Z",
   "modType": "java",
   "meta": {
     "name": "more-drones",
     "author": "pinaplast",
     "description": "Adds plastic, batteries, warheads, a rotatable kamikaze drone launcher and an automatic cargo drone line for Serpulo, with an on-screen joystick for the drone on phones. Fully AI-generated: balance pass is done, development continues.",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Pinaplast/more-drones/releases/download/v0.5.1/MoreDrones.jar",
+      "sha256": "f5cc33aa06f684785a2b9edeacf0b7aecc32f5c14f9976011458c5e22a4e0f0d",
+      "modVersion": "0.5.1",
+      "sizeBytes": 486178,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-23T09:56:16Z"
+    },
     {
       "tag": "v0.5.0",
       "kind": "release",
@@ -52,7 +70,7 @@
       "sha256": "f76e60361ce126875fb8abb67a3a8a615f399a1cbedeb6200600fd5b4aea7e22",
       "modVersion": "0.4.1",
       "sizeBytes": 479969,
-      "downloadCount": 125,
+      "downloadCount": 137,
       "releasedAt": "2026-12-11T18:11:28Z"
     },
     {
