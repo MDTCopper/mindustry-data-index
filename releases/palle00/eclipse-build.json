@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "palle00/eclipse-build",
-  "generatedAt": "2026-12-24T05:59:47.085Z",
+  "generatedAt": "2026-12-24T13:49:09.897Z",
   "modType": "java",
   "meta": {
     "name": "eclipse",
     "author": "palle00",
     "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare.",
-    "version": "1.2.7",
+    "version": "2.0.1",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v2.0.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/palle00/ECLIPSE-build/releases/download/v2.0.1/Eclipse.jar",
+      "sha256": "e5a1886a47944196faf4df1cc03fe714e20c2d11e1ea7770caa7ed8c0c7fa45e",
+      "modVersion": "2.0.1",
+      "sizeBytes": 37183430,
+      "downloadCount": 28,
+      "releasedAt": "2026-12-24T10:38:57Z"
+    },
+    {
+      "tag": "v2.0.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/palle00/ECLIPSE-build/releases/download/v2.0.0/Eclipse.jar",
+      "sha256": "7bbb7be89eb88a0bb8e8a24bb4c792be8f4dda15c03d3260b78c1a13e8b9b0fe",
+      "modVersion": "2.0.0",
+      "sizeBytes": 37182422,
+      "downloadCount": 7,
+      "releasedAt": "2026-12-24T09:57:07Z"
+    },
     {
       "tag": "v1.2.7",
       "kind": "release",
@@ -34,7 +70,7 @@
       "sha256": "48a5fb028faf029c63c740adc5834fd3cf8f668940e1ed5762da2e91beb27072",
       "modVersion": "1.2.7",
       "sizeBytes": 16074278,
-      "downloadCount": 147,
+      "downloadCount": 160,
       "releasedAt": "2026-12-22T23:43:38Z"
     },
     {
@@ -160,7 +196,7 @@
       "sha256": "3305f97e8292cddd4e89b673d1497ce7fde7897824e95211946c2610e8a13847",
       "modVersion": "1.2.0",
       "sizeBytes": 16035291,
-      "downloadCount": 60,
+      "downloadCount": 61,
       "releasedAt": "2026-12-18T11:41:26Z"
     },
     {
