@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/logicsugar",
-  "generatedAt": "2026-12-25T00:13:31.008Z",
+  "generatedAt": "2026-12-25T05:58:43.264Z",
   "modType": "java",
   "meta": {
     "name": "LogicSugar",
     "author": "DeterMination-Wind",
     "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog.",
-    "version": "6.4.11",
+    "version": "6.5.0",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v6.5.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/LogicSugar/releases/download/v6.5.0/LogicSugar-v6.5.0.jar",
+      "sha256": "47cc39cbb9eb828baf5400faa1d3e35e9ed41291e3d1aa0c0f6767e05351c4c3",
+      "modVersion": "6.5.0",
+      "sizeBytes": 4214015,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-25T04:32:45Z"
+    },
     {
       "tag": "v6.4.11",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "f3c5eeed72358a8df5b1ba47339d78c54328488fd5d9416e22ab2399a8d1f2d4",
       "modVersion": "6.4.11",
       "sizeBytes": 4213492,
-      "downloadCount": 28,
+      "downloadCount": 33,
       "releasedAt": "2026-12-24T12:40:40Z"
     },
     {
