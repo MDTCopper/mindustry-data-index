@@ -1,0 +1,42 @@
+{
+  "formatVersion": 3,
+  "repo": "wakizashi098/partition-shield",
+  "generatedAt": "2026-12-25T13:42:20.705Z",
+  "modType": "java",
+  "meta": {
+    "name": "Partition Shield",
+    "author": "Wakizashi",
+    "description": "Builds team-colored energy shield domes from hexagonal cells. A Shield Core powers the network, a Template Projector sets the dome's shape and coverage, and Shield Projectors fill it with cells that block enemy fire and regenerate.",
+    "version": "1.3.0",
+    "minGameVersion": "160.9",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": "exogenesis.ExoMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "PartitionShieldJar",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.9",
+      "gameVersionRanges": [
+        {
+          "from": "160.9",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Wakizashi098/Partition-Shield/releases/download/PartitionShieldJar/Partition.Shield.jar",
+      "sha256": "4a18934aa7286e8593eb15130bfabc64dcd2d99c64d817b4b27445aac5191e80",
+      "modVersion": "1.3.0",
+      "sizeBytes": 820120,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-25T08:34:00Z",
+      "prerelease": true
+    }
+  ]
+}

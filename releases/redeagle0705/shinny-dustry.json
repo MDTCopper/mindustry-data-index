@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "redeagle0705/shinny-dustry",
-  "generatedAt": "2026-12-25T05:58:43.264Z",
+  "generatedAt": "2026-12-25T13:42:20.705Z",
   "modType": "java",
   "meta": {
     "name": "mshaders",
     "author": "REDEagle0705, Claude",
-    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8.",
-    "version": "0.2.10",
+    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8 and v160.9.",
+    "version": "0.2.11",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.2.11",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/redeagle0705/Shinny-Dustry/releases/download/v0.2.11/mshaders-0.2.11-release.jar",
+      "sha256": "a802e1e6e7ff02b1b2ffcbc531f8b97513277fe2998fd88eb57eec26c0156fb7",
+      "modVersion": "0.2.11",
+      "sizeBytes": 5034788,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-25T11:55:38Z"
+    },
     {
       "tag": "v0.2.10",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "050cf09b26ea79b320f43e11455e75ab70bf6b38c836c2b3d090a5bb6735ca1b",
       "modVersion": "0.2.10",
       "sizeBytes": 3853629,
-      "downloadCount": 140,
+      "downloadCount": 141,
       "releasedAt": "2026-12-05T04:15:24Z"
     },
     {
@@ -124,7 +142,7 @@
       "sha256": "3d6d2e982de1d9aeb41131eed3d866ff3db55b17ed2a7bf718e59b480e38cbc0",
       "modVersion": "0.2.5",
       "sizeBytes": 3757911,
-      "downloadCount": 980,
+      "downloadCount": 1016,
       "releasedAt": "2026-11-30T22:28:20Z"
     },
     {
