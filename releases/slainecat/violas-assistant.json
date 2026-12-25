@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "slainecat/violas-assistant",
-  "generatedAt": "2026-12-25T13:42:20.705Z",
+  "generatedAt": "2026-12-25T19:49:28.487Z",
   "modType": "java",
   "meta": {
     "name": "violas-assistant",
     "author": "Eleveslaine",
-    "description": "失序制作的辅助模组。\n所有地图都能SL · 支持自定义原版战役地图游玩\n采集和工厂产量统计 · 蓝图分组与产量预估\n资源流场 · 超速与治疗范围 · 炮塔射程与建造预警\n建造时淡化遮挡 · 搜索行星区块 · 窗口截图与复制\n支持中英文 · 兼容mdtX · 仅限桌面端\n\nA helper mod by Eleveslaine.\nSave and reload on any map. Play vanilla campaign sectors as custom games.\nTrack mining and production, group schematics and preview output.\nSee resource flows, boost and healing coverage, turret ranges and build warnings.\nFade clutter while building, find sectors and copy window screenshots.\nChinese and English UI. Compatible with MindustryX. Desktop only.",
-    "version": "0.7.0",
+    "description": "失序制作的辅助模组。\n所有地图都能SL · 支持自定义原版战役地图游玩\n采集和工厂产量统计 · 蓝图分组与产量预估\n资源流场 · 超速、雷达与治疗范围 · 炮塔射程与建造预警\n单机单位配送 · 建造时淡化遮挡 · 搜索行星区块 · 窗口截图与复制\n支持中英文 · 兼容mdtX · 仅限桌面端\n\nA helper mod by Eleveslaine.\nSave and reload on any map. Play vanilla campaign sectors as custom games.\nTrack mining and production, group schematics and preview output.\nSee resource flows, boost, radar and healing coverage, turret ranges and build warnings.\nCoordinate single-player deliveries, fade clutter while building, find sectors and copy window screenshots.\nChinese and English UI. Compatible with MindustryX. Desktop only.",
+    "version": "0.7.11",
     "minGameVersion": "160.8",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.7.11",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.8",
+      "gameVersionRanges": [
+        {
+          "from": "160.8",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/SlaineCat/Violas-Assistant/releases/download/v0.7.11/Violas-Assistant.jar",
+      "sha256": "e0b8467bec286a27165d0161ff82c814839779090b7d03edf85e0d36d16b71aa",
+      "modVersion": "0.7.11",
+      "sizeBytes": 607120,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-25T18:00:15Z"
+    },
     {
       "tag": "v0.7.0",
       "kind": "release",
