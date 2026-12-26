@@ -1,0 +1,95 @@
+{
+  "formatVersion": 3,
+  "repo": "NiTiSon/Image.Msch",
+  "generatedAt": "2026-12-26T00:17:38.420Z",
+  "modType": "java",
+  "meta": {
+    "name": "image-msch",
+    "author": "NiTiSon",
+    "description": "\n[white[]] This mod adds ability to share schematics via png images.[[]]\n\n[accent[]] [#FFF000[]]Features:[[]]\n[white[]] Export schematic-images and share them with your friends (or enemy).[[]]\n[white[]] Dropdown images to import schematics.[[]]\n\n How does it works?\n[white[]] The game stores schematics either as msch files or base64 encoded strings.\nThis mod stores schematic data inside png itself.\nBy that you can both share and show your schematics at the same time.[[]]\n  ",
+    "version": "v2.1",
+    "minGameVersion": "159",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "nitis.imageMsch.ImageMschMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v2.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/NiTiSon/Image.Msch/releases/download/v2.1/Image.Msch.jar",
+      "sha256": "94d7f7a2a2cf8ff3f03d02cd4225a35ae904e9b4b8f7083bdd320e7f9bf84a13",
+      "modVersion": "v2.1",
+      "sizeBytes": 69147,
+      "downloadCount": 388,
+      "releasedAt": "2026-08-09T12:36:48Z"
+    },
+    {
+      "tag": "v2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/NiTiSon/Image.Msch/releases/download/v2/Image.Msch.jar",
+      "sha256": "fbc38057b5d775610acdbd0a12f1bf27efc4ce88d589bb197cf4c2889244fd98",
+      "modVersion": "v2",
+      "sizeBytes": 60606,
+      "downloadCount": 50,
+      "releasedAt": "2026-08-08T01:38:27Z"
+    },
+    {
+      "tag": "v1.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/NiTiSon/Image.Msch/releases/download/v1.1/Image.Msch.jar",
+      "sha256": "82b56d1e0a97180d78f6c3a4183d2e74c3acbe1b046add8dabc8cbad53ed993a",
+      "modVersion": "v1.1",
+      "sizeBytes": 43108,
+      "downloadCount": 7,
+      "releasedAt": "2026-08-07T22:54:01Z"
+    },
+    {
+      "tag": "v1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/NiTiSon/Image.Msch/releases/download/v1/Image.Msch.jar",
+      "sha256": "0ad39fba2ddb6a60e76f904ffb3afe672e1130893143500187e9e00cddca6ca0",
+      "modVersion": "v1",
+      "sizeBytes": 47162,
+      "downloadCount": 36,
+      "releasedAt": "2026-08-07T03:11:26Z"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "formatVersion": 3,
+  "repo": "nullotte/Carpe-Diem",
+  "generatedAt": "2026-12-26T00:17:38.420Z",
+  "modType": "java",
+  "meta": {
+    "name": "carpe-diem",
+    "author": "Nullotte",
+    "description": "\nA peaceful campaign mod which focuses on factory building.\n\nBuild production lines, decode archives, and launch landing pods across the sectors of Asphodel, a cold planet ravaged by the forces of war. Salvage what remains of the Coalition, and restore their industry to its former glory.\n\nThis mod is mostly complete in terms of implemented content, but its campaign is still unfinished. Either way, I hope you'll enjoy what the mod has to offer.\n",
+    "version": "(Beta) Build 15",
+    "minGameVersion": "160.5",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": "carpediem.CarpeDiem",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "build-15",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.5",
+      "gameVersionRanges": [
+        {
+          "from": "160.5",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-15/carpe-diem.jar",
+      "sha256": "099d84812cccd97a48f02b656c80690c91adc1b7adc97ddeb84d0d42b407da2c",
+      "modVersion": "(Beta) Build 15",
+      "sizeBytes": 36232835,
+      "downloadCount": 3131,
+      "releasedAt": "2026-09-24T10:59:43Z"
+    },
+    {
+      "tag": "build-14",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-14/carpe-diem.jar",
+      "sha256": "d0e616d98a6fc8906087670ed147afa23d5dc2776edba27848e1f5c8a0dc7358",
+      "modVersion": "(Beta) Build 14",
+      "sizeBytes": 36232681,
+      "downloadCount": 1877,
+      "releasedAt": "2026-08-13T09:04:22Z"
+    },
+    {
+      "tag": "build-13",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-13/carpe-diem.jar",
+      "sha256": "fc6e272b43dc6e2e237b70b6ebfe64d4a29a987665b05fcce512e3c1f688d935",
+      "modVersion": "(Beta) Build 13",
+      "sizeBytes": 36232586,
+      "downloadCount": 1063,
+      "releasedAt": "2026-07-25T12:25:11Z"
+    },
+    {
+      "tag": "build-12",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-12/carpe-diem.jar",
+      "sha256": "512b4b3ccdbca1876910b63959e41a1505f2b27985040653c25645bff0f0e433",
+      "modVersion": "(Beta) Build 12",
+      "sizeBytes": 36232615,
+      "downloadCount": 27,
+      "releasedAt": "2026-07-25T11:13:56Z"
+    },
+    {
+      "tag": "build-11",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-11/carpe-diem.jar",
+      "sha256": "cf81be7e8145262843deff102081e8389a8c420d93b56ce2b847fdd22889b013",
+      "modVersion": "(Beta) Build 11",
+      "sizeBytes": 35803191,
+      "downloadCount": 2800,
+      "releasedAt": "2026-06-06T06:55:42Z"
+    },
+    {
+      "tag": "build-10",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-10/carpe-diem.jar",
+      "sha256": "15c47af8f94888b769ded66dc6c4090299c8fa1c74d1068c534984343436b9e4",
+      "modVersion": "(Beta) Build 10",
+      "sizeBytes": 35756307,
+      "downloadCount": 288,
+      "releasedAt": "2026-06-02T10:04:19Z"
+    },
+    {
+      "tag": "build-9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "157",
+      "gameVersionRanges": [
+        {
+          "from": "157",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-9/carpe-diem.jar",
+      "sha256": "9745f9c3e2676b1ac18cbbc215965e51dc3d22004df5a93e806abe86a5e883c3",
+      "modVersion": "(Beta) Build 9",
+      "sizeBytes": 35742386,
+      "downloadCount": 2226,
+      "releasedAt": "2026-04-15T18:10:22Z"
+    },
+    {
+      "tag": "build-8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.3",
+      "gameVersionRanges": [
+        {
+          "from": "155.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-8/carpe-diem.jar",
+      "sha256": "7d97b5c2588012e2ec290778bc91c7412f27a09dd6902d6cc9a490d15dd61d47",
+      "modVersion": "(Beta) Build 8",
+      "sizeBytes": 35340650,
+      "downloadCount": 1374,
+      "releasedAt": "2026-03-08T05:15:47Z"
+    },
+    {
+      "tag": "build-7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.3",
+      "gameVersionRanges": [
+        {
+          "from": "155.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-7/carpe-diem.jar",
+      "sha256": "f4d93ff0bcfd223b6cf5811f40750c363132a17c9b5342b41b680bb8e409d880",
+      "modVersion": "Beta (Build 7)",
+      "sizeBytes": 35304320,
+      "downloadCount": 150,
+      "releasedAt": "2026-03-06T02:10:40Z"
+    },
+    {
+      "tag": "build-6",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.3",
+      "gameVersionRanges": [
+        {
+          "from": "155.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-6/carpe-diem.jar",
+      "sha256": "7b3822a7510d42c74b903b5550753b4b308071ab0f1d7881b8b1142ae18aec21",
+      "modVersion": "Beta (Build 6)",
+      "sizeBytes": 35304276,
+      "downloadCount": 84,
+      "releasedAt": "2026-03-05T00:19:57Z"
+    },
+    {
+      "tag": "build-5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.3",
+      "gameVersionRanges": [
+        {
+          "from": "155.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-5/carpe-diem.jar",
+      "sha256": "e546c5e0c4b2acd7c15da451e61907bafbc980c801044524dd69ea872427737e",
+      "modVersion": "Alpha (Build 5)",
+      "sizeBytes": 35370160,
+      "downloadCount": 433,
+      "releasedAt": "2026-02-28T01:58:46Z"
+    },
+    {
+      "tag": "build-4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.3",
+      "gameVersionRanges": [
+        {
+          "from": "155.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-4/carpe-diem.jar",
+      "sha256": "2c0a3aa9274a38eddc3be1019861acf74e620d327ce2000c8196bfd58abfa91f",
+      "modVersion": "Alpha (Build 4)",
+      "sizeBytes": 35196368,
+      "downloadCount": 915,
+      "releasedAt": "2026-02-21T22:38:16Z"
+    },
+    {
+      "tag": "build-3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "147",
+      "gameVersionRanges": [
+        {
+          "from": "147",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-3/carpe-diem.jar",
+      "sha256": "b2745ca2b131ab1c129375f06f98ae400eaefcd129bb53b4b7f19562ad9032e4",
+      "modVersion": "alpha (build 3)",
+      "sizeBytes": 34822148,
+      "downloadCount": 4133,
+      "releasedAt": "2025-06-29T16:53:41Z"
+    },
+    {
+      "tag": "build-2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "147",
+      "gameVersionRanges": [
+        {
+          "from": "147",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-2/carpe-diem.jar",
+      "modVersion": "alpha (build 2)",
+      "sizeBytes": 17179095,
+      "downloadCount": 1835,
+      "releasedAt": "2025-05-02T06:32:14Z"
+    },
+    {
+      "tag": "build-1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "147",
+      "gameVersionRanges": [
+        {
+          "from": "147",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/nullotte/Carpe-Diem/releases/download/build-1/carpe-diem.jar",
+      "modVersion": "alpha (build 1)",
+      "sizeBytes": 17130242,
+      "downloadCount": 726,
+      "releasedAt": "2025-04-26T12:26:27Z"
+    }
+  ]
+}

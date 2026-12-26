@@ -1,0 +1,37 @@
+{
+  "formatVersion": 3,
+  "repo": "kandasamyangelo66-lgtm/Mindustry-Flood",
+  "generatedAt": "2026-12-26T00:17:38.420Z",
+  "modType": "js",
+  "meta": {
+    "name": "flood-mod",
+    "author": "Flood logic by Makise (map 'flood 55'), ported to a mod",
+    "description": "Makes the flood from the map 'flood 55' work on any map, for the red, blue, green and purple teams. Flood blocks: conveyor, titanium conveyor, scrap wall (the map's three tiers, same growth rules, speed scaling, damage and caps) plus a stronger, slower thorium wall tier. The vanilla Force Projector holds the flood back: weak flood cannot enter, strong flood creeps in slowly, flood pressure and exploding crawlers break it, then the flood pours in. Cores are never overwritten and flood blasts never reach the yellow core. Flyers over flood and ground machines next to it take damage. Blocks (Effects menu): Flood Seed and Flood Seed Thorium in red, blue, green, purple. Chat: /flood stats | seed | team | corewar | on | off. Settings: Flood.",
+    "version": "1.4.0",
+    "minGameVersion": "146",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": null,
+    "java": false,
+    "copper": false,
+    "hasScripts": true,
+    "hasJava": false
+  },
+  "versions": [
+    {
+      "tag": "main",
+      "kind": "source",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/kandasamyangelo66-lgtm/Mindustry-Flood/archive/refs/heads/main.zip",
+      "modVersion": "1.4.0",
+      "committedAt": "2026-11-10T15:01:37Z"
+    }
+  ]
+}

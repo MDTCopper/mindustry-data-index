@@ -1,0 +1,725 @@
+{
+  "formatVersion": 3,
+  "repo": "uujuju1/Steam-Works",
+  "generatedAt": "2026-12-26T00:17:38.420Z",
+  "modType": "java",
+  "meta": {
+    "name": "sw",
+    "author": "Liz Aurora",
+    "description": "No nowhere has nothing anywhere.",
+    "version": "7",
+    "minGameVersion": "160.7",
+    "dependencies": {},
+    "hidden": false,
+    "legacyCompatible": false,
+    "main": "sw.ModLoader",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "7.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/7.0/SteamWorks.jar",
+      "sha256": "d3db228b88a7270fbd13ecad546bc92d5d2468f6ca6ca5fff9988621bdc23a7f",
+      "modVersion": "7",
+      "sizeBytes": 35181172,
+      "downloadCount": 1366,
+      "releasedAt": "2026-12-01T23:31:30Z"
+    },
+    {
+      "tag": "6.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/6.1/SteamWorks.jar",
+      "sha256": "ab1943850d36f24e9feafb057c0f9017fc337fe1e5368660a07c6c845667e8b8",
+      "modVersion": "6.1",
+      "sizeBytes": 31905883,
+      "downloadCount": 1295,
+      "releasedAt": "2026-11-07T03:26:18Z"
+    },
+    {
+      "tag": "6.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.7",
+      "gameVersionRanges": [
+        {
+          "from": "160.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/6.0/SteamWorks.jar",
+      "sha256": "aa1838e7f573997944a60cb4d3051bf57a3aad1736966736d17b9cd4802cafc0",
+      "modVersion": "6",
+      "sizeBytes": 31905877,
+      "downloadCount": 244,
+      "releasedAt": "2026-11-04T00:50:42Z"
+    },
+    {
+      "tag": "5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.5",
+      "gameVersionRanges": [
+        {
+          "from": "160.5",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/5.1/SteamWorks.jar",
+      "sha256": "f414b4ee94698fc2cc2bfc8c1d5306edd91361c42727bd50ef932700ffd13bcb",
+      "modVersion": "5.1",
+      "sizeBytes": 31738420,
+      "downloadCount": 1448,
+      "releasedAt": "2026-10-09T23:10:45Z"
+    },
+    {
+      "tag": "5.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.5",
+      "gameVersionRanges": [
+        {
+          "from": "160.5",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/5.0/SteamWorks.jar",
+      "sha256": "3232304460942eb8b763bf65699f00451544b223800330687c3a0eb97d469b16",
+      "modVersion": "5",
+      "sizeBytes": 31738173,
+      "downloadCount": 520,
+      "releasedAt": "2026-10-04T02:31:50Z"
+    },
+    {
+      "tag": "4.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/4.0/SteamWorks.jar",
+      "sha256": "e63881d68ec9b9fbfd37a618d4480eb57ddcfa3b78bec89dbcc802d2526e1b6f",
+      "modVersion": "4",
+      "sizeBytes": 31295648,
+      "downloadCount": 2483,
+      "releasedAt": "2026-08-25T15:09:18Z"
+    },
+    {
+      "tag": "3.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/3.1/SteamWorks.jar",
+      "sha256": "43bf5110ea11648c417ad8634987a640dcffd370c212f3181f4070be37d9e6cb",
+      "modVersion": "3.1",
+      "sizeBytes": 31145538,
+      "downloadCount": 1341,
+      "releasedAt": "2026-08-10T14:18:23Z"
+    },
+    {
+      "tag": "3.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/3.0/SteamWorks.jar",
+      "sha256": "3d3f0498703a981872955861e3d3146ae77a79ac885fb66bb82dc1c851403e0f",
+      "modVersion": "3",
+      "sizeBytes": 31088207,
+      "downloadCount": 474,
+      "releasedAt": "2026-08-06T02:22:40Z"
+    },
+    {
+      "tag": "2.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/2.0/SteamWorks.jar",
+      "sha256": "ca1a4378a283e0c39d9fdcced61f115d50a23838caa7d7f5f4ae5b5b5f33ae5c",
+      "modVersion": "2",
+      "sizeBytes": 30022391,
+      "downloadCount": 1278,
+      "releasedAt": "2026-07-21T20:42:21Z"
+    },
+    {
+      "tag": "1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "156.2",
+      "gameVersionRanges": [
+        {
+          "from": "156.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/1.0/SteamWorks.jar",
+      "sha256": "d10d59fcdaba444b44484244d3ad57d23b09c8cc5a16093946453329bed1617b",
+      "modVersion": "1",
+      "sizeBytes": 27268625,
+      "downloadCount": 1905,
+      "releasedAt": "2026-07-09T02:24:22Z"
+    },
+    {
+      "tag": "v1.0.alpha13",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "156.2",
+      "gameVersionRanges": [
+        {
+          "from": "156.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha13/SteamWorks.jar",
+      "sha256": "0a6bd310ca5ea0312a4916f1d90717631baca54fd9d13b359dd65397883206d0",
+      "modVersion": "1",
+      "sizeBytes": 27175366,
+      "downloadCount": 1407,
+      "releasedAt": "2026-06-13T17:56:58Z"
+    },
+    {
+      "tag": "v1.0.alpha12",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "156.2",
+      "gameVersionRanges": [
+        {
+          "from": "156.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha12/SteamWorks.jar",
+      "sha256": "164b72b6191e9be8abfe083e93b929a2fb76196345ba86290dfd678a60a5bf97",
+      "modVersion": "1",
+      "sizeBytes": 27035401,
+      "downloadCount": 1822,
+      "releasedAt": "2026-05-15T21:56:37Z"
+    },
+    {
+      "tag": "a-fool",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.2",
+      "gameVersionRanges": [
+        {
+          "from": "155.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/a-fool/SteamWorks.jar",
+      "sha256": "1dd65a4cab1eed2b998ee383936b8da3f5f1c9a140154ca90ab1667bebaa7fa2",
+      "modVersion": "1",
+      "sizeBytes": 19913269,
+      "downloadCount": 144,
+      "releasedAt": "2026-04-01T03:43:02Z"
+    },
+    {
+      "tag": "v1.0.alpha11",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.2",
+      "gameVersionRanges": [
+        {
+          "from": "155.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha11/SteamWorks.jar",
+      "sha256": "381245f3f141a09c63792a361675734df3d8841fd156be2e246ffe5196b720b0",
+      "modVersion": "1",
+      "sizeBytes": 19892612,
+      "downloadCount": 4673,
+      "releasedAt": "2026-03-24T03:18:29Z"
+    },
+    {
+      "tag": "v1.0.alpha10.fix1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.2",
+      "gameVersionRanges": [
+        {
+          "from": "155.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha10.fix1/SteamWorks.jar",
+      "sha256": "3c727b3ba21d39e7f919a2e23757e09ffc88bc8090bcb3677b39ec29bb481d16",
+      "modVersion": "1",
+      "sizeBytes": 4523421,
+      "downloadCount": 1662,
+      "releasedAt": "2026-02-20T15:08:08Z"
+    },
+    {
+      "tag": "v1.0.alpha10",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "155.2",
+      "gameVersionRanges": [
+        {
+          "from": "155.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha10/SteamWorks.jar",
+      "sha256": "b990b8c43deb464a111b4eb0011969beafcea1ade7e057e34f4129a510301498",
+      "modVersion": "1",
+      "sizeBytes": 4523453,
+      "downloadCount": 479,
+      "releasedAt": "2026-02-16T23:28:49Z"
+    },
+    {
+      "tag": "v1.0.alpha9-fix1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154.2",
+      "gameVersionRanges": [
+        {
+          "from": "154.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha9-fix1/SteamWorks.jar",
+      "sha256": "0817bf44770fefbc47a0cf8a915c25ef9c4aaa0cfeb442123cd8ba05af31fa0a",
+      "modVersion": "1",
+      "sizeBytes": 4361314,
+      "downloadCount": 4946,
+      "releasedAt": "2026-01-01T02:34:47Z"
+    },
+    {
+      "tag": "v1.0.alpha9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154.2",
+      "gameVersionRanges": [
+        {
+          "from": "154.2",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha9/SteamWorks.jar",
+      "sha256": "895d925ef7c80cc23143a9b324b1604b9c76440558345fc416eb350a0925e3a5",
+      "modVersion": "1",
+      "sizeBytes": 4361303,
+      "downloadCount": 178,
+      "releasedAt": "2025-12-30T21:25:52Z"
+    },
+    {
+      "tag": "v1.0.alpha8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "150",
+      "gameVersionRanges": [
+        {
+          "from": "150",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha8/SteamWorks.jar",
+      "sha256": "b89aad6d4a12710efa697e9a9d3196f716c2fc107fac53f03c53dde2df57ede7",
+      "modVersion": "1",
+      "sizeBytes": 4332665,
+      "downloadCount": 1276,
+      "releasedAt": "2025-12-07T13:53:54Z"
+    },
+    {
+      "tag": "v1.feature-test-2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "150",
+      "gameVersionRanges": [
+        {
+          "from": "150",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.feature-test-2/SteamWorks.jar",
+      "sha256": "e2db6bd43661ba9bef143fd822a0713b681166889363b46a85e6d39a10df33f5",
+      "modVersion": "1",
+      "sizeBytes": 4302154,
+      "downloadCount": 1460,
+      "releasedAt": "2025-11-02T00:26:19Z"
+    },
+    {
+      "tag": "v1.feature-test-1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "150",
+      "gameVersionRanges": [
+        {
+          "from": "150",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.feature-test-1/SteamWorks.jar",
+      "sha256": "dcd68dd77cb53b1d9c0212eeba725f618ff7125be7ffcc44993b2174baa41f1b",
+      "modVersion": "1",
+      "sizeBytes": 4240975,
+      "downloadCount": 1784,
+      "releasedAt": "2025-09-21T02:12:02Z"
+    },
+    {
+      "tag": "v1.0.alpha7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "147",
+      "gameVersionRanges": [
+        {
+          "from": "147",
+          "to": "154"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha7/SteamWorks.jar",
+      "sha256": "6fe81042e161e3e35d61c8d4ff4153621b30e618723ffd1b35f4436556c92cd8",
+      "modVersion": "1.0.Alpha7",
+      "sizeBytes": 4199671,
+      "downloadCount": 3058,
+      "releasedAt": "2025-07-18T15:26:43Z"
+    },
+    {
+      "tag": "v1.0.alpha6-fix1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha6-fix1/SteamWorks.jar",
+      "modVersion": "1.0.Alpha7",
+      "sizeBytes": 17429710,
+      "downloadCount": 6251,
+      "releasedAt": "2025-03-19T15:45:20Z"
+    },
+    {
+      "tag": "v1.0.alpha6",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha6/SteamWorks.jar",
+      "modVersion": "1.0.Alpha6",
+      "sizeBytes": 17429495,
+      "downloadCount": 250,
+      "releasedAt": "2025-03-18T00:41:06Z"
+    },
+    {
+      "tag": "v1.0.alpha5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha5/SteamWorks.jar",
+      "modVersion": "1.0.Alpha5",
+      "sizeBytes": 17144786,
+      "downloadCount": 2922,
+      "releasedAt": "2025-02-03T16:34:34Z"
+    },
+    {
+      "tag": "v1.0.alpha4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha4/SteamWorks.jar",
+      "modVersion": "1.0.Alpha4",
+      "sizeBytes": 17441479,
+      "downloadCount": 4590,
+      "releasedAt": "2024-11-29T23:02:08Z"
+    },
+    {
+      "tag": "v1.0.alpha3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha3/SteamWorks.jar",
+      "modVersion": "1.0.Alpha3",
+      "sizeBytes": 17744715,
+      "downloadCount": 1182,
+      "releasedAt": "2024-10-21T20:28:19Z"
+    },
+    {
+      "tag": "v1.0.alpha2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha2/SteamWorks.jar",
+      "modVersion": "1.0.Alpha2",
+      "sizeBytes": 17734000,
+      "downloadCount": 1006,
+      "releasedAt": "2024-09-02T02:04:31Z"
+    },
+    {
+      "tag": "v1.0.Alpha1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.Alpha1/SteamWorks.jar",
+      "modVersion": "1.0.Alpha1",
+      "sizeBytes": 17851015,
+      "downloadCount": 2757,
+      "releasedAt": "2024-07-11T01:32:48Z"
+    },
+    {
+      "tag": "v1.0.8-alpha",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.8-alpha/SteamWorks.jar",
+      "modVersion": "1.0.Alpha",
+      "sizeBytes": 15063634,
+      "downloadCount": 4011,
+      "releasedAt": "2024-05-05T20:10:58Z"
+    },
+    {
+      "tag": "v1.0.alpha1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha1/Steam-Works.jar",
+      "modVersion": "1.0.Alpha",
+      "sizeBytes": 12072737,
+      "downloadCount": 6788,
+      "releasedAt": "2023-12-29T18:19:26Z"
+    },
+    {
+      "tag": "v1.0.alpha",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.alpha/Steam-Works.jar",
+      "modVersion": "1.0.Alpha",
+      "sizeBytes": 8043456,
+      "downloadCount": 3428,
+      "releasedAt": "2023-11-20T00:45:58Z"
+    },
+    {
+      "tag": "v1.0.7",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.7/Steam-Works.jar",
+      "modVersion": "1.0.7",
+      "sizeBytes": 3447612,
+      "downloadCount": 11543,
+      "releasedAt": "2023-06-26T15:50:21Z"
+    },
+    {
+      "tag": "v1.0.6",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.6/Steam-Works.jar",
+      "modVersion": "1.0.6",
+      "sizeBytes": 512451,
+      "downloadCount": 3650,
+      "releasedAt": "2023-05-21T21:55:40Z"
+    },
+    {
+      "tag": "v1.0.6A1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.6A1/Steam-Works.jar",
+      "modVersion": "1.0.6",
+      "sizeBytes": 462847,
+      "downloadCount": 547,
+      "releasedAt": "2023-05-12T02:22:02Z"
+    },
+    {
+      "tag": "v1.0.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.5/Steam-Works.jar",
+      "modVersion": "1.0.5",
+      "sizeBytes": 378652,
+      "downloadCount": 1147,
+      "releasedAt": "2023-04-15T12:40:24Z"
+    },
+    {
+      "tag": "v1.0.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "142",
+      "gameVersionRanges": [
+        {
+          "from": "142",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.4/Steam-Works.jar",
+      "modVersion": "1.0.4",
+      "sizeBytes": 334258,
+      "downloadCount": 808,
+      "releasedAt": "2023-03-19T22:53:24Z"
+    },
+    {
+      "tag": "v1.0.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "140.4",
+      "gameVersionRanges": [
+        {
+          "from": "140.4",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.3/Steam-Works.jar",
+      "modVersion": "1.0.3",
+      "sizeBytes": 325808,
+      "downloadCount": 926,
+      "releasedAt": "2023-02-24T23:09:30Z"
+    },
+    {
+      "tag": "v1.0.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "140.4",
+      "gameVersionRanges": [
+        {
+          "from": "140.4",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0.1/Steam-Works.jar",
+      "modVersion": "1.0.1",
+      "sizeBytes": 260358,
+      "downloadCount": 1070,
+      "releasedAt": "2023-01-28T02:18:16Z"
+    },
+    {
+      "tag": "v1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "140.4",
+      "gameVersionRanges": [
+        {
+          "from": "140.4",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/uujuju1/Steam-Works/releases/download/v1.0/Steam-Works.jar",
+      "modVersion": "1",
+      "sizeBytes": 238811,
+      "downloadCount": 956,
+      "releasedAt": "2022-12-31T00:28:23Z"
+    }
+  ]
+}
