@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "yjysy2004/hemodui",
+  "generatedAt": "2026-12-26T05:49:53.587Z",
+  "modType": "java",
+  "meta": {
+    "name": "hemodui",
+    "author": "原作者:EBwilson\n  移植者:云卷云舒意",
+    "description": "\nHelium ModUI：独立的模组管理器，浏览、搜索、安装、覆盖更新与本地收藏夹。\n原作者：EBwilson；移植者：云卷云舒意。\n只依赖像素工厂自身的 Arc 与 Mindustry 引擎，不反射游戏私有字段。\n其他模组可通过 He.setModsDialogEnabled(...) 控制界面接管，详见 jar 内 API.md。\n",
+    "version": "1.1.72",
+    "minGameVersion": "159",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "heui.HeUI",
+    "java": false,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v1.1.72",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/yjysy2004/HeModUI/releases/download/v1.1.72/HeModUI-1.1.72.jar",
+      "sha256": "ce1fd7750a7fa30475489b1ef724530776dc9c39758cb306af4562db299e3198",
+      "modVersion": "1.1.72",
+      "sizeBytes": 7717462,
+      "downloadCount": 26,
+      "releasedAt": "2026-12-16T05:04:40Z"
+    }
+  ]
+}

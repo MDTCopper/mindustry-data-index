@@ -1,0 +1,293 @@
+{
+  "formatVersion": 3,
+  "repo": "jojofr1/multicrafter",
+  "generatedAt": "2026-12-26T05:49:53.587Z",
+  "modType": "java",
+  "meta": {
+    "name": "multicrafter",
+    "author": "Jojo\n[gray[]]Original Author:[[]]\nLiplum\n[gray[]]Icon:[[]]\nPatou",
+    "description": "\nA library for mods that allows you to create factories with [yellow[]]multiple recipes[[]] in a single block.\n\n[lightgray[]]Official port and rewrite of the original library [gray[]]MutliCrafterLib[[]].[[]]\n\n[red[]]⚠[[]] Does [red[]]NOT[[]] add any content on its own, but is [gold[]]required[[]] for mods that want to use the library.\n",
+    "version": "1.5.4",
+    "minGameVersion": "160",
+    "dependencies": [],
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "dev.jojofr.multicrafter.MultiCrafterMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v1.5.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.5.4/MultiCrafter.jar",
+      "sha256": "e7529b656e73e9a2064198b2f7170850dac63368d12ee2c45565bc2efaf4ef1b",
+      "modVersion": "1.5.4",
+      "sizeBytes": 105271,
+      "downloadCount": 5735,
+      "releasedAt": "2026-11-22T12:45:47Z"
+    },
+    {
+      "tag": "v1.5.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.5.3/MultiCrafter.jar",
+      "sha256": "e60e2626b812377939a5b61c67912217829ac4d81ae6a8eb82c0a09ec09271cc",
+      "modVersion": "1.5.3",
+      "sizeBytes": 103524,
+      "downloadCount": 2562,
+      "releasedAt": "2026-11-01T01:32:11Z"
+    },
+    {
+      "tag": "v1.5.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.5.2/MultiCrafter.jar",
+      "sha256": "89c2513bb064e4b9fa07965935d7a2891ab3f8ee0a347af0afa9cac7dfaa616a",
+      "modVersion": "1.5.2",
+      "sizeBytes": 105636,
+      "downloadCount": 7661,
+      "releasedAt": "2026-08-31T13:15:33Z"
+    },
+    {
+      "tag": "v1.5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.5.1/MultiCrafter.jar",
+      "sha256": "ea7f993957e74911c28c66963644456dc4ad3b19a903b668ce2caadd474c2498",
+      "modVersion": "1.5.1",
+      "sizeBytes": 104552,
+      "downloadCount": 202,
+      "releasedAt": "2026-08-30T20:16:52Z"
+    },
+    {
+      "tag": "v1.5.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "159",
+      "gameVersionRanges": [
+        {
+          "from": "159",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.5.0/MultiCrafter.jar",
+      "sha256": "619b4df8224696a666b8c2c4796d29640d521693d1c96751beb76b99c74ce245",
+      "modVersion": "1.5.0",
+      "sizeBytes": 103629,
+      "downloadCount": 2453,
+      "releasedAt": "2026-08-13T20:46:39Z"
+    },
+    {
+      "tag": "v1.4.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.4.2/MultiCrafter.jar",
+      "sha256": "bc0f597b064cd443b576ebf103349397805bee59e2222f412ae156c73d678442",
+      "modVersion": "1.4.2",
+      "sizeBytes": 99153,
+      "downloadCount": 1592,
+      "releasedAt": "2026-08-06T15:02:59Z"
+    },
+    {
+      "tag": "v1.4.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.4.1/MultiCrafter.jar",
+      "sha256": "78010cefb1b5db363e2c649c956f8df6266b6692cc230713d609b0f55a493375",
+      "modVersion": "1.4.1",
+      "sizeBytes": 99296,
+      "downloadCount": 1647,
+      "releasedAt": "2026-07-21T18:10:23Z"
+    },
+    {
+      "tag": "v1.4.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.4.0/MultiCrafter.jar",
+      "sha256": "eed5ba6a17f4af0ce338d01e62fd55e383ab875be9458b2bfd948a5594c0b3bf",
+      "modVersion": "1.4.0",
+      "sizeBytes": 99263,
+      "downloadCount": 443,
+      "releasedAt": "2026-07-18T10:34:31Z"
+    },
+    {
+      "tag": "v1.3.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.3.1/MultiCrafter.jar",
+      "sha256": "614a98b91d3a0dada95a94d789876674cac9181633c8d337602bde7d5d3453c5",
+      "modVersion": "1.3.1",
+      "sizeBytes": 85227,
+      "downloadCount": 29,
+      "releasedAt": "2026-07-18T08:43:07Z"
+    },
+    {
+      "tag": "v1.3.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.3.0/MultiCrafter.jar",
+      "sha256": "38a70c7c8e2f3e01f9d20fdab0e798b8e64eb1fd6817194d5372b91db7315a15",
+      "modVersion": "1.3.0",
+      "sizeBytes": 81020,
+      "downloadCount": 2371,
+      "releasedAt": "2026-06-26T17:23:09Z"
+    },
+    {
+      "tag": "v1.2.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.2.1/MultiCrafter.jar",
+      "sha256": "761ad5af979ce0d7f965070911e0a2b115a6b42dd81c2b4db84e77563e437c29",
+      "modVersion": "1.2.1",
+      "sizeBytes": 64215,
+      "downloadCount": 692,
+      "releasedAt": "2026-06-22T23:07:30Z"
+    },
+    {
+      "tag": "v1.2.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.2.0/MultiCrafter.jar",
+      "sha256": "fb63a5e163515bfa887989d25a639cfd7bed26e1d250d5c121d0e02fcb5971a7",
+      "modVersion": "1.2.0",
+      "sizeBytes": 62149,
+      "downloadCount": 1073,
+      "releasedAt": "2026-06-16T12:56:49Z"
+    },
+    {
+      "tag": "v1.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.1.0/MultiCrafter.jar",
+      "sha256": "9b045af1964aabd5f25c8ca24a4e03495d0c16bb31f5756882fb76a03a0bbc16",
+      "modVersion": "1.1.0",
+      "sizeBytes": 56801,
+      "downloadCount": 629,
+      "releasedAt": "2026-06-07T18:48:04Z"
+    },
+    {
+      "tag": "v1.0.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.0.1/aMultiCrafter.jar",
+      "sha256": "07f688399ebcc4ddb0770ae7cca2d7854a218983ac1f1e5794bfd34ca0f00bf6",
+      "modVersion": "1.0.1",
+      "sizeBytes": 79392,
+      "downloadCount": 354,
+      "releasedAt": "2026-06-01T20:52:07Z"
+    },
+    {
+      "tag": "v1.0.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "158",
+      "gameVersionRanges": [
+        {
+          "from": "158",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/JojoFR1/MultiCrafter/releases/download/v1.0.0/aMultiCrafter.jar",
+      "sha256": "e0a70ea880fd4b8ede82598097990da776ab165708d31c88ca3615814d87ae5c",
+      "modVersion": "1.0.0",
+      "sizeBytes": 65789,
+      "downloadCount": 298,
+      "releasedAt": "2026-05-30T01:46:18Z"
+    }
+  ]
+}
