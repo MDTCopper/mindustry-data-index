@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "vlad-rgh/creatorofmasterpieces",
+  "generatedAt": "2026-12-27T13:15:55.292Z",
+  "modType": "java",
+  "meta": {
+    "name": "creator-of-masterpieces",
+    "author": "con",
+    "description": "Turn a picture or animation into a Mindustry schematic.\n\n1. Open Create a Masterpiece from the main menu or Schematics.\n2. Choose a PNG, JPEG, GIF or MP4 file.\n3. Start with Balanced, Large Logic Display and Fit to one screen.\n4. Click Create schematic, check the preview and click Save.\n5. On a map, press T, build the entire schematic and unpause.\n\nMP4 requires CON FFmpeg Library (Windows x64) or system FFmpeg. On Windows, put ffmpeg.exe in C:/ffmpeg/ or add its folder to PATH. Import up to 10 seconds without sound. Pictures, GIFs and saved schematics work without FFmpeg.",
+    "version": "0.5.0",
+    "minGameVersion": "160.9",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "conmod.Masterpieces",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v0.5.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.9",
+      "gameVersionRanges": [
+        {
+          "from": "160.9",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/vlad-rgh/CreatorOfMasterpieces/releases/download/v0.5.0/CreatorOfMasterpieces.jar",
+      "sha256": "03f0de57ab07a60ee720b20184d18488622a545eb012d4d14ca7dfc43446cfb4",
+      "modVersion": "0.5.0",
+      "sizeBytes": 231158,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-27T11:22:20Z"
+    }
+  ]
+}

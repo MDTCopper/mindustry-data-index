@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "fifenya/azari",
-  "generatedAt": "2026-12-27T05:40:44.572Z",
+  "generatedAt": "2026-12-27T13:15:55.292Z",
   "modType": "java",
   "meta": {
     "name": "azari",
     "author": "Fifenya",
     "description": "Самообучающийся компаньон: смотрит, как вы играете, и учится помогать. A companion that learns from how you play.",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.5.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Fifenya/Azari/releases/download/v1.5.0/Azari.jar",
+      "sha256": "927af6d921f366351bfca247baa0efaef07382af5604fd7989a11d7e2910b0da",
+      "modVersion": "1.5.0",
+      "sizeBytes": 230209,
+      "downloadCount": 4,
+      "releasedAt": "2026-12-27T09:54:57Z"
+    },
     {
       "tag": "v1.4.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "3d301527e39455b9a1a58f8ba4d4a9682acb163dc206aeb0bd32fa3b0e5d6125",
       "modVersion": "1.4.0",
       "sizeBytes": 212215,
-      "downloadCount": 1,
+      "downloadCount": 9,
       "releasedAt": "2026-12-27T04:54:39Z"
     },
     {
