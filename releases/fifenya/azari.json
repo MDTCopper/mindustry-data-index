@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "fifenya/azari",
-  "generatedAt": "2026-12-27T13:15:55.292Z",
+  "generatedAt": "2026-12-27T18:52:00.789Z",
   "modType": "java",
   "meta": {
     "name": "azari",
     "author": "Fifenya",
     "description": "Самообучающийся компаньон: смотрит, как вы играете, и учится помогать. A companion that learns from how you play.",
-    "version": "1.5.0",
+    "version": "1.7.0",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.7.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Fifenya/Azari/releases/download/v1.7.0/Azari.jar",
+      "sha256": "ed2720e5caad25b852cd78933c490c6eaf3e6da10b7ccf35aad95f9f5643a957",
+      "modVersion": "1.7.0",
+      "sizeBytes": 353105,
+      "downloadCount": 9,
+      "releasedAt": "2026-12-27T15:21:40Z"
+    },
+    {
+      "tag": "v1.6.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Fifenya/Azari/releases/download/v1.6.0/Azari.jar",
+      "sha256": "154ee5c35e08b73ea21d3760e86111d50794a41c465cd74839a11e81d26d82bc",
+      "modVersion": "1.6.0",
+      "sizeBytes": 338704,
+      "downloadCount": 4,
+      "releasedAt": "2026-12-27T14:50:46Z"
+    },
     {
       "tag": "v1.5.0",
       "kind": "release",
@@ -34,7 +70,7 @@
       "sha256": "927af6d921f366351bfca247baa0efaef07382af5604fd7989a11d7e2910b0da",
       "modVersion": "1.5.0",
       "sizeBytes": 230209,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "releasedAt": "2026-12-27T09:54:57Z"
     },
     {
@@ -52,7 +88,7 @@
       "sha256": "3d301527e39455b9a1a58f8ba4d4a9682acb163dc206aeb0bd32fa3b0e5d6125",
       "modVersion": "1.4.0",
       "sizeBytes": 212215,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "releasedAt": "2026-12-27T04:54:39Z"
     },
     {
@@ -70,7 +106,7 @@
       "sha256": "c7729e07e66952c290193384658092dfec21b8d96a3ed9bf606e9d69dd466002",
       "modVersion": "1.3.0",
       "sizeBytes": 174267,
-      "downloadCount": 7,
+      "downloadCount": 8,
       "releasedAt": "2026-12-26T18:50:13Z"
     },
     {
@@ -88,7 +124,7 @@
       "sha256": "c050a332c86efbb34b56c8527fa8b8c2d9c4793b3fa60bb6c121df68fe321abe",
       "modVersion": "1.2.0",
       "sizeBytes": 154829,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-12-26T18:21:47Z"
     },
     {
@@ -106,7 +142,7 @@
       "sha256": "88142494fe167ac6799e1c2656797a9475f9a87e0ecce9086b1349e2b3a2f240",
       "modVersion": "1.1.0",
       "sizeBytes": 123759,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-12-26T18:05:33Z"
     },
     {
@@ -124,7 +160,7 @@
       "sha256": "efae9b6a4e22f98f323658896bada3b7622914429f1970e1cf792ca38ee03cba",
       "modVersion": "1.0.0",
       "sizeBytes": 87679,
-      "downloadCount": 5,
+      "downloadCount": 6,
       "releasedAt": "2026-12-26T12:04:33Z"
     }
   ]
