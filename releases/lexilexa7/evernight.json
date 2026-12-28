@@ -1,24 +1,27 @@
 {
   "formatVersion": 3,
   "repo": "lexilexa7/evernight",
-  "generatedAt": "2026-12-27T18:52:00.789Z",
+  "generatedAt": "2026-12-27T23:50:04.164Z",
   "modType": "java",
-  "meta": {
-    "name": "dvizhyha",
-    "author": "LexiLexa7",
-    "description": "Dvizhyha - the movement.",
-    "version": "1.2.0",
-    "minGameVersion": "160.3",
-    "dependencies": {},
-    "hidden": true,
-    "legacyCompatible": false,
-    "main": "dvizhyha.DvizhyhaMod",
-    "java": true,
-    "copper": false,
-    "hasScripts": false,
-    "hasJava": true
-  },
   "versions": [
+    {
+      "tag": "Evernight1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.3",
+      "gameVersionRanges": [
+        {
+          "from": "160.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/LexiLexa7/Evernight/releases/download/Evernight1/Evernight.jar",
+      "sha256": "7c96fe98fed275c5d4eeb4710d6b70dcaf0574e32d986f275d08dfe176a37bd7",
+      "modVersion": "1.2.0",
+      "sizeBytes": 172463,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-27T20:58:12Z"
+    },
     {
       "tag": "release4",
       "kind": "release",
@@ -34,7 +37,7 @@
       "sha256": "a005bc262304a26e63724e4e7e65793711b3f692e25c2a469fb89ea4cd1705ed",
       "modVersion": "1.2.0",
       "sizeBytes": 60117,
-      "downloadCount": 25,
+      "downloadCount": 27,
       "releasedAt": "2026-12-24T10:44:04Z"
     },
     {
@@ -52,7 +55,7 @@
       "sha256": "389e5ce5fc95aa0cd793f9b1f7455884add027203e54cb6e25eeb37dd2756d8c",
       "modVersion": "1.2.0",
       "sizeBytes": 57222,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-12-23T19:24:52Z"
     },
     {
@@ -70,7 +73,7 @@
       "sha256": "f71b0c21118b85311ad5ee4e039f2cdece1de5d14a34b722fe25fdfcab392887",
       "modVersion": "1.2.0",
       "sizeBytes": 42553,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "releasedAt": "2026-12-21T19:19:01Z"
     },
     {
@@ -88,7 +91,7 @@
       "sha256": "f9ceb396cb7111ade90aa2b2da53094eca90716e2f2aee6deb827d861c97e702",
       "modVersion": "1.2.0",
       "sizeBytes": 57073,
-      "downloadCount": 7,
+      "downloadCount": 9,
       "releasedAt": "2026-12-21T15:10:59Z"
     }
   ]
