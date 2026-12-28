@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "typedev/mindustry-siege",
-  "generatedAt": "2026-12-27T23:50:04.164Z",
+  "generatedAt": "2026-12-28T06:22:59.233Z",
   "modType": "java",
   "meta": {
     "name": "siege",
     "author": "typedev",
-    "description": "\nA new kind of map. You get some time to build, then enemies keep appearing one by one at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now.\n",
-    "version": "1.0.0",
+    "description": "\nA new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now.\n",
+    "version": "1.1.0",
     "minGameVersion": "160.3",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.3",
+      "gameVersionRanges": [
+        {
+          "from": "160.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/typedev/mindustry-siege/releases/download/v1.1.0/siege-game-mode-1.1.0.jar",
+      "sha256": "853a0e613e3345887a74f85e21f51a2b3799a8dea8a26d8d4ee6f8485a69d928",
+      "modVersion": "1.1.0",
+      "sizeBytes": 62801,
+      "downloadCount": 12,
+      "releasedAt": "2026-12-28T00:54:15Z"
+    },
     {
       "tag": "v1.0.0",
       "kind": "release",
