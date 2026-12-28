@@ -1,0 +1,41 @@
+{
+  "formatVersion": 3,
+  "repo": "kapebara07/voice-chat",
+  "generatedAt": "2026-12-28T18:59:08.688Z",
+  "modType": "java",
+  "meta": {
+    "name": "Voice chat",
+    "author": "Kapebara",
+    "description": "Голосовой чат для сетевой игры. Удерживайте ~ (Ё), чтобы говорить. Кнопка меняется в настройках. Услышат только игроки, у которых тоже стоит этот мод.\n\nОбщий канал слышат все игроки сервера с этим модом, он открытый. Частный канал работает по коду: игроки с одним кодом соединяются напрямую и могут узнать IP друг друга.\n\nVoice chat for multiplayer. Hold ~ to talk. Only players who have this mod can hear you. The public channel is open to everyone on the server with this mod. The private channel uses a shared code; its members connect directly and can learn each other's IP.",
+    "version": "1.1",
+    "minGameVersion": "146",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": true,
+    "main": "mvoice.VoiceMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "1.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "146"
+        }
+      ],
+      "downloadUrl": "https://github.com/Kapebara07/voice-chat/releases/download/1.1/VoiceChat.jar",
+      "sha256": "3512c2c890c57582902eb0affac9ed4566186e323111cb5bb9ee0d714b52cf8b",
+      "modVersion": "1.1",
+      "sizeBytes": 1382216,
+      "downloadCount": 101,
+      "releasedAt": "2026-12-28T07:24:07Z"
+    }
+  ]
+}

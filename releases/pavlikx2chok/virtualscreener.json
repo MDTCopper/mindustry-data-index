@@ -1,0 +1,113 @@
+{
+  "formatVersion": 3,
+  "repo": "pavlikx2chok/virtualscreener",
+  "generatedAt": "2026-12-28T18:59:08.688Z",
+  "modType": "java",
+  "meta": {
+    "name": "virtual-screener",
+    "author": "pavlo",
+    "description": "\nAdds up to 4 live camera windows, so you can keep an eye on a factory, a front line or a build while you play somewhere else.\n\nWorks on desktop and Android. Android support is made for tablets; phones are experimental. iOS cannot load Java mods.\n\nControls on desktop\nF4 adds a camera at your current view, F2 hides or shows them all. Both keys can be changed in the mod's settings or the controls settings.\nRight-drag inside a window to move the camera and scroll to zoom. Drag the title bar to move the window and its corner to resize it.\n\nControls on Android\nUse the small bar on the left of the screen to add cameras and to hide or show them.\nDrag inside a window with one finger to move the camera and pinch to zoom. Drag the title bar to move the window and its corner to resize it.\n\nFeatures\nDrag a window to an edge of the screen for a split screen, or to a corner to snap it there, pin it in place, or move cameras to separate desktop windows (experimental, desktop only).\nRefresh rate, opacity and the look of the windows can be changed in the settings: pick the New or Legacy style, or make your own.\n\nClient-side only: servers do not need the mod, and cameras never show anything hidden by fog of war.\n",
+    "version": "1.2.3",
+    "minGameVersion": "160",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": "virtualscreens.VirtualScreenerMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": false,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v1.2.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Pavlikx2chok/VirtualScreener/releases/download/v1.2.3/VirtualScreener-1.2.3.jar",
+      "sha256": "ec3de305e91c31ff132969108f606044c56f8b7c4fe3fd57895ba789c5c5e1be",
+      "modVersion": "1.2.3",
+      "sizeBytes": 252946,
+      "downloadCount": 25,
+      "releasedAt": "2026-12-28T14:57:14Z"
+    },
+    {
+      "tag": "v1.2.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Pavlikx2chok/VirtualScreener/releases/download/v1.2.2/VirtualScreener-1.2.2.jar",
+      "sha256": "abc5bce88d0d17ab129a00715cc6380b6a8b6d69d7e616140af32a73f0dc0da3",
+      "modVersion": "1.2.2",
+      "sizeBytes": 252845,
+      "downloadCount": 17,
+      "releasedAt": "2026-12-28T12:53:27Z"
+    },
+    {
+      "tag": "v1.2.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Pavlikx2chok/VirtualScreener/releases/download/v1.2.1/VirtualScreener-1.2.1.jar",
+      "sha256": "d9c69d3f1f4158c2b1d9d89fdf2036615553cd4d789bb9875a491d4052a2856d",
+      "modVersion": "1.2.1",
+      "sizeBytes": 246523,
+      "downloadCount": 9,
+      "releasedAt": "2026-12-28T12:12:41Z"
+    },
+    {
+      "tag": "v1.2.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Pavlikx2chok/VirtualScreener/releases/download/v1.2.0/VirtualScreener-1.2.0.jar",
+      "sha256": "3d912704352f03f096f71db2bae642b633f0063466c6c8d180626804d6e917b4",
+      "modVersion": "1.2.0",
+      "sizeBytes": 241851,
+      "downloadCount": 5,
+      "releasedAt": "2026-12-28T11:21:37Z"
+    },
+    {
+      "tag": "v1.1.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Pavlikx2chok/VirtualScreener/releases/download/v1.1.9/VirtualScreener-1.1.9.jar",
+      "sha256": "04aac857527d48c975797c3de6470c7d07abb16f108a46fab41a49adbe51e899",
+      "modVersion": "1.1.9",
+      "sizeBytes": 188533,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-28T10:23:05Z"
+    }
+  ]
+}
