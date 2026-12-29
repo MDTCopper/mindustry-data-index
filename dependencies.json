@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-28T19:10:22.081Z",
+  "generatedAt": "2026-12-29T03:13:51.710Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -1356,7 +1356,7 @@
       "repo": "determination-wind/logicsugar",
       "source": "official",
       "name": "LogicSugar",
-      "version": "6.6.1",
+      "version": "6.7.0",
       "dependencies": []
     },
     "mlogcopilot": {
@@ -1607,7 +1607,7 @@
       "repo": "dustdustry/patcheditor",
       "source": "official",
       "name": "patch-editor",
-      "version": "1.19",
+      "version": "1.2",
       "dependencies": []
     },
     "wayzer-maps": {
@@ -2301,6 +2301,13 @@
       "version": "v0.1",
       "dependencies": []
     },
+    "liquid-logistic": {
+      "repo": "igrobaiter/liquid-logistic",
+      "source": "official",
+      "name": "liquid-logistic",
+      "version": "1.5.1",
+      "dependencies": []
+    },
     "mindustry-bullettype": {
       "repo": "insawct/mindustry-bullettype",
       "source": "official",
@@ -2340,7 +2347,7 @@
       "repo": "issenxiao/mindustry-mobile-tweaks",
       "source": "official",
       "name": "mobile-tweaks",
-      "version": "0.1.0",
+      "version": "0.1.4",
       "dependencies": []
     },
     "mincedustry": {
@@ -2550,7 +2557,7 @@
       "repo": "kapebara07/voice-chat",
       "source": "official",
       "name": "Voice chat",
-      "version": "1.1",
+      "version": "1.2",
       "dependencies": []
     },
     "scheme-size-god": {
@@ -3723,11 +3730,11 @@
       "repo": "oleksiy1409liut/oleksiysstuff",
       "source": "official",
       "name": "oleksiyresprites",
-      "version": "0.22",
+      "version": "0.23",
       "dependencies": [
         "multicrafter",
         "cosmic-out",
-        "multiblock"
+        "library-of-oleksia"
       ]
     },
     "osakanretinkered": {
@@ -4263,7 +4270,7 @@
       "version": "1.60.1",
       "dependencies": []
     },
-    "1zytheron": {
+    "zeridmuth": {
       "repo": "rocket550/zytheron-technology",
       "source": "official",
       "name": "1Zytheron",
@@ -5652,13 +5659,6 @@
       "version": "1.3.0",
       "dependencies": []
     },
-    "zeridmuth": {
-      "repo": "xtarsagency/zeridmuth",
-      "source": "official",
-      "name": "zeridmuth",
-      "version": "v1.336.8B",
-      "dependencies": []
-    },
     "transparent-units-toggle": {
       "repo": "xvddd8670/mindustry_transparent_green_units",
       "source": "official",
@@ -6166,6 +6166,7 @@
     "modtools": "mod-tools",
     "ice": "ice",
     "delivaricamod": "delivarica-mod",
+    "liquidlogistic": "liquid-logistic",
     "mindustrybullettype": "mindustry-bullettype",
     "tpc": "tpc",
     "browserwindows": "browser-windows",
@@ -6434,7 +6435,7 @@
     "fundutry": "fundutry",
     "holdpositionforallunits": "hold-position-for-all-units",
     "domexmod": "domex-mod",
-    "1zytheron": "1zytheron",
+    "zeridmuth": "zeridmuth",
     "zytheron": "zytheron",
     "funnycrystal": "funnycrystal",
     "rodrigonia": "rodrigonia",
@@ -6624,7 +6625,6 @@
     "claj": "claj",
     "kotlinruntime": "kotlin-runtime",
     "slf4md": "slf4md",
-    "zeridmuth": "zeridmuth",
     "transparentunitstoggle": "transparent-units-toggle",
     "transportplus": "transportplus",
     "modhotreload": "mod-hot-reload",
@@ -6732,7 +6732,7 @@
     "cosmic-out": [
       "oleksiyresprites"
     ],
-    "multiblock": [
+    "library-of-oleksia": [
       "oleksiyresprites"
     ],
     "linked-logistics-v2": [
@@ -6756,6 +6756,12 @@
     ]
   },
   "missing": [
+    {
+      "id": "oleksiyresprites",
+      "repo": "oleksiy1409liut/oleksiysstuff",
+      "source": "official",
+      "dependency": "library-of-oleksia"
+    },
     {
       "id": "ec620",
       "repo": "piggychu620/mindustryrandomplanet",
