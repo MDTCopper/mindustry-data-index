@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "trmuhittin/mindtranslator",
-  "generatedAt": "2026-12-29T12:29:05.593Z",
+  "generatedAt": "2026-12-29T21:11:32.262Z",
   "modType": "java",
   "meta": {
     "name": "MindTranslator",
     "author": "LunarNetwork",
-    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the gear button in the top-left corner.",
-    "version": "2.4",
+    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button.",
+    "version": "2.5.1",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,42 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "2.5.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/TRMuhittin/MindTranslator/releases/download/2.5.1/MindTranslator.jar",
+      "sha256": "0b88d967f6c98ffda32e40aa332b34906580f6e36e817a33dc4130aa29473340",
+      "modVersion": "2.5.1",
+      "sizeBytes": 1553397,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-29T20:22:59Z"
+    },
+    {
+      "tag": "2.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/TRMuhittin/MindTranslator/releases/download/2.5/MindTranslator.jar",
+      "sha256": "804effe6f8c7b900b8e189752b3cbc103422bf00ab538535c1ca22395135788b",
+      "modVersion": "2.5",
+      "sizeBytes": 1539827,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-29T19:31:38Z"
+    },
     {
       "tag": "2.4",
       "kind": "release",
@@ -34,7 +70,7 @@
       "sha256": "7890353d2703f19164c0c39b883ea5e42ccf45baf38c50ea56bc98b6dd934b89",
       "modVersion": "2.4",
       "sizeBytes": 69529,
-      "downloadCount": 56,
+      "downloadCount": 57,
       "releasedAt": "2026-12-05T18:07:59Z"
     },
     {
