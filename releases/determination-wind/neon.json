@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/neon",
-  "generatedAt": "2026-12-30T11:51:21.157Z",
+  "generatedAt": "2026-12-30T19:28:48.617Z",
   "modType": "java",
   "meta": {
     "name": "Neon",
     "author": "DeterMination (BEK)",
     "description": "All-in-one QoL toolkit: map editing, minimap, radial build, RTS formation, pinyin search, stealth path, terrain generation, auto pruning, duct coloring, logic sugar, tripwire alert, screenshot, projector overlay, logistics monitor, hotkeys, player database, patch viewer, marker, server translator, poly AI, advanced replace, mod updater, Random, and lock-on focus fire. / 全能辅助模组集：地图编辑、小地图、圆盘菜单、RTS 编队、拼音搜索、偷袭小道、地形生成、智能拆除、导管染色、LogicSugar、地理围栏、截图、投影覆盖、物流监控、快捷键、玩家数据库、补丁查看器、自定义标记、服务器翻译、Poly AI、高级替换、模组更新、随机化和锁定攻击。",
-    "version": "200016",
+    "version": "200018",
     "minGameVersion": "160.1",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,44 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "B20.18",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.18/Neon-B20.18.jar",
+      "sha256": "2f81d6e221716a0bc675d9cba5d9fb0f760269c0c9b22957756ad15c40b079ea",
+      "modVersion": "200018",
+      "sizeBytes": 13334579,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-30T13:08:12Z",
+      "prerelease": true
+    },
+    {
+      "tag": "B20.17",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.1",
+      "gameVersionRanges": [
+        {
+          "from": "160.1",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/Neon/releases/download/B20.17/Neon-B20.17.jar",
+      "sha256": "3685f4453bedbedc232b28369ad6df9330c1b9077fd410bd5b645e08787fdb15",
+      "modVersion": "200017",
+      "sizeBytes": 13329361,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-30T12:53:12Z",
+      "prerelease": true
+    },
     {
       "tag": "B20.16",
       "kind": "release",
@@ -338,7 +376,7 @@
       "sha256": "9670455e73dbf491ed342ec7f915508f687f14e36067bc2338e002a2ed005673",
       "modVersion": "200000",
       "sizeBytes": 12895432,
-      "downloadCount": 2065,
+      "downloadCount": 2097,
       "releasedAt": "2026-12-04T02:21:07Z"
     },
     {

@@ -1,24 +1,42 @@
 {
   "formatVersion": 3,
   "repo": "momiji142857/momijilib",
-  "generatedAt": "2026-12-30T11:51:21.157Z",
+  "generatedAt": "2026-12-30T19:28:48.617Z",
   "modType": "java",
   "meta": {
     "name": "momiji-lib",
     "author": "[sky[]]Momiji142857[white[]]",
-    "description": "磨米机库.\n2026-11-02",
-    "version": "1.7.3",
+    "description": "磨米机库.\n2026-12-28",
+    "version": "2.0.0",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
     "legacyCompatible": false,
-    "main": "momijiLib.LibLoad",
+    "main": "momijiLib.ModMain",
     "java": true,
     "copper": false,
     "hasScripts": false,
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v2.0.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Momiji142857/MomijiLib/releases/download/v2.0.0/MomijiLib.jar",
+      "sha256": "50d2399fb27abd162cc0be01397823e9b88470e96d5c36f9888020eaa8f313d3",
+      "modVersion": "2.0.0",
+      "sizeBytes": 370446,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-30T16:59:02Z"
+    },
     {
       "tag": "v1.7.3",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "422ff813b300896b653199a518326a5d6d085e030b2d5a1f72674c824218e087",
       "modVersion": "1.7.3",
       "sizeBytes": 410808,
-      "downloadCount": 839,
+      "downloadCount": 842,
       "releasedAt": "2026-11-02T13:58:27Z"
     },
     {

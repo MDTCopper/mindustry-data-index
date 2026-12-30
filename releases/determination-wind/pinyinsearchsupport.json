@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "determination-wind/pinyinsearchsupport",
-  "generatedAt": "2026-12-30T11:51:21.157Z",
+  "generatedAt": "2026-12-30T19:28:48.617Z",
   "modType": "java",
   "meta": {
     "name": "PinyinSearchSupport-dev",
     "author": "DeterMination",
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。",
-    "version": "2.3.2",
+    "version": "2.3.3",
     "minGameVersion": "154",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v2.3.3",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/DeterMination-Wind/PinyinSearchSupport/releases/download/v2.3.3/PinyinSearchSupport.jar",
+      "sha256": "42f94022a3d94f6441832bdf27983b677e84faf58cb8b654462d050800cbbaa2",
+      "modVersion": "2.3.3",
+      "sizeBytes": 1005290,
+      "downloadCount": 3,
+      "releasedAt": "2026-12-30T13:04:51Z"
+    },
     {
       "tag": "v2.3.2",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "155c9358cdf2faf9b4ffb5c822632c4648c2d60536565f560d4ffbeffa7538a3",
       "modVersion": "2.3.2",
       "sizeBytes": 928814,
-      "downloadCount": 1357,
+      "downloadCount": 1359,
       "releasedAt": "2026-08-08T03:41:04Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "d592117dc1b76bac34ed734ab21de5e26add233a9ef44d7603fed33c9bfa39aa",
       "modVersion": "2.3.1",
       "sizeBytes": 928528,
-      "downloadCount": 258,
+      "downloadCount": 260,
       "releasedAt": "2026-07-14T07:06:16Z"
     },
     {
@@ -70,7 +88,7 @@
       "sha256": "16815c9924f232172ad8340a6fa36a2479eff9cff528e33d54723152c1dd493a",
       "modVersion": "2.3.0",
       "sizeBytes": 914638,
-      "downloadCount": 112,
+      "downloadCount": 114,
       "releasedAt": "2026-07-08T12:20:27Z"
     },
     {
@@ -88,7 +106,7 @@
       "sha256": "2a26619ba40ee627d5949d29fc7283b9a7f2bea5756b614fd5fc4fde5b98eda5",
       "modVersion": "2.2.0",
       "sizeBytes": 890916,
-      "downloadCount": 53,
+      "downloadCount": 55,
       "releasedAt": "2026-07-06T10:51:32Z"
     },
     {
@@ -106,7 +124,7 @@
       "sha256": "d0e9d6ae2273a5fc85d269dc990296144af3d025157b4bb5e25e01cb60967ea3",
       "modVersion": "2.1.0",
       "sizeBytes": 868328,
-      "downloadCount": 151,
+      "downloadCount": 153,
       "releasedAt": "2026-06-13T10:51:13Z"
     },
     {
@@ -124,7 +142,7 @@
       "sha256": "458d691f2980e013eef19dfefa9df06a52a542578585cdee1da9f641b9524526",
       "modVersion": "2.0.0",
       "sizeBytes": 864182,
-      "downloadCount": 3557,
+      "downloadCount": 3559,
       "releasedAt": "2026-05-17T14:15:58Z"
     },
     {
@@ -142,7 +160,7 @@
       "sha256": "9124aec11ea43767141c92649eed2bb13c6b52256b7a8aec1e15e82eaf47cfef",
       "modVersion": "1.2.1",
       "sizeBytes": 831024,
-      "downloadCount": 197,
+      "downloadCount": 199,
       "releasedAt": "2026-02-20T10:19:44Z"
     }
   ]
