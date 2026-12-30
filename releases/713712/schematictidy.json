@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "713712/schematictidy",
-  "generatedAt": "2026-12-30T02:41:06.440Z",
+  "generatedAt": "2026-12-30T11:51:21.157Z",
   "modType": "js",
   "meta": {
     "name": "schematic-tidy",
     "author": "Hy",
     "description": "Hide duplicate schematics and empty tags in the schematics dialog. Display only, never deletes files.",
-    "version": "1",
+    "version": "1.1",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -20,8 +20,27 @@
   },
   "versions": [
     {
+      "tag": "1.1",
+      "kind": "release",
+      "modType": "js",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/713712/SchematicTidy/releases/download/1.1/SchematicTidy.zip",
+      "sha256": "2124e2ceda1a24d9862f60eb98b232e236afddd24e10e9eeb324ecd6764825ee",
+      "modVersion": "1.1",
+      "sizeBytes": 15798,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-30T05:11:32Z"
+    },
+    {
       "tag": "main",
       "kind": "source",
+      "modType": "js",
       "minGameVersion": "160",
       "gameVersionRanges": [
         {
