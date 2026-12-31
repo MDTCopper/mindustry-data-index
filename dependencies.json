@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-31T01:18:43.161Z",
+  "generatedAt": "2026-12-31T09:37:25.445Z",
   "mods": {
     "scheme-size": {
       "repo": "itsxeroc/scheme-size",
@@ -211,6 +211,15 @@
       "name": "Invincible Cheat Mod v8",
       "version": "4.1.0",
       "dependencies": []
+    },
+    "minecraftdustry": {
+      "repo": "accollide/minecraftdustryjson",
+      "source": "official",
+      "name": "minecraftdustry",
+      "version": "0.1",
+      "dependencies": [
+        "hjsonpp"
+      ]
     },
     "randommod": {
       "repo": "ace1020spawn/breaking-bad",
@@ -2396,7 +2405,7 @@
       "repo": "issenxiao/mindustry-mobile-tweaks",
       "source": "official",
       "name": "mobile-tweaks",
-      "version": "0.1.8",
+      "version": "0.1.13",
       "dependencies": []
     },
     "mincedustry": {
@@ -4009,7 +4018,7 @@
       "repo": "pil1234567890987654321-prog/erekir-unknown-signal",
       "source": "official",
       "name": "erekir-lost-sectors",
-      "version": "v1.1",
+      "version": "v1.2",
       "dependencies": []
     },
     "more-drones": {
@@ -4831,7 +4840,7 @@
       "repo": "sonip362/endustry",
       "source": "official",
       "name": "endustry",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "dependencies": []
     },
     "morewaves": {
@@ -5234,7 +5243,7 @@
       "repo": "typedev/mindustry-siege",
       "source": "official",
       "name": "siege",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "dependencies": []
     },
     "corpuscles": {
@@ -5992,6 +6001,7 @@
     "sectorguessr": "sectorguessr",
     "opthings": "op-things",
     "invinciblecheatmodv8": "invincible cheat mod v8",
+    "minecraftdustry": "minecraftdustry",
     "randommod": "randommod",
     "dieselgeddon": "dieselgeddon",
     "carbonvanilla": "carbon vanilla",
@@ -6789,6 +6799,7 @@
   },
   "reverse": {
     "hjsonpp": [
+      "minecraftdustry",
       "as",
       "annoica",
       "osakanretinkered"

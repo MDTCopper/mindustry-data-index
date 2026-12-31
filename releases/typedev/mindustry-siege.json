@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "typedev/mindustry-siege",
-  "generatedAt": "2026-12-30T11:51:21.157Z",
+  "generatedAt": "2026-12-31T09:23:09.344Z",
   "modType": "java",
   "meta": {
     "name": "siege",
     "author": "typedev",
     "description": "\nA new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now.\n",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "minGameVersion": "160.3",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.2.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.3",
+      "gameVersionRanges": [
+        {
+          "from": "160.3",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/typedev/mindustry-siege/releases/download/v1.2.0/siege-game-mode-1.2.0.jar",
+      "sha256": "4e3e308bd08c9502d83b020250bc4aebd3bbf20ca686813c7275de388af03ffb",
+      "modVersion": "1.2.0",
+      "sizeBytes": 101193,
+      "downloadCount": 17,
+      "releasedAt": "2026-12-31T01:19:19Z"
+    },
     {
       "tag": "v1.1.0",
       "kind": "release",

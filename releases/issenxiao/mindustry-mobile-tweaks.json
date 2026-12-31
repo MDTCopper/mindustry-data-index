@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "issenxiao/mindustry-mobile-tweaks",
-  "generatedAt": "2026-12-30T19:28:48.617Z",
+  "generatedAt": "2026-12-31T09:23:09.344Z",
   "modType": "java",
   "meta": {
     "name": "mobile-tweaks",
     "author": "issenxiao",
-    "description": "移动端操作优化：单击建筑打开对应建造菜单；传送带折线拖动自动转向与遇障碍自动架桥；确认建造/拆除后退出对应模式；常驻修复按钮自动重建附近建筑；蓝图/待建任务长按拖拽。",
-    "version": "0.1.8",
+    "description": "移动端操作优化：单击建筑打开对应建造菜单；传送带折线拖动自动转向与遇障碍自动架桥；确认建造/拆除后退出对应模式；常驻修复按钮自动重建附近建筑；蓝图/待建任务长按拖拽；核心点击保留库存显示。",
+    "version": "0.1.13",
     "minGameVersion": "154",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,96 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.1.13",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/issenxiao/mindustry-mobile-tweaks/releases/download/v0.1.13/MindustryMobileTweaks-0.1.13.jar",
+      "sha256": "b8d49d5c0ea4466f209fd227d255f7bfca630ef1dd1bbdad3c2eea8e7233aad9",
+      "modVersion": "0.1.13",
+      "sizeBytes": 170920,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-31T08:50:35Z"
+    },
+    {
+      "tag": "v0.1.12",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/issenxiao/mindustry-mobile-tweaks/releases/download/v0.1.12/MindustryMobileTweaks-0.1.12.jar",
+      "sha256": "5153e367fa05b3c1ee39892678cd73c4c6bbfe27897c02aa40160ea9ce0dfa69",
+      "modVersion": "0.1.12",
+      "sizeBytes": 170806,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-31T08:30:32Z"
+    },
+    {
+      "tag": "v0.1.11",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/issenxiao/mindustry-mobile-tweaks/releases/download/v0.1.11/MindustryMobileTweaks-0.1.11.jar",
+      "sha256": "4daa191748736ba6dc5185b4a13aae17cf0be724b21ad9e2df37d4c2fa27094b",
+      "modVersion": "0.1.11",
+      "sizeBytes": 168458,
+      "downloadCount": 2,
+      "releasedAt": "2026-12-31T08:11:20Z"
+    },
+    {
+      "tag": "v0.1.10",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/issenxiao/mindustry-mobile-tweaks/releases/download/v0.1.10/MindustryMobileTweaks-0.1.10.jar",
+      "sha256": "a95ee64119d58b07834c510852419d851e216f55b6e1fa3ac53db302f04fc2fe",
+      "modVersion": "0.1.10",
+      "sizeBytes": 166187,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-31T07:52:08Z"
+    },
+    {
+      "tag": "v0.1.9",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/issenxiao/mindustry-mobile-tweaks/releases/download/v0.1.9/MindustryMobileTweaks-0.1.9.jar",
+      "sha256": "0e061406693756349eaaa311a75be4b0dbfe8cd6b208246a656e6199b214ff93",
+      "modVersion": "0.1.9",
+      "sizeBytes": 165769,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-31T07:17:26Z"
+    },
     {
       "tag": "v0.1.8",
       "kind": "release",
@@ -34,7 +124,7 @@
       "sha256": "7fcc1640b76d30713115559441cf0efc37e018a520710f7cd5f0d3350b7c28bb",
       "modVersion": "0.1.8",
       "sizeBytes": 165712,
-      "downloadCount": 7,
+      "downloadCount": 9,
       "releasedAt": "2026-12-30T01:52:00Z"
     },
     {
