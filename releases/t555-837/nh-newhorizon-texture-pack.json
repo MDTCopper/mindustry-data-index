@@ -1,14 +1,14 @@
 {
   "formatVersion": 3,
   "repo": "t555-837/nh-newhorizon-texture-pack",
-  "generatedAt": "2026-12-27T18:52:00.789Z",
+  "generatedAt": "2026-12-31T01:01:50.034Z",
   "modType": "json",
   "meta": {
-    "name": "NH NewHorizon Texture Pack",
+    "name": "new-horizon-texture-pack",
     "author": "T555",
-    "description": "меняет текстуры мода Newhorizon .",
-    "version": "v1.2",
-    "minGameVersion": "144",
+    "description": "Меняет текстуры мода NewHorizon.",
+    "version": "1.3",
+    "minGameVersion": "159.7",
     "dependencies": [
       "new-horizon"
     ],
@@ -21,6 +21,24 @@
     "hasJava": false
   },
   "versions": [
+    {
+      "tag": "2.2.2",
+      "kind": "release",
+      "modType": "json",
+      "minGameVersion": "159.7",
+      "gameVersionRanges": [
+        {
+          "from": "159.7",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/T555-837/NH-NewHorizon-Texture-Pack/releases/download/2.2.2/T555NH-TP.zip",
+      "sha256": "743065c145f5ec40d3de89301232df2985d3e9daa75350ebf5a2c43762925927",
+      "modVersion": "1.3",
+      "sizeBytes": 2061772,
+      "downloadCount": 1,
+      "releasedAt": "2026-12-30T21:10:37Z"
+    },
     {
       "tag": "2.2.1",
       "kind": "release",
@@ -36,7 +54,7 @@
       "sha256": "32b50eff518ad01f55bfae62bd53d624b59d12f10c238ad5f11f4a9893ad502e",
       "modVersion": "v1.2",
       "sizeBytes": 2091599,
-      "downloadCount": 233,
+      "downloadCount": 234,
       "releasedAt": "2026-09-13T10:01:57Z"
     }
   ]
