@@ -1,0 +1,40 @@
+{
+  "formatVersion": 3,
+  "repo": "Molianzheshazuce/dsh-planet",
+  "generatedAt": "2027-01-01T06:58:14.539Z",
+  "modType": "java",
+  "meta": {
+    "name": "dsh-planet",
+    "author": "DeepSeek / 调试员：陌璃荌",
+    "description": "ZIP 模式模组：在赛普罗与埃里克尔的原始星系中加入可自由编辑的星球；支持每颗星球独立的科技树、区块地图、星球导出/导入、按区块的生存/沙盒/进攻规则与难度，以及自定义山峰/大气层/星环与地表绘制。\n\n新增内容工坊：自定义建筑（炮塔/钻机/传送带/管道/电力/防御/工厂/兵种建筑/其他）、自定义兵种与其他自定义类型（状态/天气/物资/液体/游戏机制），可编辑原版与 MOD 的全部属性、弹药/子弹；炮塔支持全新的层级贴图、弹药发射点与关键帧运动编辑。\n\n把 zip 放入 mods 目录即可安装；在地图列表底部点击「星球自定义 / 自定义建筑 / 自定义兵种 / 其他自定义」打开。",
+    "version": "1.47.82",
+    "minGameVersion": "160",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": true,
+    "main": "dsh.planetforge.PlanetForgeMod",
+    "java": true,
+    "copper": false,
+    "hasScripts": true,
+    "hasJava": true
+  },
+  "versions": [
+    {
+      "tag": "v1.47.82",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Molianzheshazuce/dsh-planet/archive/refs/tags/v1.47.82.zip",
+      "modVersion": "1.47.82",
+      "sizeBytes": 1307578,
+      "downloadCount": 2,
+      "releasedAt": "2027-01-01T06:00:20Z"
+    }
+  ]
+}
