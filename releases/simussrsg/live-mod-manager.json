@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "simussrsg/live-mod-manager",
-  "generatedAt": "2027-01-01T06:49:21.095Z",
+  "generatedAt": "2027-01-01T16:40:08.278Z",
   "modType": "java",
   "meta": {
     "name": "hotwire",
     "author": "Simuss",
     "description": "Enable, disable, reload & install mods live — zero game restarts! Includes GitHub browser, Dev Mode auto-reload & CrashGuard isolation. (Desktop JVM, Mindustry v160.9+)",
-    "version": "1.0.3",
+    "version": "1.1.0",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,60 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.1.0",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/SimussRSG/live-mod-manager/releases/download/v1.1.0/live-mod-manager-1.1.0.jar",
+      "sha256": "c0fa1893bb2c805abe12520c8d965958a17d1cd4c354499d3ea0f1a9248416d4",
+      "modVersion": "1.1.0",
+      "sizeBytes": 380475,
+      "downloadCount": 10,
+      "releasedAt": "2027-01-01T10:54:20Z"
+    },
+    {
+      "tag": "v1.0.5",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/SimussRSG/live-mod-manager/releases/download/v1.0.5/live-mod-manager-1.0.5.jar",
+      "sha256": "627ee92587fc9cf3cf98b59a5bedca673e45e9f00f5b5980afda7eb3edf757fd",
+      "modVersion": "1.0.5",
+      "sizeBytes": 372485,
+      "downloadCount": 2,
+      "releasedAt": "2027-01-01T10:40:01Z"
+    },
+    {
+      "tag": "v1.0.4",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/SimussRSG/live-mod-manager/releases/download/v1.0.4/live-mod-manager-1.0.4.jar",
+      "sha256": "d56a4303e7ad99cc8988b7effdf3ab8be64d08455c37689328375cf5d8f655de",
+      "modVersion": "1.0.4",
+      "sizeBytes": 366178,
+      "downloadCount": 1,
+      "releasedAt": "2027-01-01T10:26:58Z"
+    },
     {
       "tag": "v1.0.3",
       "kind": "release",

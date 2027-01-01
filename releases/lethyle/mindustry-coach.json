@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "lethyle/mindustry-coach",
-  "generatedAt": "2027-01-01T06:49:21.095Z",
+  "generatedAt": "2027-01-01T16:40:08.278Z",
   "modType": "java",
   "meta": {
     "name": "mindustry-coach",
     "author": "Lethyle",
     "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP.",
-    "version": "1.0.0.beta.1",
+    "version": "1.0.0-beta.2",
     "minGameVersion": "160.9",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v1.0.0-beta.2",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.9",
+      "gameVersionRanges": [
+        {
+          "from": "160.9",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/Lethyle/Mindustry-Coach/releases/download/v1.0.0-beta.2/MindustryCoachDesktop.jar",
+      "sha256": "874d818efaf675c9e08b6508464bdf483f96b6fa57957e0affb2a55194e4c985",
+      "modVersion": "1.0.0-beta.2",
+      "sizeBytes": 803904,
+      "downloadCount": 8,
+      "releasedAt": "2027-01-01T11:06:04Z"
+    },
     {
       "tag": "v1.0.0.beta.1",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "409c03a395068622efa7e826dae589ea2eb746e21b2c86a844dfec99780238ef",
       "modVersion": "1.0.0.beta.1",
       "sizeBytes": 774154,
-      "downloadCount": 7,
+      "downloadCount": 9,
       "releasedAt": "2026-12-31T17:51:17Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "fc458b69e3252888e58060f6337a19b2850ffae2cefbe3fc8eed6e4326322e9d",
       "modVersion": "0.1.6",
       "sizeBytes": 504092,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-12-28T10:13:23Z"
     },
     {
@@ -70,7 +88,7 @@
       "sha256": "0c27bd1a75804ba4842bd348954c786f515fd28ee4d260cc488773b0199c92f5",
       "modVersion": "0.1.5",
       "sizeBytes": 435619,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-12-27T11:36:00Z",
       "prerelease": true
     },
@@ -89,7 +107,7 @@
       "sha256": "60baf7cbfcf23e364b201c77a55361cbfeb1985c2093e6e0d69038e0f8f876c5",
       "modVersion": "0.1.4",
       "sizeBytes": 435185,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-12-27T11:09:03Z",
       "prerelease": true
     },
@@ -108,7 +126,7 @@
       "sha256": "7ca784477e582927440105106c7d129ecd1f64e82bc36706f99f694c8c70965a",
       "modVersion": "0.1.3",
       "sizeBytes": 432912,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "releasedAt": "2026-12-27T08:03:53Z",
       "prerelease": true
     },
@@ -127,7 +145,7 @@
       "sha256": "99a964ba9c84706e980e0e773a8c74270382066d44d5633e76d4e266b3c917a4",
       "modVersion": "0.1.2",
       "sizeBytes": 427056,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "releasedAt": "2026-12-27T07:42:52Z",
       "prerelease": true
     }
