@@ -1,9 +1,42 @@
 {
   "formatVersion": 3,
   "repo": "omtso/mindustry-bettersave",
-  "generatedAt": "2026-12-22T06:41:42.537Z",
-  "modType": "json",
+  "generatedAt": "2027-01-02T19:25:30.354Z",
+  "modType": "js",
+  "meta": {
+    "name": "bettersave",
+    "author": "MTS",
+    "description": "A Mindustry mod, featuring enhanced saving function and simpler cloud save function",
+    "version": "0.8.0",
+    "minGameVersion": "146",
+    "dependencies": {},
+    "hidden": true,
+    "legacyCompatible": false,
+    "main": null,
+    "java": false,
+    "copper": false,
+    "hasScripts": true,
+    "hasJava": false
+  },
   "versions": [
+    {
+      "tag": "v0.8.0",
+      "kind": "release",
+      "modType": "js",
+      "minGameVersion": "146",
+      "gameVersionRanges": [
+        {
+          "from": "146",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/oMTSo/Mindustry-BetterSave/releases/download/v0.8.0/betterSave.v0.8.0.zip",
+      "sha256": "c0102b4471f89fec5ea2b3e4dafb4b9947618dd8df6492fa1e835add5edab2de",
+      "modVersion": "0.8.0",
+      "sizeBytes": 299598,
+      "downloadCount": 2,
+      "releasedAt": "2027-01-02T14:08:55Z"
+    },
     {
       "tag": "master",
       "kind": "source",

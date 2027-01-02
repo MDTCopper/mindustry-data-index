@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
   "repo": "mindustrytool/mindustrytoolmod",
-  "generatedAt": "2027-01-02T13:38:53.939Z",
+  "generatedAt": "2027-01-02T19:25:30.354Z",
   "modType": "java",
   "meta": {
     "name": "mindustry-tool",
@@ -27,6 +27,25 @@
     }
   ],
   "versions": [
+    {
+      "tag": "v4.51.2-v8-beta",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.51.2-v8-beta/MindustryToolMod.jar",
+      "sha256": "a5a005d13faccd24c9ddbefaf77d266b61e5f88a2f57ebe92ac5e5e887d0f9f8",
+      "modVersion": "v4.51.2-v8",
+      "sizeBytes": 6236076,
+      "downloadCount": 11,
+      "releasedAt": "2026-03-31T04:26:53Z",
+      "prerelease": true
+    },
     {
       "tag": "v4.51.2-v8",
       "kind": "release",
@@ -195,24 +214,6 @@
       "releasedAt": "2026-03-29T19:02:00Z"
     },
     {
-      "tag": "v4.50.1-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.50.1-v8/MindustryToolMod.jar",
-      "sha256": "7231840f3bcc4e87d0d7240266b86196d1efbcd74ccc1092cd020ccc65eb67cb",
-      "modVersion": "v4.50.1-v8",
-      "sizeBytes": 6219809,
-      "downloadCount": 435,
-      "releasedAt": "2026-03-29T14:11:49Z"
-    },
-    {
       "tag": "v4.50.1-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -232,7 +233,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.50.0-v8",
+      "tag": "v4.50.1-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -242,12 +243,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.50.0-v8/MindustryToolMod.jar",
-      "sha256": "be4a71ab00ab6f051f9eb8ec1f001b05f8f5d314a4123891f544fb8befa77b54",
-      "modVersion": "v4.50.0-v8",
-      "sizeBytes": 6219410,
-      "downloadCount": 143,
-      "releasedAt": "2026-03-29T13:22:09Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.50.1-v8/MindustryToolMod.jar",
+      "sha256": "7231840f3bcc4e87d0d7240266b86196d1efbcd74ccc1092cd020ccc65eb67cb",
+      "modVersion": "v4.50.1-v8",
+      "sizeBytes": 6219809,
+      "downloadCount": 435,
+      "releasedAt": "2026-03-29T14:11:49Z"
     },
     {
       "tag": "v4.50.0-v8-beta",
@@ -269,7 +270,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.49.0-v8",
+      "tag": "v4.50.0-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -279,12 +280,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.49.0-v8/MindustryToolMod.jar",
-      "sha256": "f8ae831b1fc4e192c95506e83f3ddaae42f2c87a1d07feb50660f54b1d560257",
-      "modVersion": "v4.49.0-v8",
-      "sizeBytes": 6201368,
-      "downloadCount": 530,
-      "releasedAt": "2026-03-29T09:20:57Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.50.0-v8/MindustryToolMod.jar",
+      "sha256": "be4a71ab00ab6f051f9eb8ec1f001b05f8f5d314a4123891f544fb8befa77b54",
+      "modVersion": "v4.50.0-v8",
+      "sizeBytes": 6219410,
+      "downloadCount": 143,
+      "releasedAt": "2026-03-29T13:22:09Z"
     },
     {
       "tag": "v4.49.0-v8-beta",
@@ -304,6 +305,24 @@
       "downloadCount": 14,
       "releasedAt": "2026-03-29T09:18:18Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.49.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.49.0-v8/MindustryToolMod.jar",
+      "sha256": "f8ae831b1fc4e192c95506e83f3ddaae42f2c87a1d07feb50660f54b1d560257",
+      "modVersion": "v4.49.0-v8",
+      "sizeBytes": 6201368,
+      "downloadCount": 530,
+      "releasedAt": "2026-03-29T09:20:57Z"
     },
     {
       "tag": "v4.48.0-v8-beta",
@@ -381,24 +400,6 @@
       "releasedAt": "2026-03-28T15:15:35Z"
     },
     {
-      "tag": "v4.47.3-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.3-v8/MindustryToolMod.jar",
-      "sha256": "228184fdfe274b8948cd765343bd0d83567f52f3a6c0eb82a81b7c19e6a77a33",
-      "modVersion": "v4.47.3-v8",
-      "sizeBytes": 6170875,
-      "downloadCount": 80,
-      "releasedAt": "2026-03-27T17:14:57Z"
-    },
-    {
       "tag": "v4.47.3-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -418,7 +419,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.47.2-v8",
+      "tag": "v4.47.3-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -428,12 +429,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.2-v8/MindustryToolMod.jar",
-      "sha256": "481bb94c87c52178e77f156a10b93b9bf93a35d25318f8d44b4ea3e39fc25f89",
-      "modVersion": "v4.47.2-v8",
-      "sizeBytes": 6169619,
-      "downloadCount": 126,
-      "releasedAt": "2026-03-21T20:37:21Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.3-v8/MindustryToolMod.jar",
+      "sha256": "228184fdfe274b8948cd765343bd0d83567f52f3a6c0eb82a81b7c19e6a77a33",
+      "modVersion": "v4.47.3-v8",
+      "sizeBytes": 6170875,
+      "downloadCount": 80,
+      "releasedAt": "2026-03-27T17:14:57Z"
     },
     {
       "tag": "v4.47.2-v8-beta",
@@ -455,7 +456,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.47.1-v8",
+      "tag": "v4.47.2-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -465,12 +466,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.1-v8/MindustryToolMod.jar",
-      "sha256": "a4b801bd436eff34788ce7495b342cc2e5045e69f901f6cc8b4a30b099180257",
-      "modVersion": "v4.47.1-v8",
-      "sizeBytes": 6164665,
-      "downloadCount": 237,
-      "releasedAt": "2026-03-20T12:39:13Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.2-v8/MindustryToolMod.jar",
+      "sha256": "481bb94c87c52178e77f156a10b93b9bf93a35d25318f8d44b4ea3e39fc25f89",
+      "modVersion": "v4.47.2-v8",
+      "sizeBytes": 6169619,
+      "downloadCount": 126,
+      "releasedAt": "2026-03-21T20:37:21Z"
     },
     {
       "tag": "v4.47.1-v8-beta",
@@ -492,7 +493,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.47.0-v8",
+      "tag": "v4.47.1-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -502,12 +503,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.0-v8/MindustryToolMod.jar",
-      "sha256": "dbe0efc7ee52c264e1273aa085d97e9b98de2a8c332721a455d512603b8fbd56",
-      "modVersion": "v4.47.0-v8",
-      "sizeBytes": 6158124,
-      "downloadCount": 16,
-      "releasedAt": "2026-03-20T11:20:36Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.1-v8/MindustryToolMod.jar",
+      "sha256": "a4b801bd436eff34788ce7495b342cc2e5045e69f901f6cc8b4a30b099180257",
+      "modVersion": "v4.47.1-v8",
+      "sizeBytes": 6164665,
+      "downloadCount": 237,
+      "releasedAt": "2026-03-20T12:39:13Z"
     },
     {
       "tag": "v4.47.0-v8-beta",
@@ -529,7 +530,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.46.3-v8",
+      "tag": "v4.47.0-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -539,12 +540,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.46.3-v8/MindustryToolMod.jar",
-      "sha256": "1b682ac5fa0154985279abdfae26e1613272601ab2ed452be36991b936864127",
-      "modVersion": "v4.46.3-v8",
-      "sizeBytes": 6148833,
-      "downloadCount": 1081,
-      "releasedAt": "2026-03-12T08:29:00Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.47.0-v8/MindustryToolMod.jar",
+      "sha256": "dbe0efc7ee52c264e1273aa085d97e9b98de2a8c332721a455d512603b8fbd56",
+      "modVersion": "v4.47.0-v8",
+      "sizeBytes": 6158124,
+      "downloadCount": 16,
+      "releasedAt": "2026-03-20T11:20:36Z"
     },
     {
       "tag": "v4.46.3-v8-beta",
@@ -566,7 +567,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.46.2-v8",
+      "tag": "v4.46.3-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -576,12 +577,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.46.2-v8/MindustryToolMod.jar",
-      "sha256": "233defcf11518f760139686f2c18af2c739e04e0185e3d1886ae8dfe0dc11c29",
-      "modVersion": "v4.46.2-v8",
-      "sizeBytes": 6147541,
-      "downloadCount": 1080,
-      "releasedAt": "2026-03-09T18:49:05Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.46.3-v8/MindustryToolMod.jar",
+      "sha256": "1b682ac5fa0154985279abdfae26e1613272601ab2ed452be36991b936864127",
+      "modVersion": "v4.46.3-v8",
+      "sizeBytes": 6148833,
+      "downloadCount": 1081,
+      "releasedAt": "2026-03-12T08:29:00Z"
     },
     {
       "tag": "v4.46.2-v8-beta",
@@ -601,6 +602,24 @@
       "downloadCount": 10,
       "releasedAt": "2026-03-09T18:08:40Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.46.2-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.46.2-v8/MindustryToolMod.jar",
+      "sha256": "233defcf11518f760139686f2c18af2c739e04e0185e3d1886ae8dfe0dc11c29",
+      "modVersion": "v4.46.2-v8",
+      "sizeBytes": 6147541,
+      "downloadCount": 1080,
+      "releasedAt": "2026-03-09T18:49:05Z"
     },
     {
       "tag": "v4.46.1-v8-beta",
@@ -640,24 +659,6 @@
       "releasedAt": "2026-03-09T11:25:03Z"
     },
     {
-      "tag": "v4.46.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.46.0-v8/MindustryToolMod.jar",
-      "sha256": "bc5ff8d3229a5598d05c4095087607608c5640f413da2aabd2002583c839f9cf",
-      "modVersion": "v4.46.0-v8",
-      "sizeBytes": 6145318,
-      "downloadCount": 1454,
-      "releasedAt": "2026-03-05T13:31:35Z"
-    },
-    {
       "tag": "v4.46.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -675,6 +676,24 @@
       "downloadCount": 11,
       "releasedAt": "2026-03-05T13:29:37Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.46.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.46.0-v8/MindustryToolMod.jar",
+      "sha256": "bc5ff8d3229a5598d05c4095087607608c5640f413da2aabd2002583c839f9cf",
+      "modVersion": "v4.46.0-v8",
+      "sizeBytes": 6145318,
+      "downloadCount": 1454,
+      "releasedAt": "2026-03-05T13:31:35Z"
     },
     {
       "tag": "v4.45.1-v8-beta",
@@ -751,24 +770,6 @@
       "releasedAt": "2026-03-03T07:57:43Z"
     },
     {
-      "tag": "v4.44.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.44.0-v8/MindustryToolMod.jar",
-      "sha256": "b1da3386f46e47e8eae179e16cc44a8b004bd91aa54b0bddbc977f118efc8449",
-      "modVersion": "v4.44.0-v8",
-      "sizeBytes": 5910955,
-      "downloadCount": 778,
-      "releasedAt": "2026-03-02T11:23:36Z"
-    },
-    {
       "tag": "v4.44.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -786,6 +787,24 @@
       "downloadCount": 11,
       "releasedAt": "2026-03-02T11:20:47Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.44.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.44.0-v8/MindustryToolMod.jar",
+      "sha256": "b1da3386f46e47e8eae179e16cc44a8b004bd91aa54b0bddbc977f118efc8449",
+      "modVersion": "v4.44.0-v8",
+      "sizeBytes": 5910955,
+      "downloadCount": 778,
+      "releasedAt": "2026-03-02T11:23:36Z"
     },
     {
       "tag": "v4.43.8-v8-beta",
@@ -825,24 +844,6 @@
       "releasedAt": "2026-02-12T01:37:46Z"
     },
     {
-      "tag": "v4.43.7-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.43.7-v8/MindustryToolMod.jar",
-      "sha256": "d97a2046b83288f01a5d92ea3ee8221029fba1f17f6ace0d14c325202fb74d60",
-      "modVersion": "v4.43.7-v8",
-      "sizeBytes": 5863952,
-      "downloadCount": 383,
-      "releasedAt": "2026-02-11T17:18:08Z"
-    },
-    {
       "tag": "v4.43.7-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -860,6 +861,24 @@
       "downloadCount": 18,
       "releasedAt": "2026-02-11T17:08:30Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.43.7-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.43.7-v8/MindustryToolMod.jar",
+      "sha256": "d97a2046b83288f01a5d92ea3ee8221029fba1f17f6ace0d14c325202fb74d60",
+      "modVersion": "v4.43.7-v8",
+      "sizeBytes": 5863952,
+      "downloadCount": 383,
+      "releasedAt": "2026-02-11T17:18:08Z"
     },
     {
       "tag": "v4.43.6-v8-beta",
@@ -1126,24 +1145,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.42.3-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.42.3-v8/MindustryToolMod.jar",
-      "sha256": "74c66eb5c1a7d64129c78b84124ba158834b52f88d6e0b087d1b7e7c58d92bcf",
-      "modVersion": "v4.42.3-v8",
-      "sizeBytes": 5837464,
-      "downloadCount": 2274,
-      "releasedAt": "2026-02-04T09:58:46Z"
-    },
-    {
       "tag": "v4.42.3-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -1161,6 +1162,24 @@
       "downloadCount": 7,
       "releasedAt": "2026-02-04T09:58:13Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.42.3-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.42.3-v8/MindustryToolMod.jar",
+      "sha256": "74c66eb5c1a7d64129c78b84124ba158834b52f88d6e0b087d1b7e7c58d92bcf",
+      "modVersion": "v4.42.3-v8",
+      "sizeBytes": 5837464,
+      "downloadCount": 2274,
+      "releasedAt": "2026-02-04T09:58:46Z"
     },
     {
       "tag": "v4.42.2-v8-beta",
@@ -1238,24 +1257,6 @@
       "releasedAt": "2026-02-01T15:22:36Z"
     },
     {
-      "tag": "v4.41.6-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.6-v8/MindustryToolMod.jar",
-      "sha256": "4febca430ac3a6e7c024ba25cc65133af1bdc8d683f022d561829d129282c4cf",
-      "modVersion": "v4.41.6-v8",
-      "sizeBytes": 5816260,
-      "downloadCount": 648,
-      "releasedAt": "2026-02-01T02:56:17Z"
-    },
-    {
       "tag": "v4.41.6-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -1275,7 +1276,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.41.5-v8",
+      "tag": "v4.41.6-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -1285,12 +1286,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.5-v8/MindustryToolMod.jar",
-      "sha256": "59ad6fbf8ed336813308696e6938494dc317f2d61fa95179adbd7dfad7e3b11c",
-      "modVersion": "v4.41.5-v8",
-      "sizeBytes": 5816412,
-      "downloadCount": 441,
-      "releasedAt": "2026-01-31T16:22:47Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.6-v8/MindustryToolMod.jar",
+      "sha256": "4febca430ac3a6e7c024ba25cc65133af1bdc8d683f022d561829d129282c4cf",
+      "modVersion": "v4.41.6-v8",
+      "sizeBytes": 5816260,
+      "downloadCount": 648,
+      "releasedAt": "2026-02-01T02:56:17Z"
     },
     {
       "tag": "v4.41.5-v8-beta",
@@ -1312,7 +1313,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.41.4-v8",
+      "tag": "v4.41.5-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -1322,12 +1323,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.4-v8/MindustryToolMod.jar",
-      "sha256": "34a239459a8a8586937d70a3a88c0c25158a53c54d151e16d8446d2d4f73d143",
-      "modVersion": "v4.41.4-v8",
-      "sizeBytes": 5816018,
-      "downloadCount": 179,
-      "releasedAt": "2026-01-31T14:18:18Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.5-v8/MindustryToolMod.jar",
+      "sha256": "59ad6fbf8ed336813308696e6938494dc317f2d61fa95179adbd7dfad7e3b11c",
+      "modVersion": "v4.41.5-v8",
+      "sizeBytes": 5816412,
+      "downloadCount": 441,
+      "releasedAt": "2026-01-31T16:22:47Z"
     },
     {
       "tag": "v4.41.4-v8-beta",
@@ -1349,7 +1350,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.41.3-v8",
+      "tag": "v4.41.4-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -1359,12 +1360,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.3-v8/MindustryToolMod.jar",
-      "sha256": "58a89f1c86ae0fa708d588b80fbef4a89fe170c73cb6d0c4eef73d192b8f9f8f",
-      "modVersion": "v4.41.3-v8",
-      "sizeBytes": 5815796,
-      "downloadCount": 116,
-      "releasedAt": "2026-01-31T12:54:49Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.4-v8/MindustryToolMod.jar",
+      "sha256": "34a239459a8a8586937d70a3a88c0c25158a53c54d151e16d8446d2d4f73d143",
+      "modVersion": "v4.41.4-v8",
+      "sizeBytes": 5816018,
+      "downloadCount": 179,
+      "releasedAt": "2026-01-31T14:18:18Z"
     },
     {
       "tag": "v4.41.3-v8-beta",
@@ -1384,6 +1385,24 @@
       "downloadCount": 7,
       "releasedAt": "2026-01-31T12:54:01Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.41.3-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.41.3-v8/MindustryToolMod.jar",
+      "sha256": "58a89f1c86ae0fa708d588b80fbef4a89fe170c73cb6d0c4eef73d192b8f9f8f",
+      "modVersion": "v4.41.3-v8",
+      "sizeBytes": 5815796,
+      "downloadCount": 116,
+      "releasedAt": "2026-01-31T12:54:49Z"
     },
     {
       "tag": "v4.41.2-v8-beta",
@@ -1572,24 +1591,6 @@
       "releasedAt": "2026-01-30T12:29:20Z"
     },
     {
-      "tag": "v4.39.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.39.0-v8/MindustryToolMod.jar",
-      "sha256": "2bcb62a6b909fbdbb69af6822222ba1a4fea60a11b597d04c7b51f6910151e64",
-      "modVersion": "v4.39.0-v8",
-      "sizeBytes": 5796516,
-      "downloadCount": 687,
-      "releasedAt": "2026-01-29T18:26:39Z"
-    },
-    {
       "tag": "v4.39.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -1607,6 +1608,24 @@
       "downloadCount": 4,
       "releasedAt": "2026-01-29T18:07:44Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.39.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.39.0-v8/MindustryToolMod.jar",
+      "sha256": "2bcb62a6b909fbdbb69af6822222ba1a4fea60a11b597d04c7b51f6910151e64",
+      "modVersion": "v4.39.0-v8",
+      "sizeBytes": 5796516,
+      "downloadCount": 687,
+      "releasedAt": "2026-01-29T18:26:39Z"
     },
     {
       "tag": "v4.38.4-v8-beta",
@@ -1961,24 +1980,6 @@
       "releasedAt": "2026-01-27T18:27:37Z"
     },
     {
-      "tag": "v4.34.4-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.34.4-v8/MindustryToolMod.jar",
-      "sha256": "33f2aeb32da3942493f1eed04de68d9bd213cf97bb899d5195d512a6510c98b8",
-      "modVersion": "v4.34.4-v8",
-      "sizeBytes": 5768426,
-      "downloadCount": 76,
-      "releasedAt": "2026-01-27T17:16:21Z"
-    },
-    {
       "tag": "v4.34.4-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -1996,6 +1997,24 @@
       "downloadCount": 6,
       "releasedAt": "2026-01-27T17:13:12Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.34.4-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.34.4-v8/MindustryToolMod.jar",
+      "sha256": "33f2aeb32da3942493f1eed04de68d9bd213cf97bb899d5195d512a6510c98b8",
+      "modVersion": "v4.34.4-v8",
+      "sizeBytes": 5768426,
+      "downloadCount": 76,
+      "releasedAt": "2026-01-27T17:16:21Z"
     },
     {
       "tag": "v4.34.3-v8-beta",
@@ -2073,24 +2092,6 @@
       "releasedAt": "2026-01-27T15:30:17Z"
     },
     {
-      "tag": "v4.34.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.34.0-v8/MindustryToolMod.jar",
-      "sha256": "18ac22ed2fc425f461c53cf3e0a75bcf4b3be5d697d3eeb942e0bbd3d87c4744",
-      "modVersion": "v4.34.0-v8",
-      "sizeBytes": 5764965,
-      "downloadCount": 95,
-      "releasedAt": "2026-01-27T14:12:48Z"
-    },
-    {
       "tag": "v4.34.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2108,6 +2109,24 @@
       "downloadCount": 7,
       "releasedAt": "2026-01-27T14:02:13Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.34.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.34.0-v8/MindustryToolMod.jar",
+      "sha256": "18ac22ed2fc425f461c53cf3e0a75bcf4b3be5d697d3eeb942e0bbd3d87c4744",
+      "modVersion": "v4.34.0-v8",
+      "sizeBytes": 5764965,
+      "downloadCount": 95,
+      "releasedAt": "2026-01-27T14:12:48Z"
     },
     {
       "tag": "v4.33.0-v8-beta",
@@ -2279,24 +2298,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.30.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.30.0-v8/MindustryToolMod.jar",
-      "sha256": "4cf1aecd2e230fecb6ff0a75d4331eb6650f815b793d40f24a451a3783581090",
-      "modVersion": "v4.30.0-v8",
-      "sizeBytes": 5707447,
-      "downloadCount": 101,
-      "releasedAt": "2026-01-26T10:26:46Z"
-    },
-    {
       "tag": "v4.30.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2314,6 +2315,24 @@
       "downloadCount": 6,
       "releasedAt": "2026-01-26T10:24:50Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.30.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.30.0-v8/MindustryToolMod.jar",
+      "sha256": "4cf1aecd2e230fecb6ff0a75d4331eb6650f815b793d40f24a451a3783581090",
+      "modVersion": "v4.30.0-v8",
+      "sizeBytes": 5707447,
+      "downloadCount": 101,
+      "releasedAt": "2026-01-26T10:26:46Z"
     },
     {
       "tag": "v4.29.0-v8-beta",
@@ -2335,24 +2354,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.28.1-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.28.1-v8/MindustryToolMod.jar",
-      "sha256": "b86848300e11a54f29d4628922a10659b535ed9e19869ab25c4a0a6b94d8a0ee",
-      "modVersion": "v4.28.1-v8",
-      "sizeBytes": 5697748,
-      "downloadCount": 307,
-      "releasedAt": "2026-01-26T02:12:20Z"
-    },
-    {
       "tag": "v4.28.1-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2370,6 +2371,24 @@
       "downloadCount": 4,
       "releasedAt": "2026-01-26T02:11:45Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.28.1-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.28.1-v8/MindustryToolMod.jar",
+      "sha256": "b86848300e11a54f29d4628922a10659b535ed9e19869ab25c4a0a6b94d8a0ee",
+      "modVersion": "v4.28.1-v8",
+      "sizeBytes": 5697748,
+      "downloadCount": 307,
+      "releasedAt": "2026-01-26T02:12:20Z"
     },
     {
       "tag": "v4.28.0-v8-beta",
@@ -2409,24 +2428,6 @@
       "releasedAt": "2026-01-26T01:24:42Z"
     },
     {
-      "tag": "v4.27.4-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.27.4-v8/MindustryToolMod.jar",
-      "sha256": "132dcf994f80046cbc2ade4efba896ccb822b06f1375ece99ee5a0746d577b6f",
-      "modVersion": "v4.27.4-v8",
-      "sizeBytes": 5696755,
-      "downloadCount": 224,
-      "releasedAt": "2026-01-25T17:25:19Z"
-    },
-    {
       "tag": "v4.27.4-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2444,6 +2445,24 @@
       "downloadCount": 5,
       "releasedAt": "2026-01-25T17:23:34Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.27.4-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.27.4-v8/MindustryToolMod.jar",
+      "sha256": "132dcf994f80046cbc2ade4efba896ccb822b06f1375ece99ee5a0746d577b6f",
+      "modVersion": "v4.27.4-v8",
+      "sizeBytes": 5696755,
+      "downloadCount": 224,
+      "releasedAt": "2026-01-25T17:25:19Z"
     },
     {
       "tag": "v4.27.3-v8-beta",
@@ -2483,24 +2502,6 @@
       "releasedAt": "2026-01-25T15:15:13Z"
     },
     {
-      "tag": "v4.27.2-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.27.2-v8/MindustryToolMod.jar",
-      "sha256": "70cc839ed70dd9f7728a236283aa6e8fae2ba794e29f2255c013406492eb9a19",
-      "modVersion": "v4.27.2-v8",
-      "sizeBytes": 5696823,
-      "downloadCount": 34,
-      "releasedAt": "2026-01-25T14:55:21Z"
-    },
-    {
       "tag": "v4.27.2-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2518,6 +2519,24 @@
       "downloadCount": 5,
       "releasedAt": "2026-01-25T14:49:24Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.27.2-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.27.2-v8/MindustryToolMod.jar",
+      "sha256": "70cc839ed70dd9f7728a236283aa6e8fae2ba794e29f2255c013406492eb9a19",
+      "modVersion": "v4.27.2-v8",
+      "sizeBytes": 5696823,
+      "downloadCount": 34,
+      "releasedAt": "2026-01-25T14:55:21Z"
     },
     {
       "tag": "v4.27.1-v8-beta",
@@ -2539,24 +2558,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.27.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.27.0-v8/MindustryToolMod.jar",
-      "sha256": "cac42ad6d819ca29ffdb72e5845f3449bd2fdce91c79a14542f0c72b79a3ad86",
-      "modVersion": "v4.27.0-v8",
-      "sizeBytes": 5696546,
-      "downloadCount": 184,
-      "releasedAt": "2026-01-25T12:23:28Z"
-    },
-    {
       "tag": "v4.27.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2576,7 +2577,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.26.0-v8",
+      "tag": "v4.27.0-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -2586,12 +2587,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.26.0-v8/MindustryToolMod.jar",
-      "sha256": "f4ef16d3ceeae2ae4a99d9d3e994c5623bf55e7e672d2bb47102beec7675a0bb",
-      "modVersion": "v4.26.0-v8",
-      "sizeBytes": 5691277,
-      "downloadCount": 55,
-      "releasedAt": "2026-01-25T11:41:04Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.27.0-v8/MindustryToolMod.jar",
+      "sha256": "cac42ad6d819ca29ffdb72e5845f3449bd2fdce91c79a14542f0c72b79a3ad86",
+      "modVersion": "v4.27.0-v8",
+      "sizeBytes": 5696546,
+      "downloadCount": 184,
+      "releasedAt": "2026-01-25T12:23:28Z"
     },
     {
       "tag": "v4.26.0-v8-beta",
@@ -2611,6 +2612,24 @@
       "downloadCount": 4,
       "releasedAt": "2026-01-25T11:35:04Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.26.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.26.0-v8/MindustryToolMod.jar",
+      "sha256": "f4ef16d3ceeae2ae4a99d9d3e994c5623bf55e7e672d2bb47102beec7675a0bb",
+      "modVersion": "v4.26.0-v8",
+      "sizeBytes": 5691277,
+      "downloadCount": 55,
+      "releasedAt": "2026-01-25T11:41:04Z"
     },
     {
       "tag": "v4.25.3-v8-beta",
@@ -2706,24 +2725,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.25.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.25.0-v8/MindustryToolMod.jar",
-      "sha256": "a516f8e0e6a7deb9e8d4f770afbdb3a9845fd6ba193d41a5f7a5c85f06eea1a3",
-      "modVersion": "v4.25.0-v8",
-      "sizeBytes": 5692872,
-      "downloadCount": 43,
-      "releasedAt": "2026-01-24T21:32:17Z"
-    },
-    {
       "tag": "v4.25.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2741,6 +2742,24 @@
       "downloadCount": 5,
       "releasedAt": "2026-01-24T21:30:44Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.25.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.25.0-v8/MindustryToolMod.jar",
+      "sha256": "a516f8e0e6a7deb9e8d4f770afbdb3a9845fd6ba193d41a5f7a5c85f06eea1a3",
+      "modVersion": "v4.25.0-v8",
+      "sizeBytes": 5692872,
+      "downloadCount": 43,
+      "releasedAt": "2026-01-24T21:32:17Z"
     },
     {
       "tag": "v4.24.8-v8-beta",
@@ -2836,24 +2855,6 @@
       "releasedAt": "2026-01-24T21:05:33Z"
     },
     {
-      "tag": "v4.24.5-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.24.5-v8/MindustryToolMod.jar",
-      "sha256": "268079019d285a90e106a5f46005e6d069ef892f1f898bc1cbabba2381377807",
-      "modVersion": "v4.24.5-v8",
-      "sizeBytes": 5686615,
-      "downloadCount": 20,
-      "releasedAt": "2026-01-24T20:47:55Z"
-    },
-    {
       "tag": "v4.24.5-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -2871,6 +2872,24 @@
       "downloadCount": 4,
       "releasedAt": "2026-01-24T20:47:48Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.24.5-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.24.5-v8/MindustryToolMod.jar",
+      "sha256": "268079019d285a90e106a5f46005e6d069ef892f1f898bc1cbabba2381377807",
+      "modVersion": "v4.24.5-v8",
+      "sizeBytes": 5686615,
+      "downloadCount": 20,
+      "releasedAt": "2026-01-24T20:47:55Z"
     },
     {
       "tag": "v4.24.3-v8-beta",
@@ -3059,24 +3078,6 @@
       "releasedAt": "2026-01-24T11:31:41Z"
     },
     {
-      "tag": "v4.23.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.23.0-v8/MindustryToolMod.jar",
-      "sha256": "5de765a50957b71a13b8fc85c6c2b6ad90cd7bf041345b86bfc9923a16f88451",
-      "modVersion": "v4.23.0-v8",
-      "sizeBytes": 5673744,
-      "downloadCount": 37,
-      "releasedAt": "2026-01-24T08:38:07Z"
-    },
-    {
       "tag": "v4.23.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -3096,7 +3097,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.22.0-v8",
+      "tag": "v4.23.0-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -3106,12 +3107,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.22.0-v8/MindustryToolMod.jar",
-      "sha256": "5c173ee4abafbc1c82dbdb729ce8fb241e143dd9ff4fb835db48661b3ce123e0",
-      "modVersion": "v4.22.0-v8",
-      "sizeBytes": 5670952,
-      "downloadCount": 32,
-      "releasedAt": "2026-01-24T08:08:00Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.23.0-v8/MindustryToolMod.jar",
+      "sha256": "5de765a50957b71a13b8fc85c6c2b6ad90cd7bf041345b86bfc9923a16f88451",
+      "modVersion": "v4.23.0-v8",
+      "sizeBytes": 5673744,
+      "downloadCount": 37,
+      "releasedAt": "2026-01-24T08:38:07Z"
     },
     {
       "tag": "v4.22.0-v8-beta",
@@ -3131,6 +3132,24 @@
       "downloadCount": 4,
       "releasedAt": "2026-01-24T08:01:48Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.22.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.22.0-v8/MindustryToolMod.jar",
+      "sha256": "5c173ee4abafbc1c82dbdb729ce8fb241e143dd9ff4fb835db48661b3ce123e0",
+      "modVersion": "v4.22.0-v8",
+      "sizeBytes": 5670952,
+      "downloadCount": 32,
+      "releasedAt": "2026-01-24T08:08:00Z"
     },
     {
       "tag": "v4.21.1-v8-beta",
@@ -3226,24 +3245,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.20.3-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.20.3-v8/MindustryToolMod.jar",
-      "sha256": "0cb1b27018a97cf78af6ee188134159b1bbcb8f2899b6a15729680e65f0d507f",
-      "modVersion": "v4.20.3-v8",
-      "sizeBytes": 5623475,
-      "downloadCount": 454,
-      "releasedAt": "2026-01-22T22:24:36Z"
-    },
-    {
       "tag": "v4.20.3-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -3263,7 +3264,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.20.2-v8",
+      "tag": "v4.20.3-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -3273,12 +3274,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.20.2-v8/MindustryToolMod.jar",
-      "sha256": "f92b53e73b01b452380c4a4cda8c55b999adc48315cd13b938dde01574c4d6db",
-      "modVersion": "v4.20.2-v8",
-      "sizeBytes": 5622585,
-      "downloadCount": 7,
-      "releasedAt": "2026-01-22T22:16:41Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.20.3-v8/MindustryToolMod.jar",
+      "sha256": "0cb1b27018a97cf78af6ee188134159b1bbcb8f2899b6a15729680e65f0d507f",
+      "modVersion": "v4.20.3-v8",
+      "sizeBytes": 5623475,
+      "downloadCount": 454,
+      "releasedAt": "2026-01-22T22:24:36Z"
     },
     {
       "tag": "v4.20.2-v8-beta",
@@ -3300,7 +3301,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.20.1-v8",
+      "tag": "v4.20.2-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -3310,12 +3311,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.20.1-v8/MindustryToolMod.jar",
-      "sha256": "7fd237cfdafcd5b87ca352e9a50c63588f186186ab3062203877cc3563fc926b",
-      "modVersion": "v4.20.1-v8",
-      "sizeBytes": 5621989,
-      "downloadCount": 11,
-      "releasedAt": "2026-01-22T22:03:23Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.20.2-v8/MindustryToolMod.jar",
+      "sha256": "f92b53e73b01b452380c4a4cda8c55b999adc48315cd13b938dde01574c4d6db",
+      "modVersion": "v4.20.2-v8",
+      "sizeBytes": 5622585,
+      "downloadCount": 7,
+      "releasedAt": "2026-01-22T22:16:41Z"
     },
     {
       "tag": "v4.20.1-v8-beta",
@@ -3337,6 +3338,24 @@
       "prerelease": true
     },
     {
+      "tag": "v4.20.1-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.20.1-v8/MindustryToolMod.jar",
+      "sha256": "7fd237cfdafcd5b87ca352e9a50c63588f186186ab3062203877cc3563fc926b",
+      "modVersion": "v4.20.1-v8",
+      "sizeBytes": 5621989,
+      "downloadCount": 11,
+      "releasedAt": "2026-01-22T22:03:23Z"
+    },
+    {
       "tag": "v4.20.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -3354,24 +3373,6 @@
       "downloadCount": 5,
       "releasedAt": "2026-01-22T20:55:24Z",
       "prerelease": true
-    },
-    {
-      "tag": "v4.19.2-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.19.2-v8/MindustryToolMod.jar",
-      "sha256": "73e1bca03fe678417196cfc72a24decff4cb4411c5601258b0c44688c3fd4e69",
-      "modVersion": "v4.19.2-v8",
-      "sizeBytes": 5622035,
-      "downloadCount": 45,
-      "releasedAt": "2026-01-22T20:21:38Z"
     },
     {
       "tag": "v4.19.2-v8-beta",
@@ -3393,7 +3394,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.19.1-v8",
+      "tag": "v4.19.2-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -3403,12 +3404,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.19.1-v8/MindustryToolMod.jar",
-      "sha256": "c297eba335a5820fdff0277c23ed22e1f76723457d53a5292601d9307e2dcdf0",
-      "modVersion": "v4.19.1-v8",
-      "sizeBytes": 5621249,
-      "downloadCount": 26,
-      "releasedAt": "2026-01-22T18:49:31Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.19.2-v8/MindustryToolMod.jar",
+      "sha256": "73e1bca03fe678417196cfc72a24decff4cb4411c5601258b0c44688c3fd4e69",
+      "modVersion": "v4.19.2-v8",
+      "sizeBytes": 5622035,
+      "downloadCount": 45,
+      "releasedAt": "2026-01-22T20:21:38Z"
     },
     {
       "tag": "v4.19.1-v8-beta",
@@ -3430,7 +3431,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.19.0-v8",
+      "tag": "v4.19.1-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -3440,12 +3441,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.19.0-v8/MindustryToolMod.jar",
-      "sha256": "85129f1f90191f5b352d115061d43b9eb76caaa0dd2bcc968a3af425c1789614",
-      "modVersion": "v4.19.0-v8",
-      "sizeBytes": 5621649,
-      "downloadCount": 37,
-      "releasedAt": "2026-01-22T17:58:17Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.19.1-v8/MindustryToolMod.jar",
+      "sha256": "c297eba335a5820fdff0277c23ed22e1f76723457d53a5292601d9307e2dcdf0",
+      "modVersion": "v4.19.1-v8",
+      "sizeBytes": 5621249,
+      "downloadCount": 26,
+      "releasedAt": "2026-01-22T18:49:31Z"
     },
     {
       "tag": "v4.19.0-v8-beta",
@@ -3467,7 +3468,7 @@
       "prerelease": true
     },
     {
-      "tag": "v4.18.1-v8",
+      "tag": "v4.19.0-v8",
       "kind": "release",
       "modType": "java",
       "minGameVersion": "154",
@@ -3477,12 +3478,12 @@
           "to": "160.9"
         }
       ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.18.1-v8/MindustryToolMod.jar",
-      "sha256": "2b3e4bdd1cbb4f901766f95d0e39686ce1e052242bb51b5a4d380fbb48447c7e",
-      "modVersion": "v4.18.1-v8",
-      "sizeBytes": 5614121,
-      "downloadCount": 65,
-      "releasedAt": "2026-01-22T15:39:30Z"
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.19.0-v8/MindustryToolMod.jar",
+      "sha256": "85129f1f90191f5b352d115061d43b9eb76caaa0dd2bcc968a3af425c1789614",
+      "modVersion": "v4.19.0-v8",
+      "sizeBytes": 5621649,
+      "downloadCount": 37,
+      "releasedAt": "2026-01-22T17:58:17Z"
     },
     {
       "tag": "v4.18.1-v8-beta",
@@ -3502,6 +3503,24 @@
       "downloadCount": 7,
       "releasedAt": "2026-01-22T15:23:54Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.18.1-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.18.1-v8/MindustryToolMod.jar",
+      "sha256": "2b3e4bdd1cbb4f901766f95d0e39686ce1e052242bb51b5a4d380fbb48447c7e",
+      "modVersion": "v4.18.1-v8",
+      "sizeBytes": 5614121,
+      "downloadCount": 65,
+      "releasedAt": "2026-01-22T15:39:30Z"
     },
     {
       "tag": "v4.18.0-v8-beta",
@@ -3616,24 +3635,6 @@
       "prerelease": true
     },
     {
-      "tag": "v4.17.0-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.17.0-v8/MindustryToolMod.jar",
-      "sha256": "76deb116f1a965e6a35c75745dcef125dce7013f582b8452aaa7f1ca23fe6960",
-      "modVersion": "v4.17.0-v8",
-      "sizeBytes": 5610676,
-      "downloadCount": 57,
-      "releasedAt": "2026-01-22T10:37:53Z"
-    },
-    {
       "tag": "v4.17.0-v8-beta",
       "kind": "release",
       "modType": "java",
@@ -3651,6 +3652,24 @@
       "downloadCount": 4,
       "releasedAt": "2026-01-22T09:52:14Z",
       "prerelease": true
+    },
+    {
+      "tag": "v4.17.0-v8",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "154",
+      "gameVersionRanges": [
+        {
+          "from": "154",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.17.0-v8/MindustryToolMod.jar",
+      "sha256": "76deb116f1a965e6a35c75745dcef125dce7013f582b8452aaa7f1ca23fe6960",
+      "modVersion": "v4.17.0-v8",
+      "sizeBytes": 5610676,
+      "downloadCount": 57,
+      "releasedAt": "2026-01-22T10:37:53Z"
     },
     {
       "tag": "v4.16.1-v8-beta",
@@ -3707,24 +3726,6 @@
       "downloadCount": 3,
       "releasedAt": "2026-01-22T07:16:18Z",
       "prerelease": true
-    },
-    {
-      "tag": "v4.15.1-v8",
-      "kind": "release",
-      "modType": "java",
-      "minGameVersion": "154",
-      "gameVersionRanges": [
-        {
-          "from": "154",
-          "to": "160.9"
-        }
-      ],
-      "downloadUrl": "https://github.com/MindustryTool/MindustryToolMod/releases/download/v4.15.1-v8/MindustryToolMod.jar",
-      "sha256": "f9c9ad38d74d7fd7fb927bff461eb9d77da38e454562c485322915ebdd1b0dd1",
-      "modVersion": "v4.15.1-v8",
-      "sizeBytes": 5595453,
-      "downloadCount": 441,
-      "releasedAt": "2026-01-21T15:46:15Z"
     },
     {
       "tag": "v4.15.1-v8-beta",
