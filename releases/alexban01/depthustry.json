@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "alexban01/depthustry",
-  "generatedAt": "2027-01-01T23:34:33.265Z",
+  "generatedAt": "2027-01-02T06:05:21.780Z",
   "modType": "java",
   "meta": {
     "name": "depthustry",
     "author": "ofetios",
     "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers.\n\nDesktop only for now. It doesn't work on phones or tablets.\n\nThis is still an alpha. It doesn't work with every other mod yet, and some can break the game while both are on. If that happens, turn one of them off and tell me which mod it was.",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "minGameVersion": "160.9",
     "dependencies": {},
     "hidden": true,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "v0.2.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160.9",
+      "gameVersionRanges": [
+        {
+          "from": "160.9",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/alexban01/Depthustry/releases/download/v0.2.1/Depthustry.jar",
+      "sha256": "5b8879b828cd7559a1bdf914dc08a97ddbd468c9a48703f14c55a7c9e90ea162",
+      "modVersion": "0.2.1",
+      "sizeBytes": 5624116,
+      "downloadCount": 19,
+      "releasedAt": "2027-01-02T02:19:31Z"
+    },
     {
       "tag": "v0.2.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "b02b391dbe8995e6c57c3c0c92d7610e4541b3783cac9e3995be3d5773c92166",
       "modVersion": "0.2.0",
       "sizeBytes": 5579013,
-      "downloadCount": 19,
+      "downloadCount": 39,
       "releasedAt": "2027-01-01T20:23:44Z"
     },
     {
@@ -52,7 +70,7 @@
       "sha256": "2a4008e3d2fce196fa51dd4abbcfe383b5cefdaa91b91de7c03810da6e162cf0",
       "modVersion": "0.1.3",
       "sizeBytes": 5203585,
-      "downloadCount": 212,
+      "downloadCount": 213,
       "releasedAt": "2026-12-31T19:54:23Z"
     },
     {
@@ -106,7 +124,7 @@
       "sha256": "85bdd62620c00d791bf422bfbe583c4ea1c295450e890de274553c1db9c572da",
       "modVersion": "0.1.0",
       "sizeBytes": 5059829,
-      "downloadCount": 155,
+      "downloadCount": 157,
       "releasedAt": "2026-12-27T16:52:26Z"
     }
   ]

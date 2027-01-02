@@ -1,13 +1,13 @@
 {
   "formatVersion": 3,
   "repo": "teku-191/momiji-tekulib",
-  "generatedAt": "2027-01-01T23:34:33.265Z",
+  "generatedAt": "2027-01-02T06:05:21.780Z",
   "modType": "java",
   "meta": {
-    "name": "momiji-lib",
-    "author": "[sky[]]Momiji142857[white[]]",
-    "description": "磨米机库.\n2026-10-18",
-    "version": "1.9.2",
+    "name": "Momiji-TekuLib",
+    "author": "[sky[]]Momiji142857[white[]]&Teku191&guiY",
+    "description": "这是一个mindustry模组支持库，由MomijiLib与Adaptive Core Database改进而来，用于为不会Java与JavaScript的Json模组开发者提供一些预制好的，可以被json调用的新功能\nThis is a 'Mindustry' mod support library, improved from 'MomijiLib' and 'Adaptive Core Database', intended to provide 'Json' mod developers who do not know 'Java' or 'JavaScript' with some prebuilt new features that can be called from 'json'.",
+    "version": "1.0.1",
     "minGameVersion": "160",
     "dependencies": {},
     "hidden": false,
@@ -19,6 +19,24 @@
     "hasJava": true
   },
   "versions": [
+    {
+      "tag": "beta1.0.1",
+      "kind": "release",
+      "modType": "java",
+      "minGameVersion": "160",
+      "gameVersionRanges": [
+        {
+          "from": "160",
+          "to": "160.9"
+        }
+      ],
+      "downloadUrl": "https://github.com/teku-191/Momiji-TekuLib/releases/download/beta1.0.1/momiji_tekuLib_beta1.0.1.jar",
+      "sha256": "093f5c769567e0bc5eb2d21c3facc24ddb83ae60f11f92562e70b733e1451df7",
+      "modVersion": "1.0.1",
+      "sizeBytes": 1281103,
+      "downloadCount": 2,
+      "releasedAt": "2027-01-02T04:05:29Z"
+    },
     {
       "tag": "beta1.0.0",
       "kind": "release",
@@ -34,7 +52,7 @@
       "sha256": "7d22002b15eefaec79d18048af18e8d817adf2d785b096674ab6f011438f8e76",
       "modVersion": "1.9.2",
       "sizeBytes": 1258910,
-      "downloadCount": 1,
+      "downloadCount": 7,
       "releasedAt": "2027-01-01T16:19:18Z"
     }
   ]
